@@ -4,9 +4,29 @@
 
 主场景是 **T2 越用越懂你**。T5 控制记忆的使用，T6 检查建议是否真的影响学习。另四个场景复用来源、权限、时效与失效规则。虚构历史、固定题型和规则生成的回答均在演示中明确标注。没有用户访谈、真实学习效果或大模型能力的主张。
 
+## 先看视频，或直接上手
+
+[![洄声 · 哪条记忆改变了下一步？](docs/huisheng-v40.jpg)](https://github.com/RAINJADE-2007/HuiSheng/releases/tag/v40.0.0)
+
+| 选择 | 打开后做什么 |
+| --- | --- |
+| [Windows 离线随身包](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Windows.zip) | 完整解压，双击 `00-双击开始路演.cmd`。不需要安装 Python，不需要密钥 |
+| [路演版 · 04:38](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Roadshow.mp4) | 看七个场景怎样使用同一套记忆机制。第 4 分钟进入核验 |
+| [全功能跟练 · 09:56](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Tutorial.mp4) | 跟着输入、点击，对照实际结果。按 11 个章节定位 |
+| [七赛道图文指南](docs/七赛道跟练.md) | 查找样例输入、按钮顺序、预期结果、失败边界和可选联网步骤 |
+| [全部下载与文件校验](https://github.com/RAINJADE-2007/HuiSheng/releases/tag/v40.0.0) | 含两份独立字幕和 SHA-256 校验清单 |
+
+两段视频都是 1920 × 1080，中文字幕已嵌入画面，没有音轨。随身包内双击 `01-路演助手.html` 可按章播放和查找字幕。按 F 进入全屏，空格播放或暂停，左右键调节进度，路演版按 Y 跳到 04:00。只想看文字可读 `02-七赛道跟练.html`。
+
+**第一次验证**　先看 T2 的第 30 天，再点「同题对照」。切到 T6 的「分数阶梯」，依次填 `12`、`8`、`2`、`7/12`。最后的差值正确，通分时左分子应为 9。最后进 T5 先预演撤回，再决定是否确认。
+
+**资料边界**　七个默认问题的真实检索与三次新增尝试分开记录。T6 新错因读回后练习变化。T3 新增原文未核到，T4 早期写入被退回，后两项调整后未重发。没有真人追踪数据，也没有验证云端删除。
+
+[原始第四十轮源码快照](https://github.com/RAINJADE-2007/HuiSheng/tree/dfcd463c527bf4302d66d562eb5a366440ba66ad) · [项目来源与许可](NOTICE.md) · [单页记忆说明](演示材料/洄声_记忆说明卡.pdf) · [七项实测](docs/proof/live40.json)
+
 ## 先跑起来
 
-**路演入口**　Windows 完整版和随身包先解压，双击 `00-双击开始路演.cmd`。不要移动 bin 目录。启动后用右上角“重置样本”回到开场，正常退出会清理临时档案。`01-路演助手.html` 提供按章节播放、提词和五分钟计时。源码包请按下文启动。推荐照着 [五分钟路演](docs/答辩提纲.md) 操作。
+**路演入口**　Windows 完整版和随身包先解压，双击 `00-双击开始路演.cmd`。不要移动 bin 目录。启动后用右上角“重置样本”回到开场，正常退出会清理临时档案。`01-路演助手.html` 提供章节播放、当前讲解字幕和独立五分钟排练计时。源码包请按下文启动。推荐照着 [五分钟路演](docs/答辩提纲.md) 操作。
 
 [第四十轮分项复评](docs/四十轮复评.md) 以 [第三十轮](docs/三十轮复评.md) 为基线，采用手册第 19 页权重。保留修改前反例、修改后复验和负面结果。未开展真人试用。
 
@@ -102,12 +122,12 @@ python -B -X utf8 tools/verify_tracks.py --live --report local-live.json
 请先安装 `python -m pip install -r requirements-tools.txt` 所列依赖，或按 [复现指南](docs/ROADMAP.md) 只装所需部分。前两行不访问外部记忆服务。第二行另需 Playwright 和 Edge、Chrome 或已安装的 Chromium。第三行是可选的七次联网检索，不新增记录，要求事先准备好回执和凭据。已有平台配置可加 `--configured-key`。测试工具及录制方法见 [复现指南](docs/ROADMAP.md)。
 
 - [技术说明与评委复核](docs/PROJECT_REPORT.md) · [一页说明卡源文件](演示材料/记忆说明卡.html) · [记忆模型](记忆说明卡.md)
-- [全量回归](docs/proof/release40.json) · [四宽度实测](docs/proof/browser-exe40.json) · [独立程序](docs/proof/windows40.json) · [路演包复演](docs/proof/portable40.json) · [录屏时间轴](docs/proof/browser-live40.json)
+- [全量回归](docs/proof/release40.json) · [四宽度实测](docs/proof/browser-exe40.json) · [独立程序](docs/proof/windows40.json) · [路演包复演](docs/proof/portable40.json) · [历史实测录屏记录](docs/proof/browser-live40.json)
 - [七组重点检验](docs/proof/focus40.json) · [49 种组合](docs/proof/joint40.json) · [四席交接](docs/proof/meeting-exe40.json) · [跨系统交接](docs/proof/platform40.json) · [负面结果与公开数据](docs/独立验证.md) · [逐轮复跑](docs/proof/replay40.json)
 
 ## 来源与范围
 
-演示基于工作区提供的 [WhaleBot-Memory](https://github.com/RAINJADE-2007/WhaleBot-Memory) 角色关系记忆 0.22.2 脱敏快照。沿用 `expression_intent.py`、关系层和三组冻结样本。扩展了关系状态写入与撤回处理，新增六类画像、MemoraX 适配、七场景交互与验证工具。原样本保留历史输入以维持校验值。此目录包含运行所需子集，不包含聊天平台、私人对话、线上密钥或本机回执。对外发布前需落实项目版本、署名和许可。
+演示基于工作区提供的 [WhaleBot-Memory](https://github.com/RAINJADE-2007/WhaleBot-Memory) 角色关系记忆 0.22.2 脱敏快照。沿用 `expression_intent.py`、关系层和三组冻结样本。扩展了关系状态写入与撤回处理，新增六类画像、MemoraX 适配、七场景交互与验证工具。原样本保留历史输入以维持校验值。此目录包含运行所需子集，不包含聊天平台、私人对话、线上密钥或本机回执。已注明所用快照、署名与上游许可，详见 [来源说明](NOTICE.md)。
 
 
 T3 外部语料来自 [Cui 等人的 CMRC 2018](https://github.com/ymcui/cmrc2018)，T6 采用 [CDM 的 Tatsuoka 分数减法公开数据](https://search.r-project.org/CRAN/refmans/CDM/html/fraction.subtraction.data.html)。这些数据只在本机离线检验排序组件，交付仅含方法和汇总，不含原文及学生逐题记录。详情及引用见 [独立验证](docs/独立验证.md)。
