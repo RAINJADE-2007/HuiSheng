@@ -1,0 +1,45 @@
+{
+  "id": "test_iterations.Round01",
+  "phase": "before",
+  "at": "2026-12-24T17:40:21.601542+00:00",
+  "scope": "offline",
+  "cases": [
+    "test_iterations.Round01.test_local_pair_preserves_in_scene_changes",
+    "test_iterations.Round01.test_pair_does_not_fabricate_difference",
+    "test_iterations.Round01.test_same_route_without_search_results"
+  ],
+  "failed": {
+    "test_iterations.Round01.test_local_pair_preserves_in_scene_changes": "ValueError: 该场景不支持此操作。",
+    "test_iterations.Round01.test_pair_does_not_fabricate_difference": "ValueError: 该场景不支持此操作。",
+    "test_iterations.Round01.test_same_route_without_search_results": "ValueError: 该场景不支持此操作。"
+  },
+  "ran": 3,
+  "passed": 0,
+  "runtime_files": {
+    "check_memorax.py": "6ba4ebb9d4b7953cf351536102f636d9af8694217c5eebecc9a4e5d8880022b7",
+    "cloud_samples.py": "5c0574b47554ca19bc48b26e388ad8199a97a8055c9d51bdbfa8059eb9e5a335",
+    "companion_state.py": "7ceef0e892a3e83e07a667d0e4620eed7a4e8ec1457c0abdf7f81b9e99db43f3",
+    "contact_preferences.py": "f73f43fcb03ef3b106837439ce831c993111996f494889d9cfbc1fd0958a0840",
+    "demo/app.js": "331c6a2a0886bfc36e6ff1214aac905f42c3f8189ae3ca2c443324c0a43f0724",
+    "demo/index.html": "d4146188147907e6ad95e855e8a2e3be5d906f29229ed74bb09818628458a342",
+    "demo/scenes.js": "d3cd80a26239e8fbbfaa9a680dda6c89ae3d29a08437901509fde8d19d67dcef",
+    "demo/style.css": "01c314fb94e36fec39d008dfb07aadedfdee3fafa2a625eb3eccf3b8c8bb776e",
+    "demo/views.js": "2cee133e2f9611e364f4b4d577fd73b6c21bdffe8a6a03f86361a3cdf761d878",
+    "demo/whale.svg": "25466cca834cffba003be6f8e270ad57bb8d55f990651ed7ab4d22babfc31d05",
+    "demo_server.py": "c07d2d8e1e28e143c2542d9ae0428838551df2bfaebf180ef235766bf12dd690",
+    "demo_t2.py": "28e565df053a10a2ab5057033f3cfd5191a5a1f6e0850e0cf312491a0ee189c2",
+    "expression_intent.py": "0616726fd944ae62b71cf5ffa0c878fbd1148a160aab49b624b5395250c54aa7",
+    "fixtures.py": "f20c422492382d6adc080f29da81cc469a124e619a562259918a39b7722ee4ae",
+    "live_lesson.py": "fba157d408b8f1e6c741ab1dce8b0754bfc12fcd0f6c45d6452ddbe914818abe",
+    "privacy.py": "cfd4e8586890a74b068d4029156fe5861cc0e5081bb3630cd86dacf7184689d5",
+    "retrieval.py": "bebcb6c4a8acc796f913108a7981488e952397357ca5b7ab53426da4669e4a4b",
+    "service_access.py": "0b3f687626f7e26f9125666c03fbc46ffd777d0216dae4222491169c9a58c8df",
+    "showcase.py": "a6a73d2bfa56436ac8990aaf5e35fc2238b1b4a79edcb511e9f00052f726cb37",
+    "t2_memory.py": "afe65d730d62da29fdee7508d198d809b6dea5b8e8f8dfa41d10a72d09a47471",
+    "test_iterations.py": "9399563d8a5ef962ceb3ae8af8912b688ea480b265817d21fbb9a7d1becddbd7",
+    "test_review.py": "c98ae37b71771dc52b7bc9568fe9c75037f77bd7f08435fb3830b79c8369e409",
+    "test_server.py": "3c8a324d8252e41af52d8c39cb23d2991a4d2b3060f6c4533d03afc588130a6e",
+    "test_tracks.py": "7513345a100df28e72b6e64cc1905785d874e93a58309e1dc20cfd578d26f7f9",
+    "track_memory.py": "48ad2de9b22e8962e50674bc0df522fa2c39900b4653d7c801a89f70ecd9cb87"
+  }
+}

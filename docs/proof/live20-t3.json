@@ -1,0 +1,123 @@
+{
+  "at": "2026-12-25T01:57:08.289124+00:00",
+  "mode": "MemoraX",
+  "data": "预置虚构样本",
+  "checks": {
+    "T3": {
+      "result": "PASS",
+      "title": "我的第二大脑",
+      "question": "潮汐计划有什么记录",
+      "with": "〔1〕离线测试时，港区没有信号，地图打不开。\n〔2〕小满和林舟决定推迟发布，先补离线地图。\n〔3〕林舟负责周五前带回港区复测结果。",
+      "without": "本次没有可用的项目资料，暂时无法查证。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [
+          "notes"
+        ],
+        "backend": "search",
+        "without": "本次没有可用的项目资料，暂时无法查证。",
+        "without_hits": 0,
+        "changed": true,
+        "task_changed": true,
+        "changes": [
+          "项目",
+          "检索结论"
+        ]
+      },
+      "individual": {
+        "track": 3,
+        "title": "我的第二大脑",
+        "state": "已见差异",
+        "hits": 3,
+        "without_hits": 0,
+        "duration": 2370,
+        "role": "",
+        "complete": true,
+        "task_changed": true,
+        "text_changed": true,
+        "task": 3,
+        "wording": 0,
+        "unchanged": 0,
+        "at": "2026-12-25T09:57:11+08:00"
+      },
+      "duration_ms": 2370,
+      "remote": [
+        {
+          "group": "notes",
+          "sources": 4,
+          "matched": 2,
+          "rejected": 0,
+          "ms": 2355
+        }
+      ]
+    }
+  },
+  "requests": {
+    "add": 0,
+    "status": 0,
+    "search": 1
+  },
+  "summary": {
+    "checks": [
+      {
+        "track": 1,
+        "title": "NPC 记得你",
+        "state": "未检查",
+        "complete": false
+      },
+      {
+        "track": 2,
+        "title": "越用越懂你",
+        "state": "未检查",
+        "complete": false
+      },
+      {
+        "track": 3,
+        "title": "我的第二大脑",
+        "state": "已见差异",
+        "hits": 3,
+        "without_hits": 0,
+        "duration": 2370,
+        "role": "",
+        "complete": true,
+        "task_changed": true,
+        "text_changed": true,
+        "task": 3,
+        "wording": 0,
+        "unchanged": 0,
+        "at": "2026-12-25T09:57:11+08:00"
+      },
+      {
+        "track": 4,
+        "title": "我们记得",
+        "state": "未检查",
+        "complete": false
+      },
+      {
+        "track": 5,
+        "title": "遗忘的艺术",
+        "state": "未检查",
+        "complete": false
+      },
+      {
+        "track": 6,
+        "title": "记忆向善",
+        "state": "未检查",
+        "complete": false
+      },
+      {
+        "track": 7,
+        "title": "Agent 记忆网络",
+        "state": "未检查",
+        "complete": false
+      }
+    ],
+    "mode": "cloud",
+    "completed": 1,
+    "inspected": 1,
+    "tested": 3,
+    "scope": "当前服务与存档版本。仅保留每项最近一次对照的统计，不含提问或原文。"
+  }
+}

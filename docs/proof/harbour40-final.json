@@ -1,0 +1,42 @@
+{
+  "components": {
+    "tide_post.py": "25bded4abc506cf65f275782e2241e5de5db50b0663eb8538594f0f2f945482a",
+    "tools/harbour40.py": "524fbc44bff4ba9c34bca4cf8291cff8d7f5f69977d5245aad1fbe62eafafc15"
+  },
+  "synthetic": true,
+  "real_days": false,
+  "unique_phrases": 80,
+  "offers_per_phrase": 2,
+  "words": {
+    "守灯": {
+      "match": 16
+    },
+    "鸣铃": {
+      "match": 16
+    },
+    "照约": {
+      "match": 14,
+      "abstain": 2
+    },
+    "换班": {
+      "match": 14,
+      "abstain": 2
+    },
+    "休息": {
+      "match": 16
+    },
+    "unsure": {
+      "match": 80
+    }
+  },
+  "routes": {
+    "领航": 8,
+    "重新约定": 16,
+    "并肩值守": 8,
+    "休息": 8
+  },
+  "real_local_runs": 40,
+  "matches": 32,
+  "rest": 8,
+  "simulated_expiry_checks": 40
+}

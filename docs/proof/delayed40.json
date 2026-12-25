@@ -1,0 +1,343 @@
+{
+  "at": "2026-12-25T06:34:12.772599+00:00",
+  "mode": "fictional scripted dates and responses",
+  "real_users": 0,
+  "live_calls": 0,
+  "exercises": 24,
+  "reopens": 100,
+  "cases": [
+    {
+      "cause": "选公分母",
+      "reopens": 25,
+      "trials": [
+        {
+          "due": "2023-12-30",
+          "submitted": "2023-12-30",
+          "planned": 1,
+          "elapsed": 1,
+          "prompt": "1/6 和 1/8 的最小正公分母是 □。",
+          "checked_value": "24",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 3,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-01-02",
+          "submitted": "2024-01-04",
+          "planned": 3,
+          "elapsed": 5,
+          "prompt": "1/4 和 1/10 的最小正公分母是 □。",
+          "checked_value": "20",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 7,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-01-11",
+          "submitted": "2024-01-11",
+          "planned": 7,
+          "elapsed": 7,
+          "prompt": "1/9 和 1/12 的最小正公分母是 □。",
+          "checked_value": "36",
+          "deliberate_wrong": true,
+          "prompt_verified": true,
+          "rebook_option": 1,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-01-25",
+          "submitted": "2024-01-26",
+          "planned": 14,
+          "elapsed": 15,
+          "prompt": "1/8 和 1/14 的最小正公分母是 □。",
+          "checked_value": "56",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 14,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-01-27",
+          "submitted": "2024-01-27",
+          "planned": 1,
+          "elapsed": 1,
+          "prompt": "1/6 和 1/15 的最小正公分母是 □。",
+          "checked_value": "30",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 3,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-01-30",
+          "submitted": "2024-01-30",
+          "planned": 3,
+          "elapsed": 3,
+          "prompt": "1/10 和 1/12 的最小正公分母是 □。",
+          "checked_value": "60",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 7,
+          "repeated_and_early_blocked": true
+        }
+      ],
+      "removed_all": true
+    },
+    {
+      "cause": "等值改写",
+      "reopens": 25,
+      "trials": [
+        {
+          "due": "2024-02-27",
+          "submitted": "2024-02-27",
+          "planned": 1,
+          "elapsed": 1,
+          "prompt": "保持大小不变，2/5 = □/20。",
+          "checked_value": "8",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 3,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-03-01",
+          "submitted": "2024-03-03",
+          "planned": 3,
+          "elapsed": 5,
+          "prompt": "保持大小不变，4/7 = □/21。",
+          "checked_value": "12",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 7,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-03-10",
+          "submitted": "2024-03-10",
+          "planned": 7,
+          "elapsed": 7,
+          "prompt": "保持大小不变，3/8 = □/40。",
+          "checked_value": "15",
+          "deliberate_wrong": true,
+          "prompt_verified": true,
+          "rebook_option": 1,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-03-24",
+          "submitted": "2024-03-25",
+          "planned": 14,
+          "elapsed": 15,
+          "prompt": "保持大小不变，5/9 = □/18。",
+          "checked_value": "10",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 14,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-03-26",
+          "submitted": "2024-03-26",
+          "planned": 1,
+          "elapsed": 1,
+          "prompt": "保持大小不变，3/7 = □/42。",
+          "checked_value": "18",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 3,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2024-03-29",
+          "submitted": "2024-03-29",
+          "planned": 3,
+          "elapsed": 3,
+          "prompt": "保持大小不变，5/6 = □/18。",
+          "checked_value": "15",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 7,
+          "repeated_and_early_blocked": true
+        }
+      ],
+      "removed_all": true
+    },
+    {
+      "cause": "分子相减",
+      "reopens": 25,
+      "trials": [
+        {
+          "due": "2026-01-31",
+          "submitted": "2026-01-31",
+          "planned": 1,
+          "elapsed": 1,
+          "prompt": "□/11 − 3/11 = 4/11。补出原来的分子。",
+          "checked_value": "7",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 3,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-02-03",
+          "submitted": "2026-02-05",
+          "planned": 3,
+          "elapsed": 5,
+          "prompt": "□/13 − 4/13 = 5/13。补出原来的分子。",
+          "checked_value": "9",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 7,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-02-12",
+          "submitted": "2026-02-12",
+          "planned": 7,
+          "elapsed": 7,
+          "prompt": "□/17 − 5/17 = 3/17。补出原来的分子。",
+          "checked_value": "8",
+          "deliberate_wrong": true,
+          "prompt_verified": true,
+          "rebook_option": 1,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-02-26",
+          "submitted": "2026-02-27",
+          "planned": 14,
+          "elapsed": 15,
+          "prompt": "□/9 − 1/9 = 6/9。补出原来的分子。",
+          "checked_value": "7",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 14,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-02-28",
+          "submitted": "2026-02-28",
+          "planned": 1,
+          "elapsed": 1,
+          "prompt": "□/7 − 4/7 = 2/7。补出原来的分子。",
+          "checked_value": "6",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 3,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-03-03",
+          "submitted": "2026-03-03",
+          "planned": 3,
+          "elapsed": 3,
+          "prompt": "□/10 − 5/10 = 2/10。补出原来的分子。",
+          "checked_value": "7",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 7,
+          "repeated_and_early_blocked": true
+        }
+      ],
+      "removed_all": true
+    },
+    {
+      "cause": "约成最简",
+      "reopens": 25,
+      "trials": [
+        {
+          "due": "2026-11-30",
+          "submitted": "2026-11-30",
+          "planned": 1,
+          "elapsed": 1,
+          "prompt": "把 12/18 约成最简分数 □。",
+          "checked_value": "2/3",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 3,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-12-03",
+          "submitted": "2026-12-05",
+          "planned": 3,
+          "elapsed": 5,
+          "prompt": "把 12/28 约成最简分数 □。",
+          "checked_value": "3/7",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 7,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-12-12",
+          "submitted": "2026-12-12",
+          "planned": 7,
+          "elapsed": 7,
+          "prompt": "把 15/25 约成最简分数 □。",
+          "checked_value": "3/5",
+          "deliberate_wrong": true,
+          "prompt_verified": true,
+          "rebook_option": 1,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-12-26",
+          "submitted": "2026-12-27",
+          "planned": 14,
+          "elapsed": 15,
+          "prompt": "把 12/27 约成最简分数 □。",
+          "checked_value": "4/9",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 14,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-12-28",
+          "submitted": "2026-12-28",
+          "planned": 1,
+          "elapsed": 1,
+          "prompt": "把 30/48 约成最简分数 □。",
+          "checked_value": "5/8",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 3,
+          "repeated_and_early_blocked": true
+        },
+        {
+          "due": "2026-12-31",
+          "submitted": "2026-12-31",
+          "planned": 3,
+          "elapsed": 3,
+          "prompt": "把 6/22 约成最简分数 □。",
+          "checked_value": "3/11",
+          "deliberate_wrong": false,
+          "prompt_verified": true,
+          "rebook_option": 7,
+          "repeated_and_early_blocked": true
+        }
+      ],
+      "removed_all": true
+    }
+  ],
+  "ui": [
+    {
+      "width": 1440,
+      "steps": 8,
+      "errors": 0
+    },
+    {
+      "width": 360,
+      "steps": 8,
+      "errors": 0
+    },
+    {
+      "width": 320,
+      "steps": 8,
+      "errors": 0
+    }
+  ]
+}

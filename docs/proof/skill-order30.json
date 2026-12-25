@@ -1,0 +1,27 @@
+{
+  "component": "1206ec30b8084c89994d6e2eced0914343c28c1ef90f0c94bb4152ffc9e46122",
+  "mode": "external retrospective paired ranking",
+  "dataset": "Tatsuoka · CDM 8.3-14",
+  "combinations_per_row": 190,
+  "observations": 18,
+  "cross_class_pairs": 30793,
+  "eligible_rows": 493,
+  "all_rows": 536,
+  "chronological": false,
+  "tie_value": 0.5,
+  "own_overall": 0.5,
+  "own_skill_overlap": {
+    "correct": 22149,
+    "ties": 479,
+    "wrong": 8165,
+    "by_pair": 0.727065,
+    "by_row": 0.674318
+  },
+  "others_by_item": {
+    "correct": 24321,
+    "ties": 0,
+    "wrong": 6472,
+    "by_pair": 0.789822,
+    "by_row": 0.772667
+  }
+}

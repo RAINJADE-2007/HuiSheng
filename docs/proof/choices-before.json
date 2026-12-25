@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-25T03:35:15.331254+00:00",
+  "ran": 8,
+  "result": "FAIL",
+  "failures": [
+    {
+      "test": "test_recheck.PersonalChoice.test_choice_is_not_an_error_or_an_attempt",
+      "last": "ValueError: 该场景不支持此操作。"
+    },
+    {
+      "test": "test_recheck.PersonalChoice.test_choice_survives_reopen_then_returns_to_normal",
+      "last": "ValueError: 该场景不支持此操作。"
+    },
+    {
+      "test": "test_recheck.PersonalChoice.test_cloud_choice_depends_on_an_actual_root_using_mock_transport",
+      "last": "ValueError: 该场景不支持此操作。"
+    },
+    {
+      "test": "test_recheck.PersonalChoice.test_correction_cannot_be_replaced_and_labelled_independent",
+      "last": "KeyError: 'options'"
+    },
+    {
+      "test": "test_recheck.PersonalChoice.test_explicit_consent_and_stale_attempt",
+      "last": "ValueError: 该场景不支持此操作。"
+    },
+    {
+      "test": "test_recheck.PersonalChoice.test_options_match_their_actual_steps [start]",
+      "last": "KeyError: 'usable'"
+    },
+    {
+      "test": "test_recheck.PersonalChoice.test_options_match_their_actual_steps",
+      "last": "ValueError: 该场景不支持此操作。"
+    },
+    {
+      "test": "test_recheck.PersonalChoice.test_removing_a_choice_removes_its_practice",
+      "last": "ValueError: 该场景不支持此操作。"
+    },
+    {
+      "test": "test_recheck.PersonalChoice.test_same_question_cannot_be_swapped_after_a_hint",
+      "last": "KeyError: 'options'"
+    }
+  ],
+  "files": {
+    "test_recheck.py": "2864744a0c3ca0b8298d0efb824af13436ec40a83a7ee308ec19d19be172b64d",
+    "showcase.py": "265eafbd28d937c7b64d09612e19eabf46300a4fb6281b5cfdc4329c45e072c6",
+    "retrieval.py": "eb55902936c9d1414e66c896f19c1882f0bf745a385205a98bb67d7134896688",
+    "study_month.py": "3b4cbebb729689e0d3fc381e890738d6cc9bb44f216862ca41cfa6cabb740d06",
+    "fraction_lab.py": "1855b79bb8cef61fef0c559765e8fe7897cf7cd821e285d46a80c730252b9722"
+  }
+}

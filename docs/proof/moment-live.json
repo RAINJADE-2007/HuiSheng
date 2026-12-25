@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-25T01:32:36.393164+00:00",
+  "mode": "MemoraX",
+  "synthetic": true,
+  "calls": {
+    "add": 1,
+    "status": 2,
+    "search": 14
+  },
+  "steps": 13,
+  "width": 1440,
+  "initial": true,
+  "accepted": true,
+  "ready": true,
+  "reopened": true,
+  "no_goal_in_local_db": true,
+  "active_citations": 3,
+  "without_citations": 0,
+  "goal_changed": true,
+  "practice": true,
+  "editable": true,
+  "local_withdrawal": true,
+  "old_goal_returned": false,
+  "exercise_after_withdrawal": false,
+  "cloud_deletion_verified": false
+}

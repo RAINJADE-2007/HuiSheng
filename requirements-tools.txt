@@ -1,0 +1,8 @@
+# Optional QA, print, screen recording and build tools. T4 offline pairing also uses cryptography.
+cryptography>=44
+playwright==1.64.0
+PyMuPDF==2.2
+imageio-ffmpeg==0.7.0
+PyInstaller==6.22.3
+
+markdown-it-py==2.2.0

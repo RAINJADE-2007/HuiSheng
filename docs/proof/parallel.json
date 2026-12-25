@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-25T01:21:00.472944+00:00",
+  "projects": {
+    "展厅": {
+      "meter": [
+        {
+          "full": 742,
+          "input": 339,
+          "output": 233,
+          "packet": 210,
+          "refetch": 0,
+          "role": "调研",
+          "wall_ms": 183.57
+        },
+        {
+          "full": 742,
+          "input": 551,
+          "output": 257,
+          "packet": 234,
+          "refetch": 285,
+          "role": "产品",
+          "wall_ms": 215.93
+        },
+        {
+          "full": 742,
+          "input": 477,
+          "output": 341,
+          "packet": 318,
+          "refetch": 193,
+          "role": "写作",
+          "wall_ms": 234.66
+        }
+      ],
+      "processes": 3,
+      "question": "我接手了展厅的「大字优先」方案。在安静场所也能直接阅读。",
+      "total_io": 2198,
+      "refetch": 478,
+      "handoffs": 444
+    },
+    "步道": {
+      "meter": [
+        {
+          "full": 742,
+          "input": 339,
+          "output": 234,
+          "packet": 211,
+          "refetch": 0,
+          "role": "调研",
+          "wall_ms": 196.56
+        },
+        {
+          "full": 742,
+          "input": 553,
+          "output": 260,
+          "packet": 237,
+          "refetch": 285,
+          "role": "产品",
+          "wall_ms": 243.19
+        },
+        {
+          "full": 742,
+          "input": 472,
+          "output": 334,
+          "packet": 311,
+          "refetch": 185,
+          "role": "写作",
+          "wall_ms": 230.67
+        }
+      ],
+      "processes": 3,
+      "question": "我接手了步道的「语音优先」方案。操作时可腾出双手。",
+      "total_io": 2192,
+      "refetch": 470,
+      "handoffs": 448
+    },
+    "离线馆": {
+      "meter": [
+        {
+          "full": 742,
+          "input": 342,
+          "output": 229,
+          "packet": 206,
+          "refetch": 0,
+          "role": "调研",
+          "wall_ms": 236.22
+        },
+        {
+          "full": 742,
+          "input": 550,
+          "output": 262,
+          "packet": 239,
+          "refetch": 285,
+          "role": "产品",
+          "wall_ms": 205.91
+        },
+        {
+          "full": 742,
+          "input": 485,
+          "output": 453,
+          "packet": 430,
+          "refetch": 193,
+          "role": "写作",
+          "wall_ms": 209.43
+        }
+      ],
+      "processes": 3,
+      "question": "我接手了离线馆的「大字优先」方案。在安静场所也能直接阅读。",
+      "total_io": 2321,
+      "refetch": 478,
+      "handoffs": 445
+    }
+  },
+  "executions": 9,
+  "scope": "三条子项目在每一站并发，使用独立进程。仅测本机 JSON 输入和输出。取证、交接单字节是其中部分，不重复累加。未计平台 HTTP、进程启动和系统开销。",
+  "in_flight_conflict_blocked": true
+}

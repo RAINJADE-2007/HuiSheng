@@ -1,0 +1,31 @@
+{
+  "dataset": "Tatsuoka · CDM 8.3-14",
+  "url": "https://search.r-project.org/CRAN/refmans/CDM/html/fraction.subtraction.data.html",
+  "unit": "one masked response from each 20-item worksheet",
+  "chronological": false,
+  "component": "1206ec30b8084c89994d6e2eced0914343c28c1ef90f0c94bb4152ffc9e46122",
+  "source_sha256": {
+    "fraction.subtraction.data": "fd7528e3d33f29cfcd1ef0c5971db158d5d75a0d8a38a9deaca6b016c34192c6",
+    "fraction.subtraction.qmatrix": "179032881458e082b2c8e74ff733a7692c826a0f8661000379dfec9e62584c1e"
+  },
+  "rows": 536,
+  "items": 20,
+  "attributes": 8,
+  "total": 10720,
+  "mean_squared_error": {
+    "no_history_half": 0.25,
+    "others_by_item": 0.228453,
+    "own_overall": 0.158593,
+    "own_skill_overlap": 0.139614
+  },
+  "skill_minus_overall": -0.018979,
+  "approximate_paired_interval_by_row": [
+    -0.021586,
+    -0.016372
+  ],
+  "by_row": {
+    "better": 393,
+    "worse": 143,
+    "tied": 0
+  }
+}

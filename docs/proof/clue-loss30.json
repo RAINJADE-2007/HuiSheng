@@ -1,0 +1,18 @@
+{
+  "dataset": "CMRC 2018 • dev",
+  "source_sha256": "5cfe4414c28a8ecbb51670f78c0dc7d1049f286c2d5769b52f1f94bcc0752cf1",
+  "component": "73f6cbfce41f67611942d8ff816e6cc5334ee57f6abbbf374c371bbb0580688c",
+  "method": "Remove first occurrence of rarest in-index query term of length >=2. Ties: longest, earliest, lexical. Keep all queries.",
+  "n": 3219,
+  "changed": 3219,
+  "unchanged": 0,
+  "unchanged_top3": 0,
+  "initial_top3": 3162,
+  "masked_top3": 2369,
+  "masked_rank1": 2018,
+  "no_results": 13,
+  "dropped_from_top3": 808,
+  "entered_top3": 15,
+  "initial_digest": "d4df32fd4738fb9e6dd1eb8b561d308624223a03bb8428782854d8c541536b3b",
+  "masked_digest": "8b586e4a8ef9c952b1b8805709a37a5d4162ce0b03fc392e4eedbbec91ff6437"
+}

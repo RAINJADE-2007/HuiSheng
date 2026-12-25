@@ -1,0 +1,24 @@
+{
+  "seats": 4,
+  "simulated_actors": true,
+  "hosts": 1,
+  "scope": "in-process Server.execute; no network",
+  "serial_controls": [
+    "approve",
+    "cancel"
+  ],
+  "concurrent_pairs": 24,
+  "concurrent_approved": 12,
+  "concurrent_cancelled": 12,
+  "one_writer_only": true,
+  "stale_notice_verified": true,
+  "guest_filtered": true,
+  "member_handbook_follows_result": true,
+  "removed_after_recheck": true,
+  "files": {
+    "demo_server.py": "52adf922ad32b1ce6ebac6a336c0b758e3ec07dec7af06c52d3c5c2b56698cf3",
+    "seats.py": "493284a08c04bc2a006939f81582dbc9c8386c78878d72d24c3413b5b8adba25",
+    "showcase.py": "1ccdfef30a145b28423a259a292af9c1b9254b3f3d3504cdc4e87ef4ac39e938",
+    "club_clips.py": "2c200777ab625d97dfeac0656f9d3f5c3ed98f9f0a67a9d45e79188c4f6cb854"
+  }
+}

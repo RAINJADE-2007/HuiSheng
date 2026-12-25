@@ -1,0 +1,38 @@
+{
+  "sha256": "2d0e294c130999685ede4b33f05762e5f4ace1e8c673a865ecb0be6f157fedbb",
+  "screens": [
+    {
+      "width": 1366,
+      "height": 768,
+      "chapters": 14,
+      "demo_buttons": 5,
+      "timer": true,
+      "reset": true,
+      "playback": true,
+      "errors": 0,
+      "offsite": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "chapters": 14,
+      "demo_buttons": 5,
+      "timer": true,
+      "reset": true,
+      "playback": true,
+      "errors": 0,
+      "offsite": 0
+    },
+    {
+      "width": 390,
+      "height": 845,
+      "chapters": 14,
+      "demo_buttons": 5,
+      "timer": true,
+      "reset": true,
+      "playback": true,
+      "errors": 0,
+      "offsite": 0
+    }
+  ]
+}

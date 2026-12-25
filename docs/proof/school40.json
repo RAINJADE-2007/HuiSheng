@@ -1,0 +1,171 @@
+{
+  "dataset": "Tatsuoka · CDM 8.3-14",
+  "source_sha256": {
+    "fraction.subtraction.data": "fd7528e3d33f29cfcd1ef0c5971db158d5d75a0d8a38a9deaca6b016c34192c6",
+    "fraction.subtraction.qmatrix": "179032881458e082b2c8e74ff733a7692c826a0f8661000379dfec9e62584c1e"
+  },
+  "ridge": 0.04,
+  "chronological": false,
+  "components": {
+    "cohort_order.py": "e62f18c4ca180e6e20d83d9a7906cccbae2841bf9b62225a7e95b56e559e1ef2",
+    "skill_priority.py": "1206ec30b8084c89994d6e2eced0914343c28c1ef90f0c94bb4152ffc9e46122",
+    "tools/rank_school.py": "46c1aceb9e2ad0b1a23aded9e59e7c97aa76657fb6b22384a96c4c997da6a15a",
+    "tools/skill_history.py": "36151d4ffbc2fbcae3a6f2e618c925ae4b775f1bc6fd4ef15f98193f179eeba2"
+  },
+  "method": "Retrospective masks. Row order by SHA256(hs40/r35/index), then interleaved 5-fold split. No response used for fold selection.",
+  "folds": [
+    {
+      "train": 428,
+      "held_out": 108,
+      "pairs": 5563,
+      "own_steps": 0.707712,
+      "group_only": 0.777278,
+      "combined": 0.826982
+    },
+    {
+      "train": 429,
+      "held_out": 107,
+      "pairs": 6131,
+      "own_steps": 0.725493,
+      "group_only": 0.788941,
+      "combined": 0.839667
+    },
+    {
+      "train": 429,
+      "held_out": 107,
+      "pairs": 6297,
+      "own_steps": 0.746705,
+      "group_only": 0.820708,
+      "combined": 0.863665
+    },
+    {
+      "train": 429,
+      "held_out": 107,
+      "pairs": 6284,
+      "own_steps": 0.710853,
+      "group_only": 0.770528,
+      "combined": 0.816359
+    },
+    {
+      "train": 429,
+      "held_out": 107,
+      "pairs": 6518,
+      "own_steps": 0.741715,
+      "group_only": 0.775851,
+      "combined": 0.841056
+    }
+  ],
+  "tie_value": 0.5,
+  "items": 20,
+  "worksheets": 536,
+  "same_bank_as_product": false,
+  "pairs": 30793,
+  "eligible_sheets": 493,
+  "own_steps": {
+    "right": 22149,
+    "wrong": 8165,
+    "ties": 479,
+    "by_pair": 0.727065,
+    "by_sheet": 0.674318
+  },
+  "group_only": {
+    "right": 24217,
+    "wrong": 6554,
+    "ties": 22,
+    "by_pair": 0.786802,
+    "by_sheet": 0.769865
+  },
+  "combined": {
+    "right": 25717,
+    "wrong": 4912,
+    "ties": 164,
+    "by_pair": 0.83782,
+    "by_sheet": 0.81672
+  },
+  "vs_group_only": {
+    "by_pair": {
+      "better": 3288,
+      "worse": 1740,
+      "same": 25765
+    },
+    "by_sheet": {
+      "better": 292,
+      "worse": 156,
+      "same": 45
+    }
+  },
+  "mse": [
+    {
+      "visible": 0,
+      "windows": 1,
+      "own_steps": 0.25,
+      "group_only": 0.228434,
+      "combined": 0.228434,
+      "sheets_vs_group_only": {
+        "better": 0,
+        "worse": 0,
+        "same": 536
+      }
+    },
+    {
+      "visible": 1,
+      "windows": 19,
+      "own_steps": 0.209812,
+      "group_only": 0.228434,
+      "combined": 0.183248,
+      "sheets_vs_group_only": {
+        "better": 385,
+        "worse": 151,
+        "same": 0
+      }
+    },
+    {
+      "visible": 3,
+      "windows": 19,
+      "own_steps": 0.180628,
+      "group_only": 0.228434,
+      "combined": 0.151156,
+      "sheets_vs_group_only": {
+        "better": 425,
+        "worse": 111,
+        "same": 0
+      }
+    },
+    {
+      "visible": 7,
+      "windows": 19,
+      "own_steps": 0.159375,
+      "group_only": 0.228434,
+      "combined": 0.128069,
+      "sheets_vs_group_only": {
+        "better": 491,
+        "worse": 45,
+        "same": 0
+      }
+    },
+    {
+      "visible": 12,
+      "windows": 19,
+      "own_steps": 0.148081,
+      "group_only": 0.228434,
+      "combined": 0.116837,
+      "sheets_vs_group_only": {
+        "better": 503,
+        "worse": 33,
+        "same": 0
+      }
+    },
+    {
+      "visible": 19,
+      "windows": 1,
+      "own_steps": 0.139614,
+      "group_only": 0.228434,
+      "combined": 0.109737,
+      "sheets_vs_group_only": {
+        "better": 508,
+        "worse": 28,
+        "same": 0
+      }
+    }
+  ]
+}

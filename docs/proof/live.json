@@ -1,0 +1,215 @@
+{
+  "at": "2026-12-24T17:53:54.210809+00:00",
+  "mode": "MemoraX",
+  "data": "预置虚构样本",
+  "checks": {
+    "T1": {
+      "result": "PASS",
+      "title": "NPC 记得你",
+      "question": "",
+      "with": "「你真的带来了灯油。来，今晚你掌舵，我替你看星星。」",
+      "without": "洄声把船系在岸边。「第一次来吗？可以先看看灯塔。」",
+      "hits": 2,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [
+          "harbour"
+        ],
+        "backend": "search",
+        "without": "洄声把船系在岸边。「第一次来吗？可以先看看灯塔。」",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 2316,
+      "remote": [
+        {
+          "group": "harbour",
+          "sources": 2,
+          "matched": 1,
+          "rejected": 0,
+          "ms": 2308
+        }
+      ]
+    },
+    "T2": {
+      "result": "PASS",
+      "title": "越用越懂你",
+      "question": "今天学什么",
+      "with": "小满，今天接着练换元积分。按你习惯的方式来，先独立试一次。",
+      "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [
+          "student"
+        ],
+        "backend": "search",
+        "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 1981,
+      "remote": [
+        {
+          "group": "student",
+          "sources": 9,
+          "matched": 3,
+          "rejected": 0,
+          "ms": 1955
+        }
+      ]
+    },
+    "T3": {
+      "result": "PASS",
+      "title": "我的第二大脑",
+      "question": "潮汐计划有什么记录",
+      "with": "〔1〕离线测试时，港区没有信号，地图打不开。\n〔2〕小满和林舟决定推迟发布，先补离线地图。\n〔3〕林舟负责周五前带回港区复测结果。",
+      "without": "提到了其他项目，请指定单个完整名称。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [
+          "notes"
+        ],
+        "backend": "search",
+        "without": "提到了其他项目，请指定单个完整名称。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 1919,
+      "remote": [
+        {
+          "group": "notes",
+          "sources": 4,
+          "matched": 2,
+          "rejected": 0,
+          "ms": 1894
+        }
+      ]
+    },
+    "T4": {
+      "result": "PASS",
+      "title": "我们记得",
+      "question": "",
+      "with": "阿岚主张露天广场 / 林舟主张图书馆报告厅。确认前不写入最终结论。",
+      "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+      "hits": 4,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [
+          "club"
+        ],
+        "backend": "search",
+        "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 1925,
+      "remote": [
+        {
+          "group": "club",
+          "sources": 4,
+          "matched": 2,
+          "rejected": 0,
+          "ms": 1919
+        }
+      ]
+    },
+    "T5": {
+      "result": "PASS",
+      "title": "遗忘的艺术",
+      "question": "今天学什么",
+      "with": "小满，今天接着练换元积分。按你习惯的方式来，先独立试一次。",
+      "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [
+          "student"
+        ],
+        "backend": "search",
+        "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 2316,
+      "remote": [
+        {
+          "group": "student",
+          "sources": 9,
+          "matched": 3,
+          "rejected": 0,
+          "ms": 2296
+        }
+      ]
+    },
+    "T6": {
+      "result": "PASS",
+      "title": "记忆向善",
+      "question": "",
+      "with": "换元后，先把两个端点分别代入新变量。",
+      "without": "没有可用的错因记录。可以先挑一道题，再记下卡住的步骤。",
+      "hits": 2,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [
+          "practice"
+        ],
+        "backend": "search",
+        "without": "没有可用的错因记录。可以先挑一道题，再记下卡住的步骤。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 2459,
+      "remote": [
+        {
+          "group": "practice",
+          "sources": 3,
+          "matched": 1,
+          "rejected": 0,
+          "ms": 2452
+        }
+      ]
+    },
+    "T7": {
+      "result": "PASS",
+      "title": "Agent 记忆网络",
+      "question": "",
+      "with": "我收到的状态是「有分歧，等待确认」。请先确认方案，再继续交付。",
+      "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [
+          "relay"
+        ],
+        "backend": "search",
+        "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 1947,
+      "remote": [
+        {
+          "group": "relay",
+          "sources": 3,
+          "matched": 1,
+          "rejected": 0,
+          "ms": 1935
+        }
+      ]
+    }
+  },
+  "requests": {
+    "add": 0,
+    "status": 0,
+    "search": 7
+  }
+}

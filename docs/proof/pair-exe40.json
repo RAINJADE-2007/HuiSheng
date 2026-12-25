@@ -1,0 +1,16 @@
+{
+  "steps": 18,
+  "processes": 2,
+  "hosts": 1,
+  "viewports": [
+    1440,
+    360
+  ],
+  "guest_no_clip": true,
+  "ack_verified": true,
+  "cleared_on_change": true,
+  "independent_stores": true,
+  "binary": true,
+  "network": "loopback only",
+  "errors": 0
+}

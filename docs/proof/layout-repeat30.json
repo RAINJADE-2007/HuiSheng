@@ -1,0 +1,114 @@
+{
+  "start": "2026-12-25T03:45:32.068604+00:00",
+  "scope": "mobile() layout and editing in in-process server. 35 cases per round.",
+  "runs": [
+    {
+      "attempt": 1,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 784,
+      "median_ms": 16.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 2,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 785,
+      "median_ms": 15.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 3,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 799,
+      "median_ms": 16.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 4,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 800,
+      "median_ms": 15.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 5,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 842,
+      "median_ms": 18.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 6,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 853,
+      "median_ms": 15.5,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 7,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 823,
+      "median_ms": 17.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 8,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 1029,
+      "median_ms": 18.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 9,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 1101,
+      "median_ms": 18.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 10,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 797,
+      "median_ms": 16.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 11,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 857,
+      "median_ms": 16.0,
+      "network": [],
+      "exception": null
+    },
+    {
+      "attempt": 12,
+      "requests": 38,
+      "replies": 38,
+      "max_ms": 836,
+      "median_ms": 15.5,
+      "network": [],
+      "exception": null
+    }
+  ]
+}

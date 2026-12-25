@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-25T06:51:23.918698+00:00",
+  "suite": "test_site40.VenueChecks",
+  "synthetic_users": true,
+  "ran": 20,
+  "passed": 20,
+  "files": {
+    "club_inquiry.py": "2d05fa89b1993b6463894bde5e8f02a7c23b1020787d419001301be2c9a300cc",
+    "club_clips.py": "ebf83bd6622bc2977e255a00b0f70e51c1059f37b23fe2953a2398e73118c9f7",
+    "club_tasks.py": "88be4bcf2b8894110c3e4a2b638e964d354567f84edab85fc55edc5deab4bf0a",
+    "showcase.py": "597a7345bb767ef32bed2cfa5eb94d0e8792fd4a54bb008fd6620ee60b8aea89",
+    "public_history.py": "e71acb192587e41294757099f11a8c8cb287f73e06f27467b956ef491d6bdb65",
+    "demo/views.js": "b9940a00a4b66b7db6ac70dec516ee74a49240da636a0757c5a1a2fd56c0902e",
+    "test_site40.py": "3df3f64852d2587d0696aa4a5ad40cb1e3adc593e3649df6f323f18cf98886bd"
+  },
+  "errors": [],
+  "failures": []
+}

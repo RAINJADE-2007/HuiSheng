@@ -1,0 +1,481 @@
+{
+  "at": "2026-12-25T04:59:02.447665+00:00",
+  "synthetic": true,
+  "simulated_dates": true,
+  "one_physical_host": true,
+  "mirror": [
+    "guest"
+  ],
+  "worker_calls": 24,
+  "matched_packets": 24,
+  "cases": [
+    {
+      "area": "展厅",
+      "estimate": {
+        "steps": [
+          {
+            "role": "调研",
+            "plain": 451,
+            "lean": 249
+          },
+          {
+            "role": "产品",
+            "plain": 709,
+            "lean": 133
+          },
+          {
+            "role": "写作",
+            "plain": 619,
+            "lean": 271
+          }
+        ],
+        "plain": 1779,
+        "lean": 653,
+        "stop": ""
+      },
+      "saving": 0.63294,
+      "exact_text": true,
+      "exact_provenance": true,
+      "last_resumed_once": true
+    },
+    {
+      "area": "步道",
+      "estimate": {
+        "steps": [
+          {
+            "role": "调研",
+            "plain": 442,
+            "lean": 249
+          },
+          {
+            "role": "产品",
+            "plain": 703,
+            "lean": 133
+          },
+          {
+            "role": "写作",
+            "plain": 604,
+            "lean": 263
+          }
+        ],
+        "plain": 1749,
+        "lean": 645,
+        "stop": ""
+      },
+      "saving": 0.63122,
+      "exact_text": true,
+      "exact_provenance": true,
+      "last_resumed_once": true
+    }
+  ],
+  "calendar": [
+    {
+      "day": 1,
+      "retained": 3,
+      "restarted": false
+    },
+    {
+      "day": 6,
+      "retained": 3,
+      "restarted": false
+    },
+    {
+      "day": 7,
+      "retained": 0,
+      "restarted": true
+    },
+    {
+      "day": 8,
+      "retained": 3,
+      "restarted": false
+    },
+    {
+      "day": 13,
+      "retained": 3,
+      "restarted": false
+    },
+    {
+      "day": 14,
+      "retained": 0,
+      "restarted": true
+    },
+    {
+      "day": 20,
+      "retained": 3,
+      "restarted": false
+    },
+    {
+      "day": 21,
+      "retained": 0,
+      "restarted": true
+    }
+  ],
+  "wire": [
+    {
+      "role": "调研",
+      "lean": true,
+      "input": 202,
+      "output": 229,
+      "packet": 206,
+      "local_ms": 197,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 8787,
+          "output": 227
+        }
+      }
+    },
+    {
+      "role": "调研",
+      "lean": true,
+      "input": 249,
+      "output": 280,
+      "packet": 257,
+      "local_ms": 183,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 340,
+          "output": 278
+        }
+      }
+    },
+    {
+      "role": "调研",
+      "lean": true,
+      "input": 252,
+      "output": 275,
+      "packet": 252,
+      "local_ms": 194,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 323,
+          "output": 273
+        }
+      }
+    },
+    {
+      "role": "调研",
+      "lean": false,
+      "input": 451,
+      "output": 279,
+      "packet": 256,
+      "local_ms": 166,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 315,
+          "output": 277
+        }
+      }
+    },
+    {
+      "role": "产品",
+      "lean": false,
+      "input": 709,
+      "output": 287,
+      "packet": 264,
+      "local_ms": 191,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 331,
+          "output": 285
+        }
+      }
+    },
+    {
+      "role": "写作",
+      "lean": false,
+      "input": 619,
+      "output": 359,
+      "packet": 336,
+      "local_ms": 180,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 316,
+          "output": 357
+        }
+      }
+    },
+    {
+      "role": "调研",
+      "lean": true,
+      "input": 249,
+      "output": 279,
+      "packet": 256,
+      "local_ms": 181,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 338,
+          "output": 277
+        }
+      }
+    },
+    {
+      "role": "产品",
+      "lean": true,
+      "input": 133,
+      "output": 287,
+      "packet": 264,
+      "local_ms": 184,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 344,
+          "output": 285
+        }
+      }
+    },
+    {
+      "role": "写作",
+      "lean": true,
+      "input": 271,
+      "output": 359,
+      "packet": 336,
+      "local_ms": 188,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 323,
+          "output": 357
+        }
+      }
+    },
+    {
+      "role": "调研",
+      "lean": false,
+      "input": 442,
+      "output": 281,
+      "packet": 258,
+      "local_ms": 180,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 352,
+          "output": 279
+        }
+      }
+    },
+    {
+      "role": "产品",
+      "lean": false,
+      "input": 703,
+      "output": 289,
+      "packet": 266,
+      "local_ms": 193,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 331,
+          "output": 287
+        }
+      }
+    },
+    {
+      "role": "写作",
+      "lean": false,
+      "input": 604,
+      "output": 352,
+      "packet": 329,
+      "local_ms": 188,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 332,
+          "output": 350
+        }
+      }
+    },
+    {
+      "role": "调研",
+      "lean": true,
+      "input": 249,
+      "output": 281,
+      "packet": 258,
+      "local_ms": 178,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 333,
+          "output": 279
+        }
+      }
+    },
+    {
+      "role": "产品",
+      "lean": true,
+      "input": 133,
+      "output": 289,
+      "packet": 266,
+      "local_ms": 190,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 327,
+          "output": 287
+        }
+      }
+    },
+    {
+      "role": "写作",
+      "lean": true,
+      "input": 263,
+      "output": 352,
+      "packet": 329,
+      "local_ms": 178,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 328,
+          "output": 350
+        }
+      }
+    },
+    {
+      "role": "调研",
+      "lean": true,
+      "input": 249,
+      "output": 281,
+      "packet": 258,
+      "local_ms": 178,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 324,
+          "output": 279
+        }
+      }
+    },
+    {
+      "role": "产品",
+      "lean": true,
+      "input": 133,
+      "output": 289,
+      "packet": 266,
+      "local_ms": 167,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 326,
+          "output": 287
+        }
+      }
+    },
+    {
+      "role": "写作",
+      "lean": true,
+      "input": 263,
+      "output": 352,
+      "packet": 329,
+      "local_ms": 186,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 326,
+          "output": 350
+        }
+      }
+    },
+    {
+      "role": "调研",
+      "lean": true,
+      "input": 249,
+      "output": 281,
+      "packet": 258,
+      "local_ms": 173,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 310,
+          "output": 279
+        }
+      }
+    },
+    {
+      "role": "产品",
+      "lean": true,
+      "input": 133,
+      "output": 289,
+      "packet": 266,
+      "local_ms": 176,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 307,
+          "output": 287
+        }
+      }
+    },
+    {
+      "role": "写作",
+      "lean": true,
+      "input": 263,
+      "output": 352,
+      "packet": 329,
+      "local_ms": 179,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 314,
+          "output": 350
+        }
+      }
+    },
+    {
+      "role": "调研",
+      "lean": true,
+      "input": 249,
+      "output": 281,
+      "packet": 258,
+      "local_ms": 186,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 331,
+          "output": 279
+        }
+      }
+    },
+    {
+      "role": "产品",
+      "lean": true,
+      "input": 133,
+      "output": 289,
+      "packet": 266,
+      "local_ms": 180,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 340,
+          "output": 287
+        }
+      }
+    },
+    {
+      "role": "写作",
+      "lean": true,
+      "input": 263,
+      "output": 352,
+      "packet": 329,
+      "local_ms": 174,
+      "peers": {
+        "guest": {
+          "identical": true,
+          "elapsed_ms": 322,
+          "output": 350
+        }
+      }
+    }
+  ],
+  "components": {
+    "relay_worker.py": "418d3647d2018fb8bfe3d2582904007bc543ef4a7983a3de3867b4374aff0c8f",
+    "relay_jobs.py": "e2e2a36329aaf4bd19825d15bba3a048c7e2a2fd3d06c222608c08007eae858d",
+    "tools/relay_platform40.py": "56aecccde8d5f08d7c7cd697b808c47f3fc2e49fd44c3dada4222861fecaa816"
+  },
+  "exe_sha256": null
+}

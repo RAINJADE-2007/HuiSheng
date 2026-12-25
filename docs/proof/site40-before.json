@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-25T06:50:41.010269+00:00",
+  "suite": "test_site40.VenueChecks",
+  "synthetic_users": true,
+  "ran": 20,
+  "passed": 14,
+  "files": {
+    "club_inquiry.py": "2d05fa89b1993b6463894bde5e8f02a7c23b1020787d419001301be2c9a300cc",
+    "club_clips.py": "0022462846fd5a3763db1fc7a91063de3ca34dc293a71d28d5746ae4a6bcd5fc",
+    "club_tasks.py": "88be4bcf2b8894110c3e4a2b638e964d354567f84edab85fc55edc5deab4bf0a",
+    "showcase.py": "597a7345bb767ef32bed2cfa5eb94d0e8792fd4a54bb008fd6620ee60b8aea89",
+    "public_history.py": "e71acb192587e41294757099f11a8c8cb287f73e06f27467b956ef491d6bdb65",
+    "demo/views.js": "b9940a00a4b66b7db6ac70dec516ee74a49240da636a0757c5a1a2fd56c0902e",
+    "test_site40.py": "3df3f64852d2587d0696aa4a5ad40cb1e3adc593e3649df6f323f18cf98886bd"
+  },
+  "errors": [],
+  "failures": [
+    [
+      "test_site40.VenueChecks.test_different_field",
+      "AssertionError: ValueError not raised"
+    ],
+    [
+      "test_site40.VenueChecks.test_gate_sign",
+      "AssertionError: 'E-8a47faa4facf43d5' unexpectedly found in {'E-8a47faa4facf43d5': '涉及场地。当前裁决为「图书馆报告厅」。请退回这一条，在场地提案中复核，不能通过补充摘录变更裁决。'}"
+    ],
+    [
+      "test_site40.VenueChecks.test_indirect",
+      "AssertionError: ValueError not raised"
+    ],
+    [
+      "test_site40.VenueChecks.test_pen",
+      "AssertionError: 'E-1644d3fc4460412f' unexpectedly found in {'E-1644d3fc4460412f': '涉及场地。当前裁决为「图书馆报告厅」。请退回这一条，在场地提案中复核，不能通过补充摘录变更裁决。'}"
+    ],
+    [
+      "test_site40.VenueChecks.test_people",
+      "AssertionError: 'E-ef40b28dedd2453d' unexpectedly found in {'E-ef40b28dedd2453d': '涉及场地。当前裁决为「图书馆报告厅」。请退回这一条，在场地提案中复核，不能通过补充摘录变更裁决。'}"
+    ],
+    [
+      "test_site40.VenueChecks.test_time",
+      "AssertionError: 'E-57030813da16469e' unexpectedly found in {'E-57030813da16469e': '涉及场地。当前裁决为「图书馆报告厅」。请退回这一条，在场地提案中复核，不能通过补充摘录变更裁决。'}"
+    ]
+  ]
+}

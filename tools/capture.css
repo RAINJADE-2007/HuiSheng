@@ -1,0 +1,6 @@
+/* The recorder only adds a moving pointer to the actual browser viewport. */
+#pointerFilm{position:fixed;z-index:99999;top:0;left:0;transform:translate(50px,40px);pointer-events:none;width:27px;height:27px;transition:transform .32s cubic-bezier(.28,.71,.28,1);border-radius:50%;border:2px solid white;background:#df703ce0;box-shadow:0 0 0 6px #ef9b463c,0 1px 5px #0d343d52;}
+#pointerFilm::before{content:"";background:white;border-radius:50%;position:absolute;inset:8px}
+#pointerFilm::after{content:"";border-radius:50%;border:3px solid #e89139;position:absolute;inset:-6px;opacity:0}
+#pointerFilm.pulse::after{animation:tapFilm .48s ease}
+@keyframes tapFilm{0%{opacity:1}100%{opacity:0;transform:scale(1.95)}}

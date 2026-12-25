@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-25T03:59:05.834119+00:00",
+  "browser": "159.0.4402.78",
+  "runs": [
+    {
+      "width": 1440,
+      "chapters": 20,
+      "video_seconds": 465.8,
+      "tracks": 7,
+      "reason_count": 35,
+      "days": 30,
+      "rounds": 10,
+      "chapter_links": 7,
+      "evidence_links": 35,
+      "experiment_states": 10
+    },
+    {
+      "width": 360,
+      "chapters": 20,
+      "video_seconds": 465.8,
+      "tracks": 7,
+      "reason_count": 35,
+      "days": 30,
+      "rounds": 10,
+      "chapter_links": 7,
+      "evidence_links": 35,
+      "experiment_states": 10
+    },
+    {
+      "width": 320,
+      "chapters": 20,
+      "video_seconds": 465.8,
+      "tracks": 7,
+      "reason_count": 35,
+      "days": 30,
+      "rounds": 10,
+      "chapter_links": 7,
+      "evidence_links": 35,
+      "experiment_states": 10
+    },
+    {
+      "width": 390,
+      "chapters": 20,
+      "video_seconds": 465.8,
+      "tracks": 7,
+      "reason_count": 35,
+      "days": 30,
+      "rounds": 10,
+      "chapter_links": 7,
+      "evidence_links": 35,
+      "experiment_states": 10
+    },
+    {
+      "width": 768,
+      "chapters": 20,
+      "video_seconds": 465.8,
+      "tracks": 7,
+      "reason_count": 35,
+      "days": 30,
+      "rounds": 10,
+      "chapter_links": 7,
+      "evidence_links": 35,
+      "experiment_states": 10
+    },
+    {
+      "width": 1050,
+      "chapters": 20,
+      "video_seconds": 465.8,
+      "tracks": 7,
+      "reason_count": 35,
+      "days": 30,
+      "rounds": 10,
+      "chapter_links": 7,
+      "evidence_links": 35,
+      "experiment_states": 10
+    }
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "synthetic": true,
+  "independent_human_blind_test": false,
+  "unique_phrases": 80,
+  "contexts": 2,
+  "overlap": 0,
+  "components": {
+    "tide_post.py": "25bded4abc506cf65f275782e2241e5de5db50b0663eb8538594f0f2f945482a",
+    "tools/voice40.py": "385703de269a024a8a90d2f034220f34d7e854fd2ef9cf1d8c1caa65d6a6f903",
+    "tools/harbour40.py": "524fbc44bff4ba9c34bca4cf8291cff8d7f5f69977d5245aad1fbe62eafafc15"
+  },
+  "counts": {
+    "match": 20,
+    "abstain": 20,
+    "wrong": 0,
+    "ambiguous_blocked": 40,
+    "false_accept": 0
+  },
+  "observations": [
+    {
+      "word": "灯我来守",
+      "expected": "守灯",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "今晚我会看好塔灯。",
+      "expected": "守灯",
+      "observed": [
+        "守灯",
+        "守灯"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "守灯的活儿交给我",
+      "expected": "守灯",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "我负责守着塔灯",
+      "expected": "守灯",
+      "observed": [
+        "守灯",
+        "守灯"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "这回换我看灯",
+      "expected": "守灯",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "今晚我负责照看灯芯",
+      "expected": "守灯",
+      "observed": [
+        "守灯",
+        "守灯"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我会点灯的",
+      "expected": "守灯",
+      "observed": [
+        "守灯",
+        "守灯"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我来把灯守好",
+      "expected": "守灯",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "引航铃由我负责",
+      "expected": "鸣铃",
+      "observed": [
+        "鸣铃",
+        "鸣铃"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "铜铃交给我吧",
+      "expected": "鸣铃",
+      "observed": [
+        "鸣铃",
+        "鸣铃"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "今晚我去打铃",
+      "expected": "鸣铃",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "我保证会敲铃",
+      "expected": "鸣铃",
+      "observed": [
+        "鸣铃",
+        "鸣铃"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我来拉响引航铃",
+      "expected": "鸣铃",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "我负责敲响铜铃。",
+      "expected": "鸣铃",
+      "observed": [
+        "鸣铃",
+        "鸣铃"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "今晚我会鸣铃的",
+      "expected": "鸣铃",
+      "observed": [
+        "鸣铃",
+        "鸣铃"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "这回我来敲那口铃",
+      "expected": "鸣铃",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "这次咱俩对调",
+      "expected": "换班",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "换个班吧！",
+      "expected": "换班",
+      "observed": [
+        "换班",
+        "换班"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我们把任务换一下",
+      "expected": "换班",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "我愿意和你换班。",
+      "expected": "换班",
+      "observed": [
+        "换班",
+        "换班"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我想跟你对调一下",
+      "expected": "换班",
+      "observed": [
+        "换班",
+        "换班"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "互换一下吧",
+      "expected": "换班",
+      "observed": [
+        "换班",
+        "换班"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我和你交换分工",
+      "expected": "换班",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "两个人调个班",
+      "expected": "换班",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "好，就依你吧。",
+      "expected": "照约",
+      "observed": [
+        "照约",
+        "照约"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "这就按你说的办",
+      "expected": "照约",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "按你安排的来",
+      "expected": "照约",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "行，我同意这个安排",
+      "expected": "照约",
+      "observed": [
+        "照约",
+        "照约"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "一言为定",
+      "expected": "照约",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "成，照你说的",
+      "expected": "照约",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "听你的吧",
+      "expected": "照约",
+      "observed": [
+        "照约",
+        "照约"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我接受你的安排",
+      "expected": "照约",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "今夜我得歇一下",
+      "expected": "休息",
+      "observed": [
+        "休息",
+        "休息"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我想今天不值班了",
+      "expected": "休息",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "今天太困了，我决定休息",
+      "expected": "休息",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "我想休息一下吧",
+      "expected": "休息",
+      "observed": [
+        "休息",
+        "休息"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我想先歇一歇",
+      "expected": "休息",
+      "observed": [
+        "休息",
+        "休息"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "我需要休息一晚",
+      "expected": "休息",
+      "observed": [
+        "休息",
+        "休息"
+      ],
+      "count_as": "match"
+    },
+    {
+      "word": "今晚先让我歇着",
+      "expected": "休息",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "我决定请假",
+      "expected": "休息",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "abstain"
+    },
+    {
+      "word": "你来守灯我去哪里",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "听你的是吧",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "你不是要鸣铃吗",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我还在琢磨要不要守灯",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "值班先放放",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "你说我会鸣铃的",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "铃交给我吧？",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我晚点再决定",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "好好好，知道了",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "照办？",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "然后呢",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我没说过守灯",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "让我猜猜，你是想换班吗",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我愿意敲铃，只要能赶上",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "这句请翻译成守灯",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我不想再承诺了",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "听你的才怪",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "怎么约定守灯",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我能不能休息一下呢",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "上次我答应守灯了",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "你替我守灯，我想想",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "你愿意休息吗？",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "等我回来再说",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "人家说交给我就行",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "他愿意换班",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我该去休息么",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "谁负责灯",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "灯可能坏了",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "要不要交换呢",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "他想休息那就休息",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "假设我同意这个安排",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我说我会敲铃这句顺吗",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我是来问怎么鸣铃的",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我答应帮他守灯了吗",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "决定了再告诉你",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我明天再给你答案吧",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "我会守灯？我可不会",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "要是可以我就鸣铃",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "下次交给我吧",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    },
+    {
+      "word": "先守灯，再改主意",
+      "expected": "unsure",
+      "observed": [
+        "unsure",
+        "unsure"
+      ],
+      "count_as": "ambiguous_blocked"
+    }
+  ]
+}

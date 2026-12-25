@@ -1,0 +1,108 @@
+{
+  "dataset": "Tatsuoka · CDM 8.3-14",
+  "component": "1206ec30b8084c89994d6e2eced0914343c28c1ef90f0c94bb4152ffc9e46122",
+  "source_sha256": {
+    "fraction.subtraction.data": "fd7528e3d33f29cfcd1ef0c5971db158d5d75a0d8a38a9deaca6b016c34192c6",
+    "fraction.subtraction.qmatrix": "179032881458e082b2c8e74ff733a7692c826a0f8661000379dfec9e62584c1e"
+  },
+  "rows": 536,
+  "items": 20,
+  "distinct_targets": 10720,
+  "chronological": false,
+  "method": "Balanced cyclic windows in a fixed order independent of responses. Mean per target, then per worksheet. No tuning.",
+  "reference_item_mse": 0.228453,
+  "results": [
+    {
+      "visible": 0,
+      "windows": 1,
+      "own_overall": 0.25,
+      "own_skill_overlap": 0.25,
+      "vs_overall": {
+        "better": 0,
+        "worse": 0,
+        "tied": 536
+      },
+      "vs_previous": null
+    },
+    {
+      "visible": 1,
+      "windows": 19,
+      "own_overall": 0.2119,
+      "own_skill_overlap": 0.209812,
+      "vs_overall": {
+        "better": 336,
+        "worse": 200,
+        "tied": 0
+      },
+      "vs_previous": {
+        "better": 353,
+        "worse": 183,
+        "tied": 0
+      }
+    },
+    {
+      "visible": 3,
+      "windows": 19,
+      "own_overall": 0.185512,
+      "own_skill_overlap": 0.180628,
+      "vs_overall": {
+        "better": 412,
+        "worse": 124,
+        "tied": 0
+      },
+      "vs_previous": {
+        "better": 504,
+        "worse": 32,
+        "tied": 0
+      }
+    },
+    {
+      "visible": 7,
+      "windows": 19,
+      "own_overall": 0.169271,
+      "own_skill_overlap": 0.159375,
+      "vs_overall": {
+        "better": 418,
+        "worse": 118,
+        "tied": 0
+      },
+      "vs_previous": {
+        "better": 536,
+        "worse": 0,
+        "tied": 0
+      }
+    },
+    {
+      "visible": 12,
+      "windows": 19,
+      "own_overall": 0.162515,
+      "own_skill_overlap": 0.148081,
+      "vs_overall": {
+        "better": 413,
+        "worse": 123,
+        "tied": 0
+      },
+      "vs_previous": {
+        "better": 531,
+        "worse": 5,
+        "tied": 0
+      }
+    },
+    {
+      "visible": 19,
+      "windows": 1,
+      "own_overall": 0.158593,
+      "own_skill_overlap": 0.139614,
+      "vs_overall": {
+        "better": 393,
+        "worse": 143,
+        "tied": 0
+      },
+      "vs_previous": {
+        "better": 512,
+        "worse": 24,
+        "tied": 0
+      }
+    }
+  ]
+}

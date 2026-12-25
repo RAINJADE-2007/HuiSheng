@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-25T06:54:31.189275+00:00",
+  "hosts": 1,
+  "wsl": true,
+  "binary": true,
+  "local_python": null,
+  "peer_python": "3.12.3",
+  "scope": "Independent archives. Local HTTP plus pipe as manual courier. No LAN, no user account verification.",
+  "runs": [
+    {
+      "sender": "Windows",
+      "receiver": "Linux",
+      "requests": 31,
+      "stale_after_withdrawal_blocked": true,
+      "void_blocked": true,
+      "mixed_request_blocked": true,
+      "duplicate_release_blocked": true,
+      "single_use": true,
+      "only_own_tasks": true,
+      "receipt_verified": true,
+      "old_signoff_gone": true
+    },
+    {
+      "sender": "Linux",
+      "receiver": "Windows",
+      "requests": 31,
+      "stale_after_withdrawal_blocked": true,
+      "void_blocked": true,
+      "mixed_request_blocked": true,
+      "duplicate_release_blocked": true,
+      "single_use": true,
+      "only_own_tasks": true,
+      "receipt_verified": true,
+      "old_signoff_gone": true
+    }
+  ],
+  "files": {
+    "club_bridge.py": "a044455a099fe8198bf5cd419b9d903759d99d8c9281dcc3435d3cb533cc143d",
+    "club_clips.py": "ebf83bd6622bc2977e255a00b0f70e51c1059f37b23fe2953a2398e73118c9f7",
+    "club_inquiry.py": "2d05fa89b1993b6463894bde5e8f02a7c23b1020787d419001301be2c9a300cc",
+    "demo_server.py": "a97b5a9d0ac0b1beb295d52d47ce09b18f4b94d3965268f9f2937ef428071f6b",
+    "showcase.py": "597a7345bb767ef32bed2cfa5eb94d0e8792fd4a54bb008fd6620ee60b8aea89"
+  },
+  "sha256": "a189891f88976d31cec0fb7e4e0d9e1607da5833f23d66e1912c74762eaed124"
+}

@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-25T06:39:59.135198+00:00",
+  "suite": "test_packet40.CostAndDecision",
+  "synthetic_users": true,
+  "ran": 5,
+  "passed": 5,
+  "files": {
+    "relay_worker.py": "3d784e33d052eafc257faefe870af5599572f6ed882edc03c19e28b1f8ba9530",
+    "relay_jobs.py": "bf6d4f68ab491c8baa47bb62dec8ab1383926d3592e0cea3ea3f412ff42e7da9",
+    "showcase.py": "597a7345bb767ef32bed2cfa5eb94d0e8792fd4a54bb008fd6620ee60b8aea89",
+    "demo/views.js": "b9940a00a4b66b7db6ac70dec516ee74a49240da636a0757c5a1a2fd56c0902e",
+    "test_packet40.py": "9b672c29f883e9bd6b85045e75020294c8f4e9c71d8b745aa29ee2947dc6f2d3"
+  },
+  "errors": [],
+  "failures": []
+}

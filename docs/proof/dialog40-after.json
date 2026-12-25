@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-25T06:37:29.281631+00:00",
+  "suite": "test_dialog40.Clarify",
+  "synthetic_users": true,
+  "ran": 6,
+  "passed": 6,
+  "files": {
+    "tide_post.py": "25bded4abc506cf65f275782e2241e5de5db50b0663eb8538594f0f2f945482a",
+    "showcase.py": "597a7345bb767ef32bed2cfa5eb94d0e8792fd4a54bb008fd6620ee60b8aea89",
+    "question_trial.py": "1767a34c41a7e6f57a191c53173fca145f1bb68f94b8039a83aacaeb96ef1b28",
+    "demo/views.js": "11a4d7769768fa024da2248f65de9b6032e596a3ec026149bd95d4cbcbb1582c",
+    "test_dialog40.py": "3e5d9ed83ed6f0fc48f8f65d5cda0505d59cb59357bb03d4782bc1e4675418ba"
+  },
+  "errors": [],
+  "failures": []
+}

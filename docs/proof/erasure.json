@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-25T01:48:52.434482+00:00",
+  "checks": [
+    {
+      "mode": "local plaintext",
+      "stages": [
+        "偏好",
+        "目标",
+        "笔记"
+      ],
+      "matching_files_before": [
+        1,
+        1,
+        1
+      ],
+      "matching_files_after": [
+        0,
+        0,
+        0
+      ],
+      "matching_files_after_reopen": [
+        0,
+        0,
+        0
+      ],
+      "impact_checks": [
+        10,
+        10,
+        11
+      ],
+      "responses_per_sweep": 11,
+      "unrelated_retained": true,
+      "temporary_sqlite_after_close": 0
+    },
+    {
+      "mode": "Windows protected",
+      "stages": [
+        "偏好",
+        "目标",
+        "笔记"
+      ],
+      "matching_files_before": [
+        1,
+        1,
+        1
+      ],
+      "matching_files_after": [
+        0,
+        0,
+        0
+      ],
+      "matching_files_after_reopen": [
+        0,
+        0,
+        0
+      ],
+      "impact_checks": [
+        10,
+        10,
+        11
+      ],
+      "responses_per_sweep": 11,
+      "unrelated_retained": true,
+      "temporary_sqlite_after_close": 0
+    }
+  ],
+  "scope": "三条独立虚构标记与一条保留对照。扫描存档工作目录中的 UTF-8、UTF-16LE、UTF-16BE、JSON 转义字节。仅检查应用可见文件和回答，排除已释放的磁盘扇区、进程内存、外部副本与云端。"
+}

@@ -1,0 +1,264 @@
+{
+  "at": "2026-12-25T01:41:14.692492+00:00",
+  "scope": "合成案例。进程内直接调用三站规则，另有 9 次子进程测试。按最终交付核对方案、理由、任务与来源。字节只比较两处交接内容，并列出取证。排除进程和平台网络成本。",
+  "valid": 24,
+  "invalid": {
+    "错误方案": 24,
+    "遗漏待办": 24,
+    "混入陌生来源": 24,
+    "缺少出处": 24,
+    "跨项目": 24,
+    "混入私稿": 24,
+    "误标确认方": 24,
+    "遗漏待办编号": 24
+  },
+  "invalid_rejected": 192,
+  "pending": 36,
+  "totals": {
+    "packets": 12620,
+    "refetch": 16488,
+    "fulltwice": 43752
+  },
+  "cases": [
+    {
+      "area": "展厅",
+      "shared": false,
+      "pending": 1,
+      "pick": "大字优先",
+      "review": false,
+      "packets": 444,
+      "refetch": 478,
+      "fulltwice": 1340
+    },
+    {
+      "area": "步道",
+      "shared": false,
+      "pending": 1,
+      "pick": "大字优先",
+      "review": true,
+      "packets": 444,
+      "refetch": 478,
+      "fulltwice": 1340
+    },
+    {
+      "area": "离线馆",
+      "shared": false,
+      "pending": 1,
+      "pick": "大字优先",
+      "review": true,
+      "packets": 445,
+      "refetch": 478,
+      "fulltwice": 1340
+    },
+    {
+      "area": "展厅",
+      "shared": false,
+      "pending": 1,
+      "pick": "语音优先",
+      "review": true,
+      "packets": 446,
+      "refetch": 470,
+      "fulltwice": 1340
+    },
+    {
+      "area": "步道",
+      "shared": false,
+      "pending": 1,
+      "pick": "语音优先",
+      "review": false,
+      "packets": 448,
+      "refetch": 470,
+      "fulltwice": 1340
+    },
+    {
+      "area": "离线馆",
+      "shared": false,
+      "pending": 1,
+      "pick": "语音优先",
+      "review": true,
+      "packets": 448,
+      "refetch": 470,
+      "fulltwice": 1340
+    },
+    {
+      "area": "展厅",
+      "shared": false,
+      "pending": 2,
+      "pick": "大字优先",
+      "review": false,
+      "packets": 528,
+      "refetch": 660,
+      "fulltwice": 1766
+    },
+    {
+      "area": "步道",
+      "shared": false,
+      "pending": 2,
+      "pick": "大字优先",
+      "review": true,
+      "packets": 528,
+      "refetch": 660,
+      "fulltwice": 1766
+    },
+    {
+      "area": "离线馆",
+      "shared": false,
+      "pending": 2,
+      "pick": "大字优先",
+      "review": true,
+      "packets": 529,
+      "refetch": 660,
+      "fulltwice": 1766
+    },
+    {
+      "area": "展厅",
+      "shared": false,
+      "pending": 2,
+      "pick": "语音优先",
+      "review": true,
+      "packets": 530,
+      "refetch": 652,
+      "fulltwice": 1766
+    },
+    {
+      "area": "步道",
+      "shared": false,
+      "pending": 2,
+      "pick": "语音优先",
+      "review": false,
+      "packets": 532,
+      "refetch": 652,
+      "fulltwice": 1766
+    },
+    {
+      "area": "离线馆",
+      "shared": false,
+      "pending": 2,
+      "pick": "语音优先",
+      "review": true,
+      "packets": 532,
+      "refetch": 652,
+      "fulltwice": 1766
+    },
+    {
+      "area": "展厅",
+      "shared": true,
+      "pending": 1,
+      "pick": "大字优先",
+      "review": false,
+      "packets": 520,
+      "refetch": 722,
+      "fulltwice": 1880
+    },
+    {
+      "area": "步道",
+      "shared": true,
+      "pending": 1,
+      "pick": "大字优先",
+      "review": true,
+      "packets": 520,
+      "refetch": 722,
+      "fulltwice": 1880
+    },
+    {
+      "area": "离线馆",
+      "shared": true,
+      "pending": 1,
+      "pick": "大字优先",
+      "review": true,
+      "packets": 521,
+      "refetch": 722,
+      "fulltwice": 1880
+    },
+    {
+      "area": "展厅",
+      "shared": true,
+      "pending": 1,
+      "pick": "语音优先",
+      "review": true,
+      "packets": 522,
+      "refetch": 714,
+      "fulltwice": 1880
+    },
+    {
+      "area": "步道",
+      "shared": true,
+      "pending": 1,
+      "pick": "语音优先",
+      "review": false,
+      "packets": 524,
+      "refetch": 714,
+      "fulltwice": 1880
+    },
+    {
+      "area": "离线馆",
+      "shared": true,
+      "pending": 1,
+      "pick": "语音优先",
+      "review": true,
+      "packets": 524,
+      "refetch": 714,
+      "fulltwice": 1880
+    },
+    {
+      "area": "展厅",
+      "shared": true,
+      "pending": 2,
+      "pick": "大字优先",
+      "review": false,
+      "packets": 604,
+      "refetch": 904,
+      "fulltwice": 2306
+    },
+    {
+      "area": "步道",
+      "shared": true,
+      "pending": 2,
+      "pick": "大字优先",
+      "review": true,
+      "packets": 604,
+      "refetch": 904,
+      "fulltwice": 2306
+    },
+    {
+      "area": "离线馆",
+      "shared": true,
+      "pending": 2,
+      "pick": "大字优先",
+      "review": true,
+      "packets": 605,
+      "refetch": 904,
+      "fulltwice": 2306
+    },
+    {
+      "area": "展厅",
+      "shared": true,
+      "pending": 2,
+      "pick": "语音优先",
+      "review": true,
+      "packets": 606,
+      "refetch": 896,
+      "fulltwice": 2306
+    },
+    {
+      "area": "步道",
+      "shared": true,
+      "pending": 2,
+      "pick": "语音优先",
+      "review": false,
+      "packets": 608,
+      "refetch": 896,
+      "fulltwice": 2306
+    },
+    {
+      "area": "离线馆",
+      "shared": true,
+      "pending": 2,
+      "pick": "语音优先",
+      "review": true,
+      "packets": 608,
+      "refetch": 896,
+      "fulltwice": 2306
+    }
+  ]
+}

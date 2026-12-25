@@ -1,0 +1,5 @@
+# QA snapshots verify exact bytes of the original release across Windows and Unix.
+* -text
+*.pdf binary
+*.jpg binary
+*.png binary

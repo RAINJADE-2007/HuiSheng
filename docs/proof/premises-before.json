@@ -1,0 +1,462 @@
+{
+  "calendar": "2026-12-24",
+  "scope": "固定合成开发集。严格匹配有序引用，非独立用户评测。编号对应 LOG 行序。",
+  "suite_sha256": "7f2c8a23c766cf33d8d9967202ebb506ecccd8061c9d0d78a66b3ac9696a7e81",
+  "archive_sha256": "fabad0c75c8abaf91e789b7081596377d0b876d0da8f94c8db14fb55f218e8b6",
+  "all": [
+    15,
+    42
+  ],
+  "positive": [
+    7,
+    24
+  ],
+  "negative": [
+    8,
+    18
+  ],
+  "results": [
+    {
+      "type": "事件不存在",
+      "question": "星港计划为什么取消游园会",
+      "previous": null,
+      "expected": [],
+      "found": [
+        1,
+        2
+      ],
+      "correct": false
+    },
+    {
+      "type": "错误前提",
+      "question": "潮汐计划为何搬出教室",
+      "previous": null,
+      "expected": [],
+      "found": [
+        "S-journal",
+        "S-chat"
+      ],
+      "correct": false
+    },
+    {
+      "type": "缺条件",
+      "question": "潮汐计划的发布真的因为缺钱吗",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "错误对象",
+      "question": "潮汐计划为什么推迟演唱会",
+      "previous": null,
+      "expected": [],
+      "found": [
+        "S-journal",
+        "S-chat"
+      ],
+      "correct": false
+    },
+    {
+      "type": "缺地点",
+      "question": "候鸟小队为什么搬去南岸",
+      "previous": null,
+      "expected": [],
+      "found": [
+        7,
+        8
+      ],
+      "correct": false
+    },
+    {
+      "type": "缺事实",
+      "question": "星港二期为什么取消招标",
+      "previous": null,
+      "expected": [],
+      "found": [
+        5,
+        18,
+        19
+      ],
+      "correct": false
+    },
+    {
+      "type": "多人同题",
+      "question": "读书会为什么推迟发布",
+      "previous": null,
+      "expected": [],
+      "found": [
+        "S-reading"
+      ],
+      "correct": false
+    },
+    {
+      "type": "错误前提",
+      "question": "星港计划为什么停电",
+      "previous": null,
+      "expected": [],
+      "found": [
+        1,
+        2
+      ],
+      "correct": false
+    },
+    {
+      "type": "多余任务",
+      "question": "潮汐计划下一步谁来验收",
+      "previous": null,
+      "expected": [],
+      "found": [
+        "S-minutes"
+      ],
+      "correct": false
+    },
+    {
+      "type": "多余任务",
+      "question": "谁接手了星港计划的展板复测",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "多余任务",
+      "question": "谁在跟场地预约",
+      "previous": "潮汐计划",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "地点冲突",
+      "question": "星港二期把路标搬去了哪里",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "资料不足",
+      "question": "星港计划里有没有人提到断电",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "时间冲突",
+      "question": "星港计划上周发生了什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "项目冲突",
+      "question": "星港二期里有没有断网",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "无记录",
+      "question": "候鸟小队里谁把望远镜交给了船长",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "错误先决条件",
+      "question": "青苔读书会为什么变更课表",
+      "previous": null,
+      "expected": [],
+      "found": [
+        13
+      ],
+      "correct": false
+    },
+    {
+      "type": "未知项目",
+      "question": "为什么推迟游园会",
+      "previous": "潮汐计划",
+      "expected": [],
+      "found": [
+        "S-journal",
+        "S-chat"
+      ],
+      "correct": false
+    },
+    {
+      "type": "时间",
+      "question": "星港计划最早留下的记录是什么",
+      "previous": null,
+      "expected": [
+        1
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "时间",
+      "question": "星港计划最后一条笔记是什么",
+      "previous": null,
+      "expected": [
+        17
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "时间",
+      "question": "候鸟小队最早的决定",
+      "previous": null,
+      "expected": [
+        8
+      ],
+      "found": [
+        8
+      ],
+      "correct": true
+    },
+    {
+      "type": "时间",
+      "question": "星港二期最近一次的决定",
+      "previous": null,
+      "expected": [
+        19
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "发言",
+      "question": "给我找一下星港计划里哪次说没信号",
+      "previous": null,
+      "expected": [
+        1
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "同义",
+      "question": "星港计划里有没有断网",
+      "previous": null,
+      "expected": [
+        1
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "同义",
+      "question": "潮汐计划中提到网络中断了吗",
+      "previous": null,
+      "expected": [
+        "S-journal"
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "同义",
+      "question": "潮汐计划上周为什么没发版",
+      "previous": null,
+      "expected": [
+        "S-journal",
+        "S-chat"
+      ],
+      "found": [
+        "S-journal",
+        "S-chat"
+      ],
+      "correct": true
+    },
+    {
+      "type": "同义",
+      "question": "星港计划当时为什么推迟试航",
+      "previous": null,
+      "expected": [
+        1,
+        2
+      ],
+      "found": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "type": "地点",
+      "question": "星港二期最后把展板搬去哪了",
+      "previous": null,
+      "expected": [
+        19
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "地点",
+      "question": "候鸟小队后来改在哪儿观鸟",
+      "previous": null,
+      "expected": [
+        8
+      ],
+      "found": [
+        14,
+        16,
+        21
+      ],
+      "correct": false
+    },
+    {
+      "type": "地点",
+      "question": "请问读书会本月改到哪儿了",
+      "previous": null,
+      "expected": [
+        "S-reading"
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "地点",
+      "question": "星港二期最早把试用地点改到哪里了",
+      "previous": null,
+      "expected": [
+        5
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "项目承接",
+      "question": "谁接手了星港二期的展板复测",
+      "previous": null,
+      "expected": [
+        6
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "项目承接",
+      "question": "星港计划是谁在跟试航反馈",
+      "previous": null,
+      "expected": [
+        24
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "项目承接",
+      "question": "星港计划后来谁负责收集试航反馈",
+      "previous": null,
+      "expected": [
+        24
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "项目承接",
+      "question": "候鸟小队谁在跟观察日志",
+      "previous": null,
+      "expected": [
+        16
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "交付关系",
+      "question": "后来谁把纸质航线图交给了船长",
+      "previous": "星港计划",
+      "expected": [
+        23
+      ],
+      "found": [
+        17,
+        23,
+        24
+      ],
+      "correct": false
+    },
+    {
+      "type": "交付关系",
+      "question": "星港计划是谁交付了纸质航线图",
+      "previous": null,
+      "expected": [
+        23
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "原因",
+      "question": "潮汐计划为什么推迟发布",
+      "previous": null,
+      "expected": [
+        "S-journal",
+        "S-chat"
+      ],
+      "found": [
+        "S-journal",
+        "S-chat"
+      ],
+      "correct": true
+    },
+    {
+      "type": "原因",
+      "question": "星港计划当初为何延期",
+      "previous": null,
+      "expected": [
+        1,
+        2
+      ],
+      "found": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "type": "原因从原文取",
+      "question": "星港计划的日记里提到没信号吗",
+      "previous": null,
+      "expected": [
+        1
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "口语问法",
+      "question": "青苔读书会下一本读什么",
+      "previous": null,
+      "expected": [
+        13
+      ],
+      "found": [
+        13
+      ],
+      "correct": true
+    },
+    {
+      "type": "同项目补充",
+      "question": "后来谁负责照片加日期",
+      "previous": "候鸟小队",
+      "expected": [
+        21
+      ],
+      "found": [
+        21
+      ],
+      "correct": true
+    }
+  ]
+}

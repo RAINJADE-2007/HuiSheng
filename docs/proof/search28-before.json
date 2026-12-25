@@ -1,0 +1,336 @@
+{
+  "calendar": "2026-12-24",
+  "scope": "固定合成开发集。严格匹配有序引用，非独立用户评测。编号对应 LOG 行序。",
+  "suite_sha256": "9cb88be57d1bafad398cc948014e2aaaf593ac6b0330e9a08f26c1716f43c212",
+  "archive_sha256": "fabad0c75c8abaf91e789b7081596377d0b876d0da8f94c8db14fb55f218e8b6",
+  "all": [
+    19,
+    28
+  ],
+  "positive": [
+    11,
+    18
+  ],
+  "negative": [
+    8,
+    10
+  ],
+  "results": [
+    {
+      "type": "追问",
+      "question": "水星小队后来有什么进展",
+      "previous": "潮汐计划",
+      "expected": [],
+      "found": [
+        "S-minutes"
+      ],
+      "correct": false
+    },
+    {
+      "type": "混问",
+      "question": "潮汐计划和银河计划分别有什么决定",
+      "previous": null,
+      "expected": [],
+      "found": [
+        "S-chat"
+      ],
+      "correct": false
+    },
+    {
+      "type": "混问",
+      "question": "读书会和星港计划有什么记录",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "短名",
+      "question": "星港有什么进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "短名",
+      "question": "候鸟有什么决定",
+      "previous": null,
+      "expected": [
+        8
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "追问",
+      "question": "后来有什么进展",
+      "previous": "星港计划",
+      "expected": [
+        17,
+        23,
+        24
+      ],
+      "found": [
+        17,
+        23,
+        24
+      ],
+      "correct": true
+    },
+    {
+      "type": "同义",
+      "question": "星港计划有没有断网",
+      "previous": null,
+      "expected": [
+        1
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "同义",
+      "question": "星港计划的验证结果",
+      "previous": null,
+      "expected": [
+        17
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "相似",
+      "question": "星港二期的决定",
+      "previous": null,
+      "expected": [
+        5,
+        19
+      ],
+      "found": [
+        5,
+        19
+      ],
+      "correct": true
+    },
+    {
+      "type": "原因",
+      "question": "星港计划为什么推迟",
+      "previous": null,
+      "expected": [
+        1,
+        2
+      ],
+      "found": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "type": "地点",
+      "question": "星港计划在东堤的进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "地点",
+      "question": "候鸟小队在北湖的进展",
+      "previous": null,
+      "expected": [
+        14
+      ],
+      "found": [
+        14,
+        16
+      ],
+      "correct": false
+    },
+    {
+      "type": "人名",
+      "question": "星港计划小棠的进展",
+      "previous": null,
+      "expected": [
+        23
+      ],
+      "found": [
+        23
+      ],
+      "correct": true
+    },
+    {
+      "type": "人名",
+      "question": "星港计划林舟负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "时间",
+      "question": "星港计划近7天的进展",
+      "previous": null,
+      "expected": [
+        23,
+        24
+      ],
+      "found": [
+        23,
+        24
+      ],
+      "correct": true
+    },
+    {
+      "type": "时间",
+      "question": "2026-10-23至2026-10-27星港计划有什么记录",
+      "previous": null,
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "found": [
+        1,
+        2,
+        3
+      ],
+      "correct": true
+    },
+    {
+      "type": "来源",
+      "question": "星港计划的笔记里有什么记录",
+      "previous": null,
+      "expected": [
+        4,
+        17
+      ],
+      "found": [
+        4,
+        17
+      ],
+      "correct": true
+    },
+    {
+      "type": "色彩",
+      "question": "星港计划的配色",
+      "previous": null,
+      "expected": [
+        4
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "type": "明确",
+      "question": "青苔读书会决定了什么",
+      "previous": null,
+      "expected": [
+        13
+      ],
+      "found": [
+        13
+      ],
+      "correct": true
+    },
+    {
+      "type": "人物",
+      "question": "候鸟小队由谁负责",
+      "previous": null,
+      "expected": [
+        16,
+        21
+      ],
+      "found": [
+        14,
+        16,
+        21
+      ],
+      "correct": false
+    },
+    {
+      "type": "合取",
+      "question": "2026-11-30候鸟小队纪要里陆遥负责什么",
+      "previous": null,
+      "expected": [
+        16
+      ],
+      "found": [
+        16
+      ],
+      "correct": true
+    },
+    {
+      "type": "追问",
+      "question": "这个项目为什么延期",
+      "previous": "星港计划",
+      "expected": [
+        1,
+        2
+      ],
+      "found": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "type": "空检索",
+      "question": "北湖有什么资料",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "拒答",
+      "question": "银河工程有什么消息",
+      "previous": "星港计划",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "色彩",
+      "question": "星港二期有什么颜色",
+      "previous": null,
+      "expected": [
+        5
+      ],
+      "found": [
+        5
+      ],
+      "correct": true
+    },
+    {
+      "type": "时源",
+      "question": "星港计划近7天的笔记有什么进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "type": "人名",
+      "question": "星港计划谁负责西堤的试航反馈",
+      "previous": null,
+      "expected": [
+        24
+      ],
+      "found": [
+        17,
+        23,
+        24
+      ],
+      "correct": false
+    },
+    {
+      "type": "消歧",
+      "question": "《海洋日记》有什么新的进展",
+      "previous": "候鸟小队",
+      "expected": [],
+      "found": [],
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-25T06:59:24.734755+00:00",
+  "binary": true,
+  "runs": [
+    {
+      "width": 1440,
+      "T3": {
+        "imported": 10,
+        "retained": 8,
+        "pages": 3,
+        "compared": 3,
+        "restored_on_switch": true
+      },
+      "T6": {
+        "graded": 1,
+        "assisted": 1,
+        "eligible": 0,
+        "deleted": 3,
+        "after": 0
+      },
+      "T4": {
+        "stale_notice": true,
+        "editor_refreshed": true,
+        "withdrawn": true,
+        "host_export_filtered": true
+      }
+    },
+    {
+      "width": 360,
+      "T3": {
+        "imported": 10,
+        "retained": 8,
+        "pages": 3,
+        "compared": 3,
+        "restored_on_switch": true
+      },
+      "T6": {
+        "graded": 1,
+        "assisted": 1,
+        "eligible": 0,
+        "deleted": 3,
+        "after": 0
+      },
+      "T4": {
+        "stale_notice": true,
+        "editor_refreshed": true,
+        "withdrawn": true,
+        "host_export_filtered": true
+      }
+    }
+  ],
+  "network": "loopback only"
+}

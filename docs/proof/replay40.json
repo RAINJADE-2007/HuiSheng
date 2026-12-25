@@ -1,0 +1,169 @@
+{
+  "utc": "2026-12-25T06:54:55.812431+00:00",
+  "deltas_sha256": "444d932382e02df439336eedc3e45e4d3fdebf9de3cd208ba2999471e093d586",
+  "scope": "root Python modules and demo assets",
+  "tests_replayed": true,
+  "ran": 174,
+  "phases": [
+    {
+      "phase": "40-after",
+      "matched_files": 68,
+      "hashes_ok": true,
+      "ran": 10,
+      "passed": 10,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "40-before",
+      "matched_files": 60,
+      "hashes_ok": true,
+      "ran": 10,
+      "passed": 0,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "39-after",
+      "matched_files": 60,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 9,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "39-before",
+      "matched_files": 60,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 0,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "38-after",
+      "matched_files": 60,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 9,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "38-before",
+      "matched_files": 59,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 2,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "37-after",
+      "matched_files": 59,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 9,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "37-before",
+      "matched_files": 59,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 0,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "36-after",
+      "matched_files": 59,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 9,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "36-before",
+      "matched_files": 58,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 1,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "35-after",
+      "matched_files": 58,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 9,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "35-before",
+      "matched_files": 57,
+      "hashes_ok": true,
+      "ran": 9,
+      "passed": 0,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "34-after",
+      "matched_files": 57,
+      "hashes_ok": true,
+      "ran": 8,
+      "passed": 8,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "34-before",
+      "matched_files": 57,
+      "hashes_ok": true,
+      "ran": 8,
+      "passed": 0,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "33-after",
+      "matched_files": 57,
+      "hashes_ok": true,
+      "ran": 8,
+      "passed": 8,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "33-before",
+      "matched_files": 56,
+      "hashes_ok": true,
+      "ran": 8,
+      "passed": 0,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "32-after",
+      "matched_files": 56,
+      "hashes_ok": true,
+      "ran": 8,
+      "passed": 8,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "32-before",
+      "matched_files": 56,
+      "hashes_ok": true,
+      "ran": 8,
+      "passed": 1,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "31-after",
+      "matched_files": 56,
+      "hashes_ok": true,
+      "ran": 8,
+      "passed": 8,
+      "same_failed_methods": true
+    },
+    {
+      "phase": "31-before",
+      "matched_files": 56,
+      "hashes_ok": true,
+      "ran": 8,
+      "passed": 0,
+      "same_failed_methods": true
+    }
+  ]
+}

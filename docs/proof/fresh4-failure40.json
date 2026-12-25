@@ -1,0 +1,19 @@
+{
+  "track": 4,
+  "synthetic": true,
+  "mode": "MemoraX",
+  "source": "manual observation of failed browser trial and local marker check",
+  "add_attempts": 1,
+  "write_mode": "raw",
+  "choice": "雨棚复核",
+  "observed_http": 422,
+  "ui_http": 503,
+  "received_task": false,
+  "original_verified": false,
+  "local_marker": "uncertain",
+  "new_add_attempts": 0,
+  "detached": true,
+  "cloud_deletion_verified": false,
+  "checked_at": "2026-12-25T06:26:55.128790+00:00",
+  "note": "实际运行在受理步骤中止。原版将参数错误归入状态未知。后续已改常规对话并区分退回。T4 未再次发送。"
+}

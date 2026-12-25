@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-25T06:29:44.194366+00:00",
+  "suite": "test_field40.FieldReplay",
+  "synthetic_users": true,
+  "ran": 8,
+  "passed": 8,
+  "files": {
+    "club_inquiry.py": "2d05fa89b1993b6463894bde5e8f02a7c23b1020787d419001301be2c9a300cc",
+    "club_clips.py": "0022462846fd5a3763db1fc7a91063de3ca34dc293a71d28d5746ae4a6bcd5fc",
+    "club_tasks.py": "88be4bcf2b8894110c3e4a2b638e964d354567f84edab85fc55edc5deab4bf0a",
+    "showcase.py": "5b4acd4e81e9fcfb2dcb9cbfc64853f3b597eca2fe697ef71f564d5fd6762dbc",
+    "public_history.py": "e71acb192587e41294757099f11a8c8cb287f73e06f27467b956ef491d6bdb65",
+    "demo/views.js": "fc7b843769ff9e09e5ae2c8bf2d71f50a0d06d6adbefebcf116ac24b509d29b2",
+    "test_field40.py": "260a3339551122a72e6fb6c1b3c66b15c415aeb14affcbf96d2a204d1ae8d880"
+  },
+  "errors": [],
+  "failures": []
+}

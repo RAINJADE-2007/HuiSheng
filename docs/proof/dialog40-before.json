@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-25T06:36:06.627243+00:00",
+  "suite": "test_dialog40.Clarify",
+  "synthetic_users": true,
+  "ran": 6,
+  "passed": 0,
+  "files": {
+    "tide_post.py": "4fb5b923239ab85853befcc6bd6897e8a18d58a9cbb6624c9db5b1a7c63c97e9",
+    "showcase.py": "5b4acd4e81e9fcfb2dcb9cbfc64853f3b597eca2fe697ef71f564d5fd6762dbc",
+    "question_trial.py": "850d17921f6e3ff01184ff85bf2ba7e800bbc37e7b90ea581b21dfea19275fdd",
+    "demo/views.js": "fc7b843769ff9e09e5ae2c8bf2d71f50a0d06d6adbefebcf116ac24b509d29b2",
+    "test_dialog40.py": "3e5d9ed83ed6f0fc48f8f65d5cda0505d59cb59357bb03d4782bc1e4675418ba"
+  },
+  "errors": [
+    [
+      "test_dialog40.Clarify.test_confirmation_uses_offer_and_player_can_correct",
+      "ValueError: 该场景不支持此操作。"
+    ],
+    [
+      "test_dialog40.Clarify.test_do_not_infer_consent_from_a_question_or_conditional",
+      "ValueError: 该场景不支持此操作。"
+    ],
+    [
+      "test_dialog40.Clarify.test_explain_reply_without_saving_words",
+      "ValueError: 该场景不支持此操作。"
+    ],
+    [
+      "test_dialog40.Clarify.test_selection_cannot_unmute_boundary_or_disappear_in_check",
+      "KeyError: 'this_time'"
+    ]
+  ],
+  "failures": [
+    [
+      "test_dialog40.Clarify.test_compound_omit_is_one_turn_only",
+      "'偏好' : 这次先别提我的名字和习惯。今天学什么？"
+    ],
+    [
+      "test_dialog40.Clarify.test_redacted_custom_erase_is_reproducible_after_reload",
+      "+ [False, True]"
+    ]
+  ]
+}

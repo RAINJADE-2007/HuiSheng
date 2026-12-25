@@ -1,0 +1,57 @@
+{
+  "mode": "MemoraX",
+  "at": "2026-12-25T06:23:25.839521+00:00",
+  "track": 3,
+  "synthetic": true,
+  "measurements": [
+    {
+      "original_verified": false,
+      "cited": false,
+      "original_citations": 3,
+      "duration_ms": 3918,
+      "active_record": {
+        "sources": 0,
+        "matched": 0,
+        "rejected": 0,
+        "ms": 1934
+      }
+    },
+    {
+      "original_verified": false,
+      "cited": false,
+      "original_citations": 3,
+      "duration_ms": 3671,
+      "active_record": {
+        "sources": 0,
+        "matched": 0,
+        "rejected": 0,
+        "ms": 1832
+      }
+    },
+    {
+      "original_verified": false,
+      "cited": false,
+      "original_citations": 3,
+      "duration_ms": 3572,
+      "active_record": {
+        "sources": 0,
+        "matched": 0,
+        "rejected": 0,
+        "ms": 1772
+      }
+    }
+  ],
+  "submitted_by_this_run": false,
+  "cloud_delete_verified": false,
+  "detached": true,
+  "add_task_state": "ready",
+  "reopened": true,
+  "verified": false,
+  "without_hits": 0,
+  "calls": {
+    "add": 0,
+    "status": 0,
+    "search": 8
+  },
+  "steps": 6
+}

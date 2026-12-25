@@ -1,0 +1,45 @@
+{
+  "utc": "2026-12-25T07:01:23.044145+00:00",
+  "from_zip": true,
+  "mode": "offline",
+  "auto_browser_suppressed": true,
+  "exe_sha256": "a189891f88976d31cec0fb7e4e0d9e1607da5833f23d66e1912c74762eaed124",
+  "runs": [
+    {
+      "width": 1366,
+      "height": 768,
+      "steps": 18,
+      "ready_seconds": 3.9,
+      "ui_route": [
+        "T2",
+        "T6",
+        "T3",
+        "T4",
+        "T5",
+        "T2"
+      ],
+      "reset": true,
+      "observed_remote_requests": 0,
+      "scripted": true,
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "steps": 18,
+      "ready_seconds": 3.68,
+      "ui_route": [
+        "T2",
+        "T6",
+        "T3",
+        "T4",
+        "T5",
+        "T2"
+      ],
+      "reset": true,
+      "observed_remote_requests": 0,
+      "scripted": true,
+      "errors": []
+    }
+  ]
+}

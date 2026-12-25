@@ -1,0 +1,262 @@
+{
+  "start": "2026-12-24T18:00:23.315247+00:00",
+  "python": "3.13.5",
+  "network": "offline",
+  "frozen": {
+    "choice_context": {
+      "cases": 25,
+      "correct": 25,
+      "wrong": 0,
+      "fixture_sha256": "4ade067aea6d5ba2112775ec7182d4c4521bcc9ca1c3df19efa2b00ba7c4c485"
+    },
+    "judgment_context": {
+      "cases": 34,
+      "correct": 34,
+      "wrong": 0,
+      "fixture_sha256": "e2e345abe0cb96733a973763b03787d4a295d7cadc874be02c44088d8f917493"
+    },
+    "shared_interests": {
+      "cases": 52,
+      "correct": 52,
+      "wrong": 0,
+      "fixture_sha256": "702a18db30244ebf36a7529c0ee12ce8e7823d736e672b07c40f054409586024"
+    }
+  },
+  "unit_tests": 100,
+  "browser": {
+    "browser": "159.0.4402.78",
+    "offline_requests": 197,
+    "added_requests": 108,
+    "journey_widths": [
+      1440,
+      360
+    ],
+    "layout_cases": 35,
+    "simulated_requests": 16,
+    "real_api_requests": 0,
+    "widths": [
+      320,
+      390,
+      768,
+      1050,
+      1440
+    ],
+    "page_errors": [],
+    "guest_lock": true,
+    "shutdown": true
+  },
+  "files": {
+    "companion_state.py": "5cce4f75704e0df8dacfd09ece718bcffeef0e92f226c88f9919a281366880ce",
+    "expression_intent.py": "0616726fd944ae62b71cf5ffa0c878fbd1148a160aab49b624b5395250c54aa7",
+    "contact_preferences.py": "f73f43fcb03ef3b106837439ce831c993111996f494889d9cfbc1fd0958a0840",
+    "t2_memory.py": "e754dbaee6bfc85783da90941781dc95ca6466b664f8c1613fd9b21f01129493",
+    "track_memory.py": "f1a9432c5d8e6cf6cd748d557446e6818df0d42e1407115e712e874274e44a29",
+    "privacy.py": "4944db4bc81933debc44f4f9389e807b0cd2fed96b2675be35b07a4a721a153d",
+    "fixtures.py": "f20c422492382d6adc080f29da81cc469a124e619a562259918a39b7722ee4ae",
+    "archive_notes.py": "fabad0c75c8abaf91e789b7081596377d0b876d0da8f94c8db14fb55f218e8b6",
+    "relay_box.py": "620c6f2c856767095093ba5ee1151863a13b0bb016ae164c61a9c71b74ef8f60",
+    "goal_lab.py": "d52802176e98e49c27c74f907b1570fa6420625d93079e2ce85c8a4613c79487",
+    "service_access.py": "0b3f687626f7e26f9125666c03fbc46ffd777d0216dae4222491169c9a58c8df",
+    "live_lesson.py": "806a32fa6b4ec1d3ec9cfae3f2e66dceecb60208386ca48c61d5149270c996b4",
+    "cloud_samples.py": "482f8fb508f86c7aa1dddc31f32b2849e6a22952ecf6e05922c16fe2ab299faf",
+    "retrieval.py": "ead11d8243a67cf02dce8a49978ae5c04a4690734660545291127cdeb1fde275",
+    "showcase.py": "ebe6a1ab91f86730769b725fc944befec8f6225bfa11222715a6a29feabe6627",
+    "demo_server.py": "c07d2d8e1e28e143c2542d9ae0428838551df2bfaebf180ef235766bf12dd690",
+    "demo/app.js": "0a4fd1db3a9ab7bfa0ca647bad239288bc73b0488b4cf28778281d4cf4c9faf8",
+    "demo/index.html": "70a8d4a12de2a523722ec59945d825dfda3d79a0ecac0cb2798f734d81558d8a",
+    "demo/scenes.js": "94f5b5fa6450ac3f43569967c05795d7b1063103f61cd4485444e41721df9dda",
+    "demo/style.css": "f2f0c95935d433340459c4e07c8b83562c445b356a10a1872b37356e7bfb6f81",
+    "demo/views.js": "208d6d21b1eb06f2f2b178667e0b6a9ffb54ab40a0cb698ebe271c456a1bcbde",
+    "demo/whale.svg": "25466cca834cffba003be6f8e270ad57bb8d55f990651ed7ab4d22babfc31d05"
+  },
+  "limits": {
+    "scope": "仅本机，使用虚构事件、模拟日期和模拟平台响应。没有真实用户效果数据。",
+    "T1": {
+      "forks": 4,
+      "actual": [
+        "watch",
+        "repair",
+        "sail",
+        "repair"
+      ]
+    },
+    "T2": {
+      "accepted_fields": 2,
+      "rest_searches": 0,
+      "simulated_missing_or_untrusted": 56
+    },
+    "T3": {
+      "extra_notes": 1200,
+      "projects": 40,
+      "dated_queries": 40,
+      "unknown_abstentions": 1,
+      "elapsed_ms": 719
+    },
+    "T4": {
+      "authorized": 3,
+      "denied": 9
+    },
+    "T5": {
+      "preview": 26,
+      "verified": 26,
+      "left": 0,
+      "independent_same_cause": 1
+    },
+    "T6": {
+      "clock": "模拟跨年时钟",
+      "early_rejected": true,
+      "due": "2027-01-04",
+      "calendar_branch": true
+    },
+    "T7": {
+      "proposals": 5,
+      "blocked_sixth": true,
+      "packet_refs": 7,
+      "meter": {
+        "full": 1881,
+        "packet": 273,
+        "delta": 1608,
+        "limit": 1024
+      },
+      "accepted_after_reopen": true,
+      "invalid_packet_blocked": true
+    }
+  },
+  "tracks": {
+    "T1": {
+      "result": "PASS",
+      "title": "NPC 记得你",
+      "question": "",
+      "with": "「你真的带来了灯油。来，今晚你掌舵，我替你看星星。」",
+      "without": "洄声把船系在岸边。「第一次来吗？可以先看看灯塔。」",
+      "hits": 2,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "洄声把船系在岸边。「第一次来吗？可以先看看灯塔。」",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 5,
+      "remote": []
+    },
+    "T2": {
+      "result": "PASS",
+      "title": "越用越懂你",
+      "question": "今天学什么",
+      "with": "小满，今天接着练换元积分。按你习惯的方式来，先独立试一次。",
+      "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 16,
+      "remote": []
+    },
+    "T3": {
+      "result": "PASS",
+      "title": "我的第二大脑",
+      "question": "潮汐计划有什么记录",
+      "with": "〔1〕离线测试时，港区没有信号，地图打不开。\n〔2〕小满和林舟决定推迟发布，先补离线地图。\n〔3〕林舟负责周五前带回港区复测结果。",
+      "without": "提到了其他项目，请指定单个完整名称。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "提到了其他项目，请指定单个完整名称。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 23,
+      "remote": []
+    },
+    "T4": {
+      "result": "PASS",
+      "title": "我们记得",
+      "question": "",
+      "with": "阿岚主张露天广场 / 林舟主张图书馆报告厅。确认前不写入最终结论。",
+      "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+      "hits": 4,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 3,
+      "remote": []
+    },
+    "T5": {
+      "result": "PASS",
+      "title": "遗忘的艺术",
+      "question": "今天学什么",
+      "with": "小满，今天接着练换元积分。按你习惯的方式来，先独立试一次。",
+      "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 25,
+      "remote": []
+    },
+    "T6": {
+      "result": "PASS",
+      "title": "记忆向善",
+      "question": "",
+      "with": "换元后，先把两个端点分别代入新变量。",
+      "without": "没有可用的错因记录。可以先挑一道题，再记下卡住的步骤。",
+      "hits": 2,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "没有可用的错因记录。可以先挑一道题，再记下卡住的步骤。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 4,
+      "remote": []
+    },
+    "T7": {
+      "result": "PASS",
+      "title": "Agent 记忆网络",
+      "question": "",
+      "with": "我收到的状态是「有分歧，等待确认」。请先确认方案，再继续交付。",
+      "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+        "without_hits": 0,
+        "changed": true
+      },
+      "duration_ms": 10,
+      "remote": []
+    }
+  },
+  "end": "2026-12-24T18:02:26.563184+00:00",
+  "result": "PASS"
+}

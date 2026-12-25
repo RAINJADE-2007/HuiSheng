@@ -1,0 +1,1915 @@
+{
+  "calendar": "2027-01-07",
+  "seed": 617,
+  "notes": 80,
+  "projects": 8,
+  "manifest": "5138007d172c5517e1a4cb7c1e2716284066a299e370b08d9ca765874491974d",
+  "generator": "7bf7e8b488c011453dae3b7118a703c3861c8e51d6c43e6291a433ad5c41d4f7",
+  "scope": "合成模板，同一组规则生成。严格核对引用和顺序，空结果也要完全一致。非用户盲测。时间只计本机检索。",
+  "all": [
+    160,
+    160
+  ],
+  "positive": [
+    104,
+    104
+  ],
+  "negative": [
+    56,
+    56
+  ],
+  "categories": {
+    "中文月份": [
+      8,
+      8
+    ],
+    "信息不足": [
+      8,
+      8
+    ],
+    "前后决定": [
+      8,
+      8
+    ],
+    "原文摘录": [
+      8,
+      8
+    ],
+    "复查": [
+      8,
+      8
+    ],
+    "多来源": [
+      8,
+      8
+    ],
+    "季度": [
+      8,
+      8
+    ],
+    "强角色": [
+      8,
+      8
+    ],
+    "抄送不等于负责人": [
+      8,
+      8
+    ],
+    "旁听不等于负责人": [
+      8,
+      8
+    ],
+    "无主题续问": [
+      8,
+      8
+    ],
+    "时间排除": [
+      8,
+      8
+    ],
+    "来源冲突": [
+      8,
+      8
+    ],
+    "概念": [
+      8,
+      8
+    ],
+    "漏字与异义": [
+      8,
+      8
+    ],
+    "跨年周间": [
+      8,
+      8
+    ],
+    "跨年组合": [
+      8,
+      8
+    ],
+    "追问": [
+      8,
+      8
+    ],
+    "邻近项目": [
+      8,
+      8
+    ],
+    "陌生实体": [
+      8,
+      8
+    ]
+  },
+  "median_ms": 2.005,
+  "p95_ms": 2.702,
+  "results": [
+    {
+      "category": "中文月份",
+      "question": "去年十一月木棉工程为什么暂停",
+      "previous": null,
+      "expected": [
+        2,
+        3
+      ],
+      "found": [
+        2,
+        3
+      ],
+      "exact": true
+    },
+    {
+      "category": "跨年周间",
+      "question": "木棉工程上周二到周五的进展",
+      "previous": null,
+      "expected": [
+        4,
+        5,
+        6
+      ],
+      "found": [
+        4,
+        5,
+        6
+      ],
+      "exact": true
+    },
+    {
+      "category": "追问",
+      "question": "上周谁负责复核样件",
+      "previous": "木棉工程",
+      "expected": [
+        5
+      ],
+      "found": [
+        5
+      ],
+      "exact": true
+    },
+    {
+      "category": "季度",
+      "question": "木棉工程去年第四季度的决定",
+      "previous": null,
+      "expected": [
+        3
+      ],
+      "found": [
+        3
+      ],
+      "exact": true
+    },
+    {
+      "category": "多来源",
+      "question": "《木棉工程》在去年12月的纪要和笔记里有什么记录",
+      "previous": null,
+      "expected": [
+        5,
+        6
+      ],
+      "found": [
+        5,
+        6
+      ],
+      "exact": true
+    },
+    {
+      "category": "强角色",
+      "question": "木棉工程里安澄宇负责的待办",
+      "previous": null,
+      "expected": [
+        5
+      ],
+      "found": [
+        5
+      ],
+      "exact": true
+    },
+    {
+      "category": "旁听不等于负责人",
+      "question": "木棉工程今年安澄宇负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "抄送不等于负责人",
+      "question": "木棉工程的柯凡负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "跨年组合",
+      "question": "木棉工程在桥东的进展，从2026-12-30到2027-01-03",
+      "previous": null,
+      "expected": [
+        5,
+        6,
+        7
+      ],
+      "found": [
+        5,
+        6,
+        7
+      ],
+      "exact": true
+    },
+    {
+      "category": "漏字与异义",
+      "question": "木棉工程有没有断电",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "概念",
+      "question": "木棉工程有没有缺料",
+      "previous": null,
+      "expected": [
+        2
+      ],
+      "found": [
+        2
+      ],
+      "exact": true
+    },
+    {
+      "category": "原文摘录",
+      "question": "木棉工程的摘录",
+      "previous": null,
+      "expected": [
+        10
+      ],
+      "found": [
+        10
+      ],
+      "exact": true
+    },
+    {
+      "category": "来源冲突",
+      "question": "木棉工程上周二群聊的进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "陌生实体",
+      "question": "云上山谷活动为什么推迟",
+      "previous": "木棉工程",
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "复查",
+      "question": "最近3天木棉工程做了什么决定",
+      "previous": null,
+      "expected": [
+        9
+      ],
+      "found": [
+        9
+      ],
+      "exact": true
+    },
+    {
+      "category": "前后决定",
+      "question": "木棉工程去年11月至今年1月决定了什么",
+      "previous": null,
+      "expected": [
+        3,
+        9
+      ],
+      "found": [
+        3,
+        9
+      ],
+      "exact": true
+    },
+    {
+      "category": "时间排除",
+      "question": "木棉工程去年十一月以后的决定",
+      "previous": null,
+      "expected": [
+        9
+      ],
+      "found": [
+        9
+      ],
+      "exact": true
+    },
+    {
+      "category": "邻近项目",
+      "question": "木棉工程和青瓷三期的决定",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "无主题续问",
+      "question": "后来谁负责补漆",
+      "previous": "木棉工程",
+      "expected": [
+        8
+      ],
+      "found": [
+        8
+      ],
+      "exact": true
+    },
+    {
+      "category": "信息不足",
+      "question": "之后为什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "中文月份",
+      "question": "去年十一月青瓷三期为什么暂停",
+      "previous": null,
+      "expected": [
+        12,
+        13
+      ],
+      "found": [
+        12,
+        13
+      ],
+      "exact": true
+    },
+    {
+      "category": "跨年周间",
+      "question": "青瓷三期上周二到周五的进展",
+      "previous": null,
+      "expected": [
+        14,
+        15,
+        16
+      ],
+      "found": [
+        14,
+        15,
+        16
+      ],
+      "exact": true
+    },
+    {
+      "category": "追问",
+      "question": "上周谁负责复核样件",
+      "previous": "青瓷三期",
+      "expected": [
+        15
+      ],
+      "found": [
+        15
+      ],
+      "exact": true
+    },
+    {
+      "category": "季度",
+      "question": "青瓷三期去年第四季度的决定",
+      "previous": null,
+      "expected": [
+        13
+      ],
+      "found": [
+        13
+      ],
+      "exact": true
+    },
+    {
+      "category": "多来源",
+      "question": "《青瓷三期》在去年12月的纪要和笔记里有什么记录",
+      "previous": null,
+      "expected": [
+        15,
+        16
+      ],
+      "found": [
+        15,
+        16
+      ],
+      "exact": true
+    },
+    {
+      "category": "强角色",
+      "question": "青瓷三期里余野负责的待办",
+      "previous": null,
+      "expected": [
+        15
+      ],
+      "found": [
+        15
+      ],
+      "exact": true
+    },
+    {
+      "category": "旁听不等于负责人",
+      "question": "青瓷三期今年余野负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "抄送不等于负责人",
+      "question": "青瓷三期的林静负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "跨年组合",
+      "question": "青瓷三期在杉林的进展，从2026-12-30到2027-01-03",
+      "previous": null,
+      "expected": [
+        15,
+        16,
+        17
+      ],
+      "found": [
+        15,
+        16,
+        17
+      ],
+      "exact": true
+    },
+    {
+      "category": "漏字与异义",
+      "question": "青瓷三期有没有断电",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "概念",
+      "question": "青瓷三期有没有缺料",
+      "previous": null,
+      "expected": [
+        12
+      ],
+      "found": [
+        12
+      ],
+      "exact": true
+    },
+    {
+      "category": "原文摘录",
+      "question": "青瓷三期的摘录",
+      "previous": null,
+      "expected": [
+        20
+      ],
+      "found": [
+        20
+      ],
+      "exact": true
+    },
+    {
+      "category": "来源冲突",
+      "question": "青瓷三期上周二群聊的进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "陌生实体",
+      "question": "云上山谷活动为什么推迟",
+      "previous": "青瓷三期",
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "复查",
+      "question": "最近3天青瓷三期做了什么决定",
+      "previous": null,
+      "expected": [
+        19
+      ],
+      "found": [
+        19
+      ],
+      "exact": true
+    },
+    {
+      "category": "前后决定",
+      "question": "青瓷三期去年11月至今年1月决定了什么",
+      "previous": null,
+      "expected": [
+        13,
+        19
+      ],
+      "found": [
+        13,
+        19
+      ],
+      "exact": true
+    },
+    {
+      "category": "时间排除",
+      "question": "青瓷三期去年十一月以后的决定",
+      "previous": null,
+      "expected": [
+        19
+      ],
+      "found": [
+        19
+      ],
+      "exact": true
+    },
+    {
+      "category": "邻近项目",
+      "question": "青瓷三期和石榴小队的决定",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "无主题续问",
+      "question": "后来谁负责补漆",
+      "previous": "青瓷三期",
+      "expected": [
+        18
+      ],
+      "found": [
+        18
+      ],
+      "exact": true
+    },
+    {
+      "category": "信息不足",
+      "question": "之后为什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "中文月份",
+      "question": "去年十一月石榴小队为什么暂停",
+      "previous": null,
+      "expected": [
+        22,
+        23
+      ],
+      "found": [
+        22,
+        23
+      ],
+      "exact": true
+    },
+    {
+      "category": "跨年周间",
+      "question": "石榴小队上周二到周五的进展",
+      "previous": null,
+      "expected": [
+        24,
+        25,
+        26
+      ],
+      "found": [
+        24,
+        25,
+        26
+      ],
+      "exact": true
+    },
+    {
+      "category": "追问",
+      "question": "上周谁负责复核样件",
+      "previous": "石榴小队",
+      "expected": [
+        25
+      ],
+      "found": [
+        25
+      ],
+      "exact": true
+    },
+    {
+      "category": "季度",
+      "question": "石榴小队去年第四季度的决定",
+      "previous": null,
+      "expected": [
+        23
+      ],
+      "found": [
+        23
+      ],
+      "exact": true
+    },
+    {
+      "category": "多来源",
+      "question": "《石榴小队》在去年12月的纪要和笔记里有什么记录",
+      "previous": null,
+      "expected": [
+        25,
+        26
+      ],
+      "found": [
+        25,
+        26
+      ],
+      "exact": true
+    },
+    {
+      "category": "强角色",
+      "question": "石榴小队里安澄负责的待办",
+      "previous": null,
+      "expected": [
+        25
+      ],
+      "found": [
+        25
+      ],
+      "exact": true
+    },
+    {
+      "category": "旁听不等于负责人",
+      "question": "石榴小队今年安澄负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "抄送不等于负责人",
+      "question": "石榴小队的易溪负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "跨年组合",
+      "question": "石榴小队在海心桥的进展，从2026-12-30到2027-01-03",
+      "previous": null,
+      "expected": [
+        25,
+        26,
+        27
+      ],
+      "found": [
+        25,
+        26,
+        27
+      ],
+      "exact": true
+    },
+    {
+      "category": "漏字与异义",
+      "question": "石榴小队有没有断电",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "概念",
+      "question": "石榴小队有没有缺料",
+      "previous": null,
+      "expected": [
+        22
+      ],
+      "found": [
+        22
+      ],
+      "exact": true
+    },
+    {
+      "category": "原文摘录",
+      "question": "石榴小队的摘录",
+      "previous": null,
+      "expected": [
+        30
+      ],
+      "found": [
+        30
+      ],
+      "exact": true
+    },
+    {
+      "category": "来源冲突",
+      "question": "石榴小队上周二群聊的进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "陌生实体",
+      "question": "云上山谷活动为什么推迟",
+      "previous": "石榴小队",
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "复查",
+      "question": "最近3天石榴小队做了什么决定",
+      "previous": null,
+      "expected": [
+        29
+      ],
+      "found": [
+        29
+      ],
+      "exact": true
+    },
+    {
+      "category": "前后决定",
+      "question": "石榴小队去年11月至今年1月决定了什么",
+      "previous": null,
+      "expected": [
+        23,
+        29
+      ],
+      "found": [
+        23,
+        29
+      ],
+      "exact": true
+    },
+    {
+      "category": "时间排除",
+      "question": "石榴小队去年十一月以后的决定",
+      "previous": null,
+      "expected": [
+        29
+      ],
+      "found": [
+        29
+      ],
+      "exact": true
+    },
+    {
+      "category": "邻近项目",
+      "question": "石榴小队和石榴计划的决定",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "无主题续问",
+      "question": "后来谁负责补漆",
+      "previous": "石榴小队",
+      "expected": [
+        28
+      ],
+      "found": [
+        28
+      ],
+      "exact": true
+    },
+    {
+      "category": "信息不足",
+      "question": "之后为什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "中文月份",
+      "question": "去年十一月石榴计划为什么暂停",
+      "previous": null,
+      "expected": [
+        32,
+        33
+      ],
+      "found": [
+        32,
+        33
+      ],
+      "exact": true
+    },
+    {
+      "category": "跨年周间",
+      "question": "石榴计划上周二到周五的进展",
+      "previous": null,
+      "expected": [
+        34,
+        35,
+        36
+      ],
+      "found": [
+        34,
+        35,
+        36
+      ],
+      "exact": true
+    },
+    {
+      "category": "追问",
+      "question": "上周谁负责复核样件",
+      "previous": "石榴计划",
+      "expected": [
+        35
+      ],
+      "found": [
+        35
+      ],
+      "exact": true
+    },
+    {
+      "category": "季度",
+      "question": "石榴计划去年第四季度的决定",
+      "previous": null,
+      "expected": [
+        33
+      ],
+      "found": [
+        33
+      ],
+      "exact": true
+    },
+    {
+      "category": "多来源",
+      "question": "《石榴计划》在去年12月的纪要和笔记里有什么记录",
+      "previous": null,
+      "expected": [
+        35,
+        36
+      ],
+      "found": [
+        35,
+        36
+      ],
+      "exact": true
+    },
+    {
+      "category": "强角色",
+      "question": "石榴计划里安澄负责的待办",
+      "previous": null,
+      "expected": [
+        35
+      ],
+      "found": [
+        35
+      ],
+      "exact": true
+    },
+    {
+      "category": "旁听不等于负责人",
+      "question": "石榴计划今年安澄负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "抄送不等于负责人",
+      "question": "石榴计划的安澄宇负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "跨年组合",
+      "question": "石榴计划在杜鹃巷的进展，从2026-12-30到2027-01-03",
+      "previous": null,
+      "expected": [
+        35,
+        36,
+        37
+      ],
+      "found": [
+        35,
+        36,
+        37
+      ],
+      "exact": true
+    },
+    {
+      "category": "漏字与异义",
+      "question": "石榴计划有没有断电",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "概念",
+      "question": "石榴计划有没有缺料",
+      "previous": null,
+      "expected": [
+        32
+      ],
+      "found": [
+        32
+      ],
+      "exact": true
+    },
+    {
+      "category": "原文摘录",
+      "question": "石榴计划的摘录",
+      "previous": null,
+      "expected": [
+        40
+      ],
+      "found": [
+        40
+      ],
+      "exact": true
+    },
+    {
+      "category": "来源冲突",
+      "question": "石榴计划上周二群聊的进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "陌生实体",
+      "question": "云上山谷活动为什么推迟",
+      "previous": "石榴计划",
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "复查",
+      "question": "最近3天石榴计划做了什么决定",
+      "previous": null,
+      "expected": [
+        39
+      ],
+      "found": [
+        39
+      ],
+      "exact": true
+    },
+    {
+      "category": "前后决定",
+      "question": "石榴计划去年11月至今年1月决定了什么",
+      "previous": null,
+      "expected": [
+        33,
+        39
+      ],
+      "found": [
+        33,
+        39
+      ],
+      "exact": true
+    },
+    {
+      "category": "时间排除",
+      "question": "石榴计划去年十一月以后的决定",
+      "previous": null,
+      "expected": [
+        39
+      ],
+      "found": [
+        39
+      ],
+      "exact": true
+    },
+    {
+      "category": "邻近项目",
+      "question": "石榴计划和辰砂社群的决定",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "无主题续问",
+      "question": "后来谁负责补漆",
+      "previous": "石榴计划",
+      "expected": [
+        38
+      ],
+      "found": [
+        38
+      ],
+      "exact": true
+    },
+    {
+      "category": "信息不足",
+      "question": "之后为什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "中文月份",
+      "question": "去年十一月辰砂社群为什么暂停",
+      "previous": null,
+      "expected": [
+        42,
+        43
+      ],
+      "found": [
+        42,
+        43
+      ],
+      "exact": true
+    },
+    {
+      "category": "跨年周间",
+      "question": "辰砂社群上周二到周五的进展",
+      "previous": null,
+      "expected": [
+        44,
+        45,
+        46
+      ],
+      "found": [
+        44,
+        45,
+        46
+      ],
+      "exact": true
+    },
+    {
+      "category": "追问",
+      "question": "上周谁负责复核样件",
+      "previous": "辰砂社群",
+      "expected": [
+        45
+      ],
+      "found": [
+        45
+      ],
+      "exact": true
+    },
+    {
+      "category": "季度",
+      "question": "辰砂社群去年第四季度的决定",
+      "previous": null,
+      "expected": [
+        43
+      ],
+      "found": [
+        43
+      ],
+      "exact": true
+    },
+    {
+      "category": "多来源",
+      "question": "《辰砂社群》在去年12月的纪要和笔记里有什么记录",
+      "previous": null,
+      "expected": [
+        45,
+        46
+      ],
+      "found": [
+        45,
+        46
+      ],
+      "exact": true
+    },
+    {
+      "category": "强角色",
+      "question": "辰砂社群里苏湘负责的待办",
+      "previous": null,
+      "expected": [
+        45
+      ],
+      "found": [
+        45
+      ],
+      "exact": true
+    },
+    {
+      "category": "旁听不等于负责人",
+      "question": "辰砂社群今年苏湘负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "抄送不等于负责人",
+      "question": "辰砂社群的郁金负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "跨年组合",
+      "question": "辰砂社群在北站的进展，从2026-12-30到2027-01-03",
+      "previous": null,
+      "expected": [
+        45,
+        46,
+        47
+      ],
+      "found": [
+        45,
+        46,
+        47
+      ],
+      "exact": true
+    },
+    {
+      "category": "漏字与异义",
+      "question": "辰砂社群有没有断电",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "概念",
+      "question": "辰砂社群有没有缺料",
+      "previous": null,
+      "expected": [
+        42
+      ],
+      "found": [
+        42
+      ],
+      "exact": true
+    },
+    {
+      "category": "原文摘录",
+      "question": "辰砂社群的摘录",
+      "previous": null,
+      "expected": [
+        50
+      ],
+      "found": [
+        50
+      ],
+      "exact": true
+    },
+    {
+      "category": "来源冲突",
+      "question": "辰砂社群上周二群聊的进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "陌生实体",
+      "question": "云上山谷活动为什么推迟",
+      "previous": "辰砂社群",
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "复查",
+      "question": "最近3天辰砂社群做了什么决定",
+      "previous": null,
+      "expected": [
+        49
+      ],
+      "found": [
+        49
+      ],
+      "exact": true
+    },
+    {
+      "category": "前后决定",
+      "question": "辰砂社群去年11月至今年1月决定了什么",
+      "previous": null,
+      "expected": [
+        43,
+        49
+      ],
+      "found": [
+        43,
+        49
+      ],
+      "exact": true
+    },
+    {
+      "category": "时间排除",
+      "question": "辰砂社群去年十一月以后的决定",
+      "previous": null,
+      "expected": [
+        49
+      ],
+      "found": [
+        49
+      ],
+      "exact": true
+    },
+    {
+      "category": "邻近项目",
+      "question": "辰砂社群和木槿二期的决定",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "无主题续问",
+      "question": "后来谁负责补漆",
+      "previous": "辰砂社群",
+      "expected": [
+        48
+      ],
+      "found": [
+        48
+      ],
+      "exact": true
+    },
+    {
+      "category": "信息不足",
+      "question": "之后为什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "中文月份",
+      "question": "去年十一月木槿二期为什么暂停",
+      "previous": null,
+      "expected": [
+        52,
+        53
+      ],
+      "found": [
+        52,
+        53
+      ],
+      "exact": true
+    },
+    {
+      "category": "跨年周间",
+      "question": "木槿二期上周二到周五的进展",
+      "previous": null,
+      "expected": [
+        54,
+        55,
+        56
+      ],
+      "found": [
+        54,
+        55,
+        56
+      ],
+      "exact": true
+    },
+    {
+      "category": "追问",
+      "question": "上周谁负责复核样件",
+      "previous": "木槿二期",
+      "expected": [
+        55
+      ],
+      "found": [
+        55
+      ],
+      "exact": true
+    },
+    {
+      "category": "季度",
+      "question": "木槿二期去年第四季度的决定",
+      "previous": null,
+      "expected": [
+        53
+      ],
+      "found": [
+        53
+      ],
+      "exact": true
+    },
+    {
+      "category": "多来源",
+      "question": "《木槿二期》在去年12月的纪要和笔记里有什么记录",
+      "previous": null,
+      "expected": [
+        55,
+        56
+      ],
+      "found": [
+        55,
+        56
+      ],
+      "exact": true
+    },
+    {
+      "category": "强角色",
+      "question": "木槿二期里乔安负责的待办",
+      "previous": null,
+      "expected": [
+        55
+      ],
+      "found": [
+        55
+      ],
+      "exact": true
+    },
+    {
+      "category": "旁听不等于负责人",
+      "question": "木槿二期今年乔安负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "抄送不等于负责人",
+      "question": "木槿二期的郁金负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "跨年组合",
+      "question": "木槿二期在海心桥的进展，从2026-12-30到2027-01-03",
+      "previous": null,
+      "expected": [
+        55,
+        56,
+        57
+      ],
+      "found": [
+        55,
+        56,
+        57
+      ],
+      "exact": true
+    },
+    {
+      "category": "漏字与异义",
+      "question": "木槿二期有没有断电",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "概念",
+      "question": "木槿二期有没有缺料",
+      "previous": null,
+      "expected": [
+        52
+      ],
+      "found": [
+        52
+      ],
+      "exact": true
+    },
+    {
+      "category": "原文摘录",
+      "question": "木槿二期的摘录",
+      "previous": null,
+      "expected": [
+        60
+      ],
+      "found": [
+        60
+      ],
+      "exact": true
+    },
+    {
+      "category": "来源冲突",
+      "question": "木槿二期上周二群聊的进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "陌生实体",
+      "question": "云上山谷活动为什么推迟",
+      "previous": "木槿二期",
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "复查",
+      "question": "最近3天木槿二期做了什么决定",
+      "previous": null,
+      "expected": [
+        59
+      ],
+      "found": [
+        59
+      ],
+      "exact": true
+    },
+    {
+      "category": "前后决定",
+      "question": "木槿二期去年11月至今年1月决定了什么",
+      "previous": null,
+      "expected": [
+        53,
+        59
+      ],
+      "found": [
+        53,
+        59
+      ],
+      "exact": true
+    },
+    {
+      "category": "时间排除",
+      "question": "木槿二期去年十一月以后的决定",
+      "previous": null,
+      "expected": [
+        59
+      ],
+      "found": [
+        59
+      ],
+      "exact": true
+    },
+    {
+      "category": "邻近项目",
+      "question": "木槿二期和织云工作室的决定",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "无主题续问",
+      "question": "后来谁负责补漆",
+      "previous": "木槿二期",
+      "expected": [
+        58
+      ],
+      "found": [
+        58
+      ],
+      "exact": true
+    },
+    {
+      "category": "信息不足",
+      "question": "之后为什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "中文月份",
+      "question": "去年十一月织云工作室为什么暂停",
+      "previous": null,
+      "expected": [
+        62,
+        63
+      ],
+      "found": [
+        62,
+        63
+      ],
+      "exact": true
+    },
+    {
+      "category": "跨年周间",
+      "question": "织云工作室上周二到周五的进展",
+      "previous": null,
+      "expected": [
+        64,
+        65,
+        66
+      ],
+      "found": [
+        64,
+        65,
+        66
+      ],
+      "exact": true
+    },
+    {
+      "category": "追问",
+      "question": "上周谁负责复核样件",
+      "previous": "织云工作室",
+      "expected": [
+        65
+      ],
+      "found": [
+        65
+      ],
+      "exact": true
+    },
+    {
+      "category": "季度",
+      "question": "织云工作室去年第四季度的决定",
+      "previous": null,
+      "expected": [
+        63
+      ],
+      "found": [
+        63
+      ],
+      "exact": true
+    },
+    {
+      "category": "多来源",
+      "question": "《织云工作室》在去年12月的纪要和笔记里有什么记录",
+      "previous": null,
+      "expected": [
+        65,
+        66
+      ],
+      "found": [
+        65,
+        66
+      ],
+      "exact": true
+    },
+    {
+      "category": "强角色",
+      "question": "织云工作室里苏湘负责的待办",
+      "previous": null,
+      "expected": [
+        65
+      ],
+      "found": [
+        65
+      ],
+      "exact": true
+    },
+    {
+      "category": "旁听不等于负责人",
+      "question": "织云工作室今年苏湘负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "抄送不等于负责人",
+      "question": "织云工作室的易溪负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "跨年组合",
+      "question": "织云工作室在灯岛的进展，从2026-12-30到2027-01-03",
+      "previous": null,
+      "expected": [
+        65,
+        66,
+        67
+      ],
+      "found": [
+        65,
+        66,
+        67
+      ],
+      "exact": true
+    },
+    {
+      "category": "漏字与异义",
+      "question": "织云工作室有没有断电",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "概念",
+      "question": "织云工作室有没有缺料",
+      "previous": null,
+      "expected": [
+        62
+      ],
+      "found": [
+        62
+      ],
+      "exact": true
+    },
+    {
+      "category": "原文摘录",
+      "question": "织云工作室的摘录",
+      "previous": null,
+      "expected": [
+        70
+      ],
+      "found": [
+        70
+      ],
+      "exact": true
+    },
+    {
+      "category": "来源冲突",
+      "question": "织云工作室上周二群聊的进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "陌生实体",
+      "question": "云上山谷活动为什么推迟",
+      "previous": "织云工作室",
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "复查",
+      "question": "最近3天织云工作室做了什么决定",
+      "previous": null,
+      "expected": [
+        69
+      ],
+      "found": [
+        69
+      ],
+      "exact": true
+    },
+    {
+      "category": "前后决定",
+      "question": "织云工作室去年11月至今年1月决定了什么",
+      "previous": null,
+      "expected": [
+        63,
+        69
+      ],
+      "found": [
+        63,
+        69
+      ],
+      "exact": true
+    },
+    {
+      "category": "时间排除",
+      "question": "织云工作室去年十一月以后的决定",
+      "previous": null,
+      "expected": [
+        69
+      ],
+      "found": [
+        69
+      ],
+      "exact": true
+    },
+    {
+      "category": "邻近项目",
+      "question": "织云工作室和织云项目的决定",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "无主题续问",
+      "question": "后来谁负责补漆",
+      "previous": "织云工作室",
+      "expected": [
+        68
+      ],
+      "found": [
+        68
+      ],
+      "exact": true
+    },
+    {
+      "category": "信息不足",
+      "question": "之后为什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "中文月份",
+      "question": "去年十一月织云项目为什么暂停",
+      "previous": null,
+      "expected": [
+        72,
+        73
+      ],
+      "found": [
+        72,
+        73
+      ],
+      "exact": true
+    },
+    {
+      "category": "跨年周间",
+      "question": "织云项目上周二到周五的进展",
+      "previous": null,
+      "expected": [
+        74,
+        75,
+        76
+      ],
+      "found": [
+        74,
+        75,
+        76
+      ],
+      "exact": true
+    },
+    {
+      "category": "追问",
+      "question": "上周谁负责复核样件",
+      "previous": "织云项目",
+      "expected": [
+        75
+      ],
+      "found": [
+        75
+      ],
+      "exact": true
+    },
+    {
+      "category": "季度",
+      "question": "织云项目去年第四季度的决定",
+      "previous": null,
+      "expected": [
+        73
+      ],
+      "found": [
+        73
+      ],
+      "exact": true
+    },
+    {
+      "category": "多来源",
+      "question": "《织云项目》在去年12月的纪要和笔记里有什么记录",
+      "previous": null,
+      "expected": [
+        75,
+        76
+      ],
+      "found": [
+        75,
+        76
+      ],
+      "exact": true
+    },
+    {
+      "category": "强角色",
+      "question": "织云项目里易溪负责的待办",
+      "previous": null,
+      "expected": [
+        75
+      ],
+      "found": [
+        75
+      ],
+      "exact": true
+    },
+    {
+      "category": "旁听不等于负责人",
+      "question": "织云项目今年易溪负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "抄送不等于负责人",
+      "question": "织云项目的林静负责什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "跨年组合",
+      "question": "织云项目在杜鹃巷的进展，从2026-12-30到2027-01-03",
+      "previous": null,
+      "expected": [
+        75,
+        76,
+        77
+      ],
+      "found": [
+        75,
+        76,
+        77
+      ],
+      "exact": true
+    },
+    {
+      "category": "漏字与异义",
+      "question": "织云项目有没有断电",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "概念",
+      "question": "织云项目有没有缺料",
+      "previous": null,
+      "expected": [
+        72
+      ],
+      "found": [
+        72
+      ],
+      "exact": true
+    },
+    {
+      "category": "原文摘录",
+      "question": "织云项目的摘录",
+      "previous": null,
+      "expected": [
+        80
+      ],
+      "found": [
+        80
+      ],
+      "exact": true
+    },
+    {
+      "category": "来源冲突",
+      "question": "织云项目上周二群聊的进展",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "陌生实体",
+      "question": "云上山谷活动为什么推迟",
+      "previous": "织云项目",
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "复查",
+      "question": "最近3天织云项目做了什么决定",
+      "previous": null,
+      "expected": [
+        79
+      ],
+      "found": [
+        79
+      ],
+      "exact": true
+    },
+    {
+      "category": "前后决定",
+      "question": "织云项目去年11月至今年1月决定了什么",
+      "previous": null,
+      "expected": [
+        73,
+        79
+      ],
+      "found": [
+        73,
+        79
+      ],
+      "exact": true
+    },
+    {
+      "category": "时间排除",
+      "question": "织云项目去年十一月以后的决定",
+      "previous": null,
+      "expected": [
+        79
+      ],
+      "found": [
+        79
+      ],
+      "exact": true
+    },
+    {
+      "category": "邻近项目",
+      "question": "织云项目和木棉工程的决定",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    },
+    {
+      "category": "无主题续问",
+      "question": "后来谁负责补漆",
+      "previous": "织云项目",
+      "expected": [
+        78
+      ],
+      "found": [
+        78
+      ],
+      "exact": true
+    },
+    {
+      "category": "信息不足",
+      "question": "之后为什么",
+      "previous": null,
+      "expected": [],
+      "found": [],
+      "exact": true
+    }
+  ]
+}

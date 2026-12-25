@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-25T03:42:27.451886+00:00",
+  "browser": "159.0.4402.78",
+  "binary": true,
+  "runs": [
+    {
+      "width": 1440,
+      "actions": 72,
+      "passed": {
+        "roots": 9,
+        "committee": 16,
+        "lesson": 20,
+        "fog": 11,
+        "profile": 7,
+        "workers": 9
+      }
+    },
+    {
+      "width": 360,
+      "actions": 72,
+      "passed": {
+        "roots": 9,
+        "committee": 16,
+        "lesson": 20,
+        "fog": 11,
+        "profile": 7,
+        "workers": 9
+      }
+    }
+  ]
+}

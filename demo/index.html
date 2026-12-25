@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#103846">
+<title>洄声 · 记忆实验室</title>
+<link rel="icon" href="/whale.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/scenes.js"></script>
+<script defer src="/views.js"></script>
+<script defer src="/study.js"></script>
+<script defer src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至当前场景</a>
+<header class="top"><div class="bar">
+  <div class="logo"><svg viewBox="0 0 50 36" width="44" aria-hidden="true"><path fill="#087670" d="M3 23C2 12 12 7 21 10C31 12 34 23 41 18C37 17 34 13 35 8Q40 7 43 13Q45 7 50 8Q50 15 45 18C42 33 22 38 9 30Q4 27 3 23"/><path fill="#b6ead9" d="M5 24Q18 29 37 25Q17 38 5 24"/><circle cx="15" cy="18" r="1.9" fill="#fff"/><path d="M18 6Q16 1 12 3M22 6Q24 2 27 3" fill="none" stroke="#069c8d" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <b>洄声</b><span>记忆实验室</span></div>
+  <div class="tools">
+    <button id="network" class="mode" title="选择记忆来源"><i></i><span id="networkLabel">连接本机中</span><span data-icon="down"></span></button>
+    <button id="trial" hidden><span data-icon="flask"></span>单条核验</button>
+    <button id="reset" class="ghost" title="重置本次样本"><span data-icon="refresh"></span><span>重置样本</span></button>
+    <button id="help" class="iconOnly ghost" aria-label="查看操作指南" title="操作指南"><span data-icon="help"></span></button>
+  </div>
+</div></header>
+<div class="layout">
+  <aside id="rail">
+    <div class="subhead"><span>场景</span><small>按 1 – 7 切换</small></div>
+    <div class="navigation"><nav id="nav" aria-label="七个赛道"></nav><button id="allScenes" class="small" aria-label="全部场景">全部<span data-icon="down"></span></button></div>
+    <div class="asideFoot">
+      <div class="cap"><span data-icon="shield"></span>数据说明</div>
+      <p id="privacy">虚构历史与现场记录分开标记。点击来源可查看原文。</p>
+      <button id="guide" class="textButton">演示路线 <span data-icon="right"></span></button>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="title">
+      <div id="sceneArt" aria-hidden="true"></div>
+      <div class="heroText"><div id="code"></div><h1 id="title">洄声</h1><p id="desc">每一次相遇，都有回声。</p></div>
+    </section>
+    <section id="workspace" aria-busy="true">
+      <div class="toolbar"><h2 id="scene">正在读取演示资料</h2>
+        <div class="tbar"><button id="compare" class="small" title="同一问题与存档，替换检索结果作对照">同题对照</button><button id="reload" class="ghost compact" title="重新打开数据库，按原问题检索"><span data-icon="reload"></span><span>重开会话</span></button>
+        <button role="switch" aria-checked="true" id="toggle" title="保持问题不变，切换空实现"><i></i><span>记忆已开启</span></button></div>
+      </div>
+      <div id="actions"></div>
+      <div id="message" role="status"></div>
+      <div id="busy" role="status" hidden><span class="spinner"></span><span id="busyText"></span></div>
+      <div id="result" aria-live="polite"></div>
+      <section id="trace" aria-label="引用的记忆"></section>
+      <div id="provider"></div>
+    </section>
+    <footer>预置历史为虚构样本。自选的校方资料标为公开转述。回答和 Agent 协作由规则生成。<span id="foot"></span></footer>
+  </main>
+</div>
+<dialog id="panel" aria-labelledby="panelTitle">
+  <div class="dialogHead"><h2 id="panelTitle"></h2><button id="close" class="iconOnly ghost" aria-label="关闭窗口"><span data-icon="close"></span></button></div>
+  <div id="panelBody"></div>
+  <div id="panelError" role="alert"></div>
+  <div class="dialogFoot" id="panelFoot"></div>
+</dialog>
+<noscript>请在启用 JavaScript 的本机浏览器中运行演示。</noscript>
+</body>
+</html>

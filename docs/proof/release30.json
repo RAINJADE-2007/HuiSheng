@@ -1,0 +1,1190 @@
+{
+  "start": "2026-12-25T03:46:33.841395+00:00",
+  "python": "3.13.5",
+  "network": "offline",
+  "frozen": {
+    "choice_context": {
+      "cases": 25,
+      "correct": 25,
+      "wrong": 0,
+      "fixture_sha256": "4ade067aea6d5ba2112775ec7182d4c4521bcc9ca1c3df19efa2b00ba7c4c485"
+    },
+    "judgment_context": {
+      "cases": 34,
+      "correct": 34,
+      "wrong": 0,
+      "fixture_sha256": "e2e345abe0cb96733a973763b03787d4a295d7cadc874be02c44088d8f917493"
+    },
+    "shared_interests": {
+      "cases": 52,
+      "correct": 52,
+      "wrong": 0,
+      "fixture_sha256": "702a18db30244ebf36a7529c0ee12ce8e7823d736e672b07c40f054409586024"
+    }
+  },
+  "unit_tests": 257,
+  "browser": {
+    "browser": "159.0.4402.78",
+    "offline_requests": 197,
+    "added_requests": 108,
+    "journey_widths": [
+      1440,
+      360
+    ],
+    "layout_cases": 35,
+    "simulated_requests": 16,
+    "real_api_requests": 0,
+    "widths": [
+      320,
+      390,
+      768,
+      1050,
+      1440
+    ],
+    "page_errors": [],
+    "guest_lock": true,
+    "shutdown": true
+  },
+  "files": {
+    "archive_notes.py": "fabad0c75c8abaf91e789b7081596377d0b876d0da8f94c8db14fb55f218e8b6",
+    "calendar_cn.py": "d41e44941dcc9bfa22c67c25dce07c6d2d69f819ca0988eed0cb7a0613eafb2a",
+    "check_memorax.py": "6ba4ebb9d4b7953cf351536102f636d9af8694217c5eebecc9a4e5d8880022b7",
+    "cloud_moments.py": "88060449512fd8fd04238da59941e4a2535af0f1e088396920f5ec0f001c81fb",
+    "cloud_samples.py": "482f8fb508f86c7aa1dddc31f32b2849e6a22952ecf6e05922c16fe2ab299faf",
+    "club_bridge.py": "c4c85090be160b7fca20b9896ca4ba130c460295d0b64df889bdbc796e873ef0",
+    "club_clips.py": "2c200777ab625d97dfeac0656f9d3f5c3ed98f9f0a67a9d45e79188c4f6cb854",
+    "club_tasks.py": "0ae6ca109c433c0adaf70e1157c0b045b07c98fe35495d328da0205fc54bf5a4",
+    "clue_search.py": "73f6cbfce41f67611942d8ff816e6cc5334ee57f6abbbf374c371bbb0580688c",
+    "companion_state.py": "5cce4f75704e0df8dacfd09ece718bcffeef0e92f226c88f9919a281366880ce",
+    "contact_preferences.py": "f73f43fcb03ef3b106837439ce831c993111996f494889d9cfbc1fd0958a0840",
+    "demo_server.py": "52adf922ad32b1ce6ebac6a336c0b758e3ec07dec7af06c52d3c5c2b56698cf3",
+    "demo_t2.py": "28e565df053a10a2ab5057033f3cfd5191a5a1f6e0850e0cf312491a0ee189c2",
+    "effects.py": "3972f5e785d48ee5fd0ed80b7bd36fb670db1ff1a8e821c07de7a3ffb8cc069b",
+    "expression_intent.py": "0616726fd944ae62b71cf5ffa0c878fbd1148a160aab49b624b5395250c54aa7",
+    "fixtures.py": "f20c422492382d6adc080f29da81cc469a124e619a562259918a39b7722ee4ae",
+    "fraction_lab.py": "e52d457518c43fb8d44087ba783f8349302359061947aad8222596c55c7f6892",
+    "goal_lab.py": "d52802176e98e49c27c74f907b1570fa6420625d93079e2ce85c8a4613c79487",
+    "live_lesson.py": "806a32fa6b4ec1d3ec9cfae3f2e66dceecb60208386ca48c61d5149270c996b4",
+    "note_files.py": "eed2916adfeb8e12b1c9e48ff671b1004e2d616bec95d720e35091f96df284f2",
+    "note_query.py": "67128e60ad9b2dca8f2d4990f44c2102918a0fb13e363b780d164fac8f8e573a",
+    "privacy.py": "b9c4d8a134ce3c4535059623e8d49faa69fcef696d68673c412f9c9d27e61350",
+    "profile_span.py": "ab6426dce7a106a050444a7c1cab0b296aa60a7f0815eaf36da86e72d8d3bdec",
+    "protected_save.py": "f1b0d9ab64881941c319ad28c4e1c353a3cc2992e5a214afe3038e9e05424c80",
+    "relay_box.py": "620c6f2c856767095093ba5ee1151863a13b0bb016ae164c61a9c71b74ef8f60",
+    "relay_jobs.py": "e652333b97184bd8c35ed7840678bf5abfacbab43680d439e0b8699405f54374",
+    "relay_worker.py": "7a266e7cd1ef4e559abbd0c450e6d0978cae9f147cfd4f602f7220ddf3b4c82a",
+    "retention.py": "7f75e744eee056da606549a2baf21c199be44d624d1683d405578e21d836ee00",
+    "retrieval.py": "8672ca8b562677df1948656223ad53bfa366e2bf72a2e5e977ccf2b7238718ee",
+    "seats.py": "493284a08c04bc2a006939f81582dbc9c8386c78878d72d24c3413b5b8adba25",
+    "service_access.py": "0b3f687626f7e26f9125666c03fbc46ffd777d0216dae4222491169c9a58c8df",
+    "showcase.py": "1ccdfef30a145b28423a259a292af9c1b9254b3f3d3504cdc4e87ef4ac39e938",
+    "skill_priority.py": "1206ec30b8084c89994d6e2eced0914343c28c1ef90f0c94bb4152ffc9e46122",
+    "step_tutor.py": "c95d4297fdfcd16082680c644fc0799947fdf5e82857b3bdc7eee1c877a40b72",
+    "study_month.py": "99c23aba3bc9c8eb7be017419443a48585c67a9fe3adc9a4a6043a098353a024",
+    "study_return.py": "e9ea48c8b2e8a91daea4e5aa01894ee67c74c0b2ef5b2ae10ff579b9d8ab1ca0",
+    "t2_memory.py": "cd62623e812d76e3f22a72e9ca09411417f07b5ffa3b43d0605caf72d50c7900",
+    "test_delivery.py": "36c396088e9b893c1fee1b898009ad01c790c85ea7f6c907f1ab4aef0fee639c",
+    "test_finalcheck.py": "7cf0e384017088b10d7067d431505ab85f8c0dbf825ce9294715dc457baa5266",
+    "test_iterations.py": "709b188cc3af5600f1e9586ff5c780449872cae1cbff445ab0bb260ab448765f",
+    "test_recheck.py": "2864744a0c3ca0b8298d0efb824af13436ec40a83a7ee308ec19d19be172b64d",
+    "test_review.py": "c98ae37b71771dc52b7bc9568fe9c75037f77bd7f08435fb3830b79c8369e409",
+    "test_server.py": "3c8a324d8252e41af52d8c39cb23d2991a4d2b3060f6c4533d03afc588130a6e",
+    "test_thirty.py": "10f643dbfb5ca2e57a9af16cf07edab282bd755f11e17d5e2e6808192c2eacf9",
+    "test_tracks.py": "7513345a100df28e72b6e64cc1905785d874e93a58309e1dc20cfd578d26f7f9",
+    "tide_post.py": "68c4145807643b35a0de96bdd5e6ed9fb018442c124a4941c0eff7e9d41e3a2e",
+    "track_memory.py": "7f02d17e38e397106a029fbad7c6f8255c8c1bbfd8bb0bfbd6ea3c1d09a58040",
+    "transfer_quiz.py": "0946a925520b794d6bc96783675ddf39afa8fef8f45c1b46e608a22cb0beefa8",
+    "demo/app.js": "95a75bcb04ed471656b599c61f5fc3c120929d7d47105624ace8e43dad7fc54b",
+    "demo/index.html": "8b428adf5eb2166830373b8a2c8791104656f463703e34db534f0762094a0fdc",
+    "demo/scenes.js": "18ab1066e5105995a843283b0d4961bda86aa4a72254c8f571f7f7f221673288",
+    "demo/study.js": "2bca9045ce5404d4e1e0fa8e5f4cc51ccfb5aa80d8e56d7084e29375a1b89d02",
+    "demo/style.css": "b101c2587068879298533aa49a5fcf3b4de6fc1302515f43d47378409025b2e6",
+    "demo/views.js": "00c7e3148f9599f9057777897733dc1e9c55466683612d7dc68c9be865ac8c5e",
+    "demo/whale.svg": "25466cca834cffba003be6f8e270ad57bb8d55f990651ed7ab4d22babfc31d05"
+  },
+  "limits": {
+    "scope": "仅本机，使用虚构事件、模拟日期和模拟平台响应。没有真实用户效果数据。",
+    "T1": {
+      "forks": 4,
+      "actual": [
+        "watch",
+        "repair",
+        "sail",
+        "repair"
+      ]
+    },
+    "T2": {
+      "accepted_fields": 2,
+      "rest_searches": 0,
+      "simulated_missing_or_untrusted": 56
+    },
+    "T3": {
+      "extra_notes": 1200,
+      "projects": 40,
+      "dated_queries": 40,
+      "unknown_abstentions": 1,
+      "elapsed_ms": 640
+    },
+    "T4": {
+      "authorized": 3,
+      "denied": 9
+    },
+    "T5": {
+      "preview": 26,
+      "verified": 26,
+      "left": 0,
+      "independent_same_cause": 1
+    },
+    "T6": {
+      "clock": "模拟跨年时钟",
+      "early_rejected": true,
+      "due": "2027-01-04",
+      "calendar_branch": true
+    },
+    "T7": {
+      "proposals": 5,
+      "blocked_sixth": true,
+      "packet_refs": 7,
+      "meter": {
+        "full": 1881,
+        "packet": 273,
+        "delta": 1608,
+        "limit": 1024
+      },
+      "accepted_after_reopen": true,
+      "invalid_packet_blocked": true
+    }
+  },
+  "tracks": {
+    "T1": {
+      "result": "PASS",
+      "title": "NPC 记得你",
+      "question": "",
+      "with": "「你真的带来了灯油。来，今晚你掌舵，我替你看星星。」",
+      "without": "洄声把船系在岸边。「第一次来吗？可以先看看灯塔。」",
+      "hits": 2,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "洄声把船系在岸边。「第一次来吗？可以先看看灯塔。」",
+        "without_hits": 0,
+        "changed": true,
+        "task_changed": true,
+        "changes": [
+          "剧情",
+          "同行",
+          "航线",
+          "支线"
+        ]
+      },
+      "individual": {
+        "track": 1,
+        "title": "NPC 记得你",
+        "state": "已见差异",
+        "hits": 2,
+        "without_hits": 0,
+        "duration": 3,
+        "role": "",
+        "complete": true,
+        "task_changed": true,
+        "text_changed": true,
+        "task": 2,
+        "wording": 0,
+        "unchanged": 0,
+        "at": "2026-12-25T11:50:13+08:00"
+      },
+      "duration_ms": 3,
+      "remote": []
+    },
+    "T2": {
+      "result": "PASS",
+      "title": "越用越懂你",
+      "question": "今天学什么",
+      "with": "小满，今天接着练换元积分。按你习惯的方式来，先独立试一次。",
+      "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+        "without_hits": 0,
+        "changed": true,
+        "task_changed": true,
+        "changes": [
+          "练习入口"
+        ]
+      },
+      "individual": {
+        "track": 2,
+        "title": "越用越懂你",
+        "state": "已见差异",
+        "hits": 3,
+        "without_hits": 0,
+        "duration": 17,
+        "role": "",
+        "complete": true,
+        "task_changed": true,
+        "text_changed": true,
+        "task": 2,
+        "wording": 1,
+        "unchanged": 0,
+        "at": "2026-12-25T11:50:13+08:00"
+      },
+      "duration_ms": 17,
+      "remote": []
+    },
+    "T3": {
+      "result": "PASS",
+      "title": "我的第二大脑",
+      "question": "潮汐计划有什么记录",
+      "with": "〔1〕离线测试时，港区没有信号，地图打不开。\n〔2〕小满和林舟决定推迟发布，先补离线地图。\n〔3〕林舟负责周五前带回港区复测结果。",
+      "without": "本次没有可用的项目资料，暂时无法查证。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "本次没有可用的项目资料，暂时无法查证。",
+        "without_hits": 0,
+        "changed": true,
+        "task_changed": true,
+        "changes": [
+          "项目",
+          "检索结论"
+        ]
+      },
+      "individual": {
+        "track": 3,
+        "title": "我的第二大脑",
+        "state": "已见差异",
+        "hits": 3,
+        "without_hits": 0,
+        "duration": 21,
+        "role": "",
+        "complete": true,
+        "task_changed": true,
+        "text_changed": true,
+        "task": 3,
+        "wording": 0,
+        "unchanged": 0,
+        "at": "2026-12-25T11:50:13+08:00"
+      },
+      "duration_ms": 21,
+      "remote": []
+    },
+    "T4": {
+      "result": "PASS",
+      "title": "我们记得",
+      "question": "",
+      "with": "阿岚主张露天广场 / 林舟主张图书馆报告厅。确认前不写入最终结论。",
+      "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+      "hits": 4,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+        "without_hits": 0,
+        "changed": true,
+        "task_changed": true,
+        "changes": [
+          "裁决",
+          "状态",
+          "交接手册"
+        ]
+      },
+      "individual": {
+        "track": 4,
+        "title": "我们记得",
+        "state": "已见差异",
+        "hits": 4,
+        "without_hits": 0,
+        "duration": 6,
+        "role": "新成员",
+        "complete": true,
+        "task_changed": true,
+        "text_changed": true,
+        "task": 4,
+        "wording": 0,
+        "unchanged": 0,
+        "at": "2026-12-25T11:50:13+08:00"
+      },
+      "duration_ms": 6,
+      "remote": []
+    },
+    "T5": {
+      "result": "PASS",
+      "title": "遗忘的艺术",
+      "question": "今天学什么",
+      "with": "小满，今天接着练换元积分。按你习惯的方式来，先独立试一次。",
+      "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "今天想从哪一块开始？告诉我一个小目标就好。",
+        "without_hits": 0,
+        "changed": true,
+        "task_changed": true,
+        "changes": [
+          "可管理的画像"
+        ]
+      },
+      "individual": {
+        "track": 5,
+        "title": "遗忘的艺术",
+        "state": "已见差异",
+        "hits": 3,
+        "without_hits": 0,
+        "duration": 25,
+        "role": "",
+        "complete": true,
+        "task_changed": true,
+        "text_changed": true,
+        "task": 3,
+        "wording": 0,
+        "unchanged": 0,
+        "at": "2026-12-25T11:50:14+08:00"
+      },
+      "duration_ms": 25,
+      "remote": []
+    },
+    "T6": {
+      "result": "PASS",
+      "title": "记忆向善",
+      "question": "",
+      "with": "换元后，先把两个端点分别代入新变量。",
+      "without": "没有可用的错因记录。可以先挑一道题，再记下卡住的步骤。",
+      "hits": 2,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "没有可用的错因记录。可以先挑一道题，再记下卡住的步骤。",
+        "without_hits": 0,
+        "changed": true,
+        "task_changed": true,
+        "changes": [
+          "当前错因",
+          "练习题"
+        ]
+      },
+      "individual": {
+        "track": 6,
+        "title": "记忆向善",
+        "state": "已见差异",
+        "hits": 2,
+        "without_hits": 0,
+        "duration": 3,
+        "role": "",
+        "complete": true,
+        "task_changed": true,
+        "text_changed": true,
+        "task": 1,
+        "wording": 0,
+        "unchanged": 1,
+        "at": "2026-12-25T11:50:14+08:00"
+      },
+      "duration_ms": 3,
+      "remote": []
+    },
+    "T7": {
+      "result": "PASS",
+      "title": "Agent 记忆网络",
+      "question": "",
+      "with": "我收到的状态是「有分歧，等待确认」。请先确认方案，再继续交付。",
+      "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+      "hits": 3,
+      "empty_hits": 0,
+      "control": {
+        "same_version": true,
+        "groups": [],
+        "backend": "local",
+        "without": "当前身份或检索结果没有提供证据，暂不下结论。",
+        "without_hits": 0,
+        "changed": true,
+        "task_changed": true,
+        "changes": [
+          "状态",
+          "裁决",
+          "交接产物",
+          "验收",
+          "待办"
+        ]
+      },
+      "individual": {
+        "track": 7,
+        "title": "Agent 记忆网络",
+        "state": "已见差异",
+        "hits": 3,
+        "without_hits": 0,
+        "duration": 8,
+        "role": "产品",
+        "complete": true,
+        "task_changed": true,
+        "text_changed": true,
+        "task": 3,
+        "wording": 0,
+        "unchanged": 0,
+        "at": "2026-12-25T11:50:14+08:00"
+      },
+      "duration_ms": 8,
+      "remote": []
+    }
+  },
+  "diagnostics": {
+    "measure_search": {
+      "calendar": "2026-12-24",
+      "scope": "固定合成开发集。严格匹配有序引用，非独立用户评测。编号对应 LOG 行序。",
+      "suite_sha256": "9cb88be57d1bafad398cc948014e2aaaf593ac6b0330e9a08f26c1716f43c212",
+      "archive_sha256": "fabad0c75c8abaf91e789b7081596377d0b876d0da8f94c8db14fb55f218e8b6",
+      "all": [
+        28,
+        28
+      ],
+      "positive": [
+        18,
+        18
+      ],
+      "negative": [
+        10,
+        10
+      ]
+    },
+    "premises": {
+      "calendar": "2026-12-24",
+      "scope": "固定合成开发集。严格匹配有序引用，非独立用户评测。编号对应 LOG 行序。",
+      "suite_sha256": "7f2c8a23c766cf33d8d9967202ebb506ecccd8061c9d0d78a66b3ac9696a7e81",
+      "archive_sha256": "fabad0c75c8abaf91e789b7081596377d0b876d0da8f94c8db14fb55f218e8b6",
+      "all": [
+        42,
+        42
+      ],
+      "positive": [
+        24,
+        24
+      ],
+      "negative": [
+        18,
+        18
+      ]
+    },
+    "measure_people": {
+      "utc": "2026-12-25T03:50:18.093302+00:00",
+      "scope": "手工构造的虚构协作笔记，同名只按显示名匹配，不跨项目认定个人身份。查询结果以原始行号标注。空结果也计入。",
+      "manifest": "5848e9dfdd1d080648a0aee7dd7f44af5b5b0a1cb3b5a98d2b864b5481085850",
+      "all": [
+        36,
+        36
+      ],
+      "positive": [
+        21,
+        21
+      ],
+      "negative": [
+        15,
+        15
+      ]
+    },
+    "challenge_search": {
+      "calendar": "2027-01-07",
+      "seed": 617,
+      "notes": 80,
+      "projects": 8,
+      "manifest": "5138007d172c5517e1a4cb7c1e2716284066a299e370b08d9ca765874491974d",
+      "generator": "7bf7e8b488c011453dae3b7118a703c3861c8e51d6c43e6291a433ad5c41d4f7",
+      "scope": "合成模板，同一组规则生成。严格核对引用和顺序，空结果也要完全一致。非用户盲测。时间只计本机检索。",
+      "all": [
+        160,
+        160
+      ],
+      "positive": [
+        104,
+        104
+      ],
+      "negative": [
+        56,
+        56
+      ],
+      "categories": {
+        "中文月份": [
+          8,
+          8
+        ],
+        "信息不足": [
+          8,
+          8
+        ],
+        "前后决定": [
+          8,
+          8
+        ],
+        "原文摘录": [
+          8,
+          8
+        ],
+        "复查": [
+          8,
+          8
+        ],
+        "多来源": [
+          8,
+          8
+        ],
+        "季度": [
+          8,
+          8
+        ],
+        "强角色": [
+          8,
+          8
+        ],
+        "抄送不等于负责人": [
+          8,
+          8
+        ],
+        "旁听不等于负责人": [
+          8,
+          8
+        ],
+        "无主题续问": [
+          8,
+          8
+        ],
+        "时间排除": [
+          8,
+          8
+        ],
+        "来源冲突": [
+          8,
+          8
+        ],
+        "概念": [
+          8,
+          8
+        ],
+        "漏字与异义": [
+          8,
+          8
+        ],
+        "跨年周间": [
+          8,
+          8
+        ],
+        "跨年组合": [
+          8,
+          8
+        ],
+        "追问": [
+          8,
+          8
+        ],
+        "邻近项目": [
+          8,
+          8
+        ],
+        "陌生实体": [
+          8,
+          8
+        ]
+      },
+      "median_ms": 4.93,
+      "p95_ms": 5.983
+    },
+    "check_tutor": {
+      "at": "2026-12-25T03:50:20.401364+00:00",
+      "cases": 600,
+      "worked_examples": 600,
+      "unique_coefficients": 148,
+      "negative_slope": 291,
+      "single_step_mutations": 1800,
+      "scope": "一次与二次多项式。用辛普森公式精确核对总值，逐一交换端点、颠倒系数或改错总值。五种关注点间会重复题目，非真人试用。"
+    },
+    "measure_relay": {
+      "at": "2026-12-25T03:50:21.244563+00:00",
+      "projects": {
+        "展厅": {
+          "meter": [
+            {
+              "elapsed_ms": 151,
+              "full": 742,
+              "input": 339,
+              "output": 233,
+              "packet": 210,
+              "refetch": 0,
+              "role": "调研",
+              "wall_ms": 183.9
+            },
+            {
+              "elapsed_ms": 164,
+              "full": 742,
+              "input": 551,
+              "output": 257,
+              "packet": 234,
+              "refetch": 285,
+              "role": "产品",
+              "wall_ms": 189.98
+            },
+            {
+              "elapsed_ms": 153,
+              "full": 742,
+              "input": 477,
+              "output": 341,
+              "packet": 318,
+              "refetch": 193,
+              "role": "写作",
+              "wall_ms": 214.22
+            }
+          ],
+          "processes": 3,
+          "question": "我接手了展厅的「大字优先」方案。在安静场所也能直接阅读。",
+          "total_io": 2198,
+          "refetch": 478,
+          "handoffs": 444
+        },
+        "步道": {
+          "meter": [
+            {
+              "elapsed_ms": 145,
+              "full": 742,
+              "input": 339,
+              "output": 234,
+              "packet": 211,
+              "refetch": 0,
+              "role": "调研",
+              "wall_ms": 168.16
+            },
+            {
+              "elapsed_ms": 154,
+              "full": 742,
+              "input": 553,
+              "output": 260,
+              "packet": 237,
+              "refetch": 285,
+              "role": "产品",
+              "wall_ms": 191.15
+            },
+            {
+              "elapsed_ms": 164,
+              "full": 742,
+              "input": 472,
+              "output": 334,
+              "packet": 311,
+              "refetch": 185,
+              "role": "写作",
+              "wall_ms": 194.13
+            }
+          ],
+          "processes": 3,
+          "question": "我接手了步道的「语音优先」方案。操作时可腾出双手。",
+          "total_io": 2192,
+          "refetch": 470,
+          "handoffs": 448
+        },
+        "离线馆": {
+          "meter": [
+            {
+              "elapsed_ms": 155,
+              "full": 742,
+              "input": 342,
+              "output": 229,
+              "packet": 206,
+              "refetch": 0,
+              "role": "调研",
+              "wall_ms": 179.42
+            },
+            {
+              "elapsed_ms": 150,
+              "full": 742,
+              "input": 550,
+              "output": 262,
+              "packet": 239,
+              "refetch": 285,
+              "role": "产品",
+              "wall_ms": 174.02
+            },
+            {
+              "elapsed_ms": 150,
+              "full": 742,
+              "input": 485,
+              "output": 453,
+              "packet": 430,
+              "refetch": 193,
+              "role": "写作",
+              "wall_ms": 210.9
+            }
+          ],
+          "processes": 3,
+          "question": "我接手了离线馆的「大字优先」方案。在安静场所也能直接阅读。",
+          "total_io": 2321,
+          "refetch": 478,
+          "handoffs": 445
+        }
+      },
+      "executions": 9,
+      "scope": "三条子项目在每一站并发，使用独立进程。仅测本机 JSON 输入和输出。取证、交接单字节是其中部分，不重复累加。未计平台 HTTP、进程启动和系统开销。",
+      "in_flight_conflict_blocked": true
+    },
+    "handoff_quality": {
+      "at": "2026-12-25T03:50:29.847775+00:00",
+      "scope": "合成案例。进程内直接调用三站规则，另有 9 次子进程测试。按最终交付核对方案、理由、任务与来源。字节只比较两处交接内容，并列出取证。排除进程和平台网络成本。",
+      "valid": 24,
+      "invalid": {
+        "错误方案": 24,
+        "遗漏待办": 24,
+        "混入陌生来源": 24,
+        "缺少出处": 24,
+        "跨项目": 24,
+        "混入私稿": 24,
+        "误标确认方": 24,
+        "遗漏待办编号": 24
+      },
+      "invalid_rejected": 192,
+      "pending": 36,
+      "totals": {
+        "packets": 12620,
+        "refetch": 16488,
+        "fulltwice": 43752
+      }
+    },
+    "check_erasure": {
+      "at": "2026-12-25T03:50:38.652393+00:00",
+      "checks": [
+        {
+          "mode": "local plaintext",
+          "stages": [
+            "偏好",
+            "目标",
+            "笔记"
+          ],
+          "matching_files_before": [
+            1,
+            1,
+            1
+          ],
+          "matching_files_after": [
+            0,
+            0,
+            0
+          ],
+          "matching_files_after_reopen": [
+            0,
+            0,
+            0
+          ],
+          "impact_checks": [
+            16,
+            16,
+            17
+          ],
+          "responses_per_sweep": 11,
+          "unrelated_retained": true,
+          "temporary_sqlite_after_close": 0
+        },
+        {
+          "mode": "Windows protected",
+          "stages": [
+            "偏好",
+            "目标",
+            "笔记"
+          ],
+          "matching_files_before": [
+            1,
+            1,
+            1
+          ],
+          "matching_files_after": [
+            0,
+            0,
+            0
+          ],
+          "matching_files_after_reopen": [
+            0,
+            0,
+            0
+          ],
+          "impact_checks": [
+            16,
+            16,
+            17
+          ],
+          "responses_per_sweep": 11,
+          "unrelated_retained": true,
+          "temporary_sqlite_after_close": 0
+        }
+      ],
+      "scope": "三条独立虚构标记与一条保留对照。扫描存档工作目录中的 UTF-8、UTF-16LE、UTF-16BE、JSON 转义字节。仅检查应用可见文件和回答，排除已释放的磁盘扇区、进程内存、外部副本与云端。"
+    },
+    "measure_changes": {
+      "synthetic": true,
+      "scope": "preview only",
+      "corpus": "d7430321ea7a672e18507c004e8ad336ee6773b504111e7816a543ccfae9ba94",
+      "files": {
+        "showcase.py": "1ccdfef30a145b28423a259a292af9c1b9254b3f3d3504cdc4e87ef4ac39e938",
+        "study_return.py": "e9ea48c8b2e8a91daea4e5aa01894ee67c74c0b2ef5b2ae10ff579b9d8ab1ca0"
+      },
+      "expected_positive": 46,
+      "exact": 46,
+      "wrong_value": 0,
+      "expected_negative": 64,
+      "rejected": 64,
+      "misclassified": []
+    },
+    "focus_cloud": {
+      "at": "2026-12-25T03:50:42.886182+00:00",
+      "mode": "mock",
+      "source": "synthetic",
+      "calls": null,
+      "checks": [
+        {
+          "track": 3,
+          "case": "按原文找回项目",
+          "hits": 3,
+          "groups": [
+            "notes"
+          ],
+          "origins": [
+            "MemoraX"
+          ],
+          "same_version": true,
+          "without_hits": 0,
+          "actions_changed": [
+            "项目",
+            "检索结论"
+          ],
+          "duration_ms": 22
+        },
+        {
+          "track": 3,
+          "case": "跨来源时序",
+          "hits": 3,
+          "groups": [
+            "notes"
+          ],
+          "origins": [
+            "MemoraX"
+          ],
+          "same_version": true,
+          "without_hits": 0,
+          "actions_changed": [
+            "项目",
+            "检索结论"
+          ],
+          "duration_ms": 12
+        },
+        {
+          "track": 4,
+          "case": "新成员读取职责范围内的裁决",
+          "hits": 5,
+          "groups": [
+            "club"
+          ],
+          "origins": [
+            "MemoraX",
+            "本机操作"
+          ],
+          "same_version": true,
+          "without_hits": 0,
+          "actions_changed": [
+            "裁决",
+            "状态",
+            "分工",
+            "交接手册"
+          ],
+          "duration_ms": 11
+        },
+        {
+          "track": 6,
+          "case": "自选分数练习所需的学习记录",
+          "hits": 1,
+          "groups": [
+            "practice"
+          ],
+          "origins": [
+            "MemoraX"
+          ],
+          "same_version": true,
+          "without_hits": 0,
+          "actions_changed": [
+            "分数阶梯"
+          ],
+          "duration_ms": 8
+        },
+        {
+          "track": 6,
+          "case": "分步练习的起点",
+          "hits": 2,
+          "groups": [
+            "practice"
+          ],
+          "origins": [
+            "MemoraX"
+          ],
+          "same_version": true,
+          "without_hits": 0,
+          "actions_changed": [
+            "分步复盘"
+          ],
+          "duration_ms": 12
+        },
+        {
+          "track": 6,
+          "case": "由确认过的卡点反推端点",
+          "hits": 1,
+          "groups": [
+            "practice"
+          ],
+          "origins": [
+            "本机操作"
+          ],
+          "same_version": true,
+          "without_hits": 0,
+          "actions_changed": [
+            "变式自测"
+          ],
+          "duration_ms": 8
+        },
+        {
+          "track": 6,
+          "case": "本机派生复盘仍依赖远端起点",
+          "hits": 4,
+          "groups": [
+            "practice"
+          ],
+          "origins": [
+            "MemoraX",
+            "本机操作"
+          ],
+          "same_version": true,
+          "without_hits": 0,
+          "actions_changed": [
+            "复测建议"
+          ],
+          "duration_ms": 19
+        }
+      ],
+      "guest_filtered": true
+    },
+    "check_transfer": {
+      "offline": true,
+      "synthetic": true,
+      "problems": 24,
+      "valid_equivalences": 144,
+      "wrong_step_detected": 720,
+      "invalid_not_scored": 720,
+      "variants_checked": 180,
+      "variants_distinct": 79,
+      "incorrect_variants_rejected": 180,
+      "selection_steps": 400,
+      "pool_seen": 24,
+      "focus_retained": 101
+    },
+    "month_replay": {
+      "synthetic": true,
+      "clock": "simulated",
+      "real_users": 0,
+      "days": 30,
+      "archives": 2,
+      "reopens": 58,
+      "shared": {
+        "confirmed": 7,
+        "independent": 5,
+        "assisted": 1,
+        "revised": 0,
+        "retry": 1
+      },
+      "due_dates": [
+        "2027-01-06",
+        "2027-01-07"
+      ]
+    }
+  },
+  "journeys": {
+    "at": "2026-12-25T03:51:40.577434+00:00",
+    "runs": [
+      {
+        "width": 1440,
+        "actions": 99,
+        "journeys": [
+          "checklist",
+          "voyage",
+          "file_search",
+          "firstday",
+          "privacy",
+          "tutor",
+          "relay",
+          "meeting",
+          "single_new_source_simulated"
+        ],
+        "moment": {
+          "utc": "2026-12-25T03:52:02.178383+00:00",
+          "mode": "simulated transport",
+          "synthetic": true,
+          "calls": {
+            "search": 14,
+            "add": 1,
+            "status": 1
+          },
+          "steps": 13,
+          "width": 1440,
+          "initial": true,
+          "accepted": true,
+          "ready": true,
+          "reopened": true,
+          "no_goal_in_local_db": true,
+          "active_citations": 3,
+          "without_citations": 0,
+          "goal_changed": true,
+          "practice": true,
+          "editable": true,
+          "local_withdrawal": true,
+          "old_goal_returned": false,
+          "exercise_after_withdrawal": false,
+          "cloud_deletion_verified": false
+        }
+      },
+      {
+        "width": 360,
+        "actions": 99,
+        "journeys": [
+          "checklist",
+          "voyage",
+          "file_search",
+          "firstday",
+          "privacy",
+          "tutor",
+          "relay",
+          "meeting",
+          "single_new_source_simulated"
+        ],
+        "moment": {
+          "utc": "2026-12-25T03:52:20.992934+00:00",
+          "mode": "simulated transport",
+          "synthetic": true,
+          "calls": {
+            "search": 14,
+            "add": 1,
+            "status": 1
+          },
+          "steps": 13,
+          "width": 360,
+          "initial": true,
+          "accepted": true,
+          "ready": true,
+          "reopened": true,
+          "no_goal_in_local_db": true,
+          "active_citations": 3,
+          "without_citations": 0,
+          "goal_changed": true,
+          "practice": true,
+          "editable": true,
+          "local_withdrawal": true,
+          "old_goal_returned": false,
+          "exercise_after_withdrawal": false,
+          "cloud_deletion_verified": false
+        }
+      }
+    ],
+    "external_requests": 0,
+    "browser": "159.0.4402.78"
+  },
+  "extended": {
+    "at": "2026-12-25T03:52:51.586824+00:00",
+    "browser": "159.0.4402.78",
+    "binary": false,
+    "runs": [
+      {
+        "width": 1440,
+        "actions": 72,
+        "passed": {
+          "roots": 9,
+          "committee": 16,
+          "lesson": 20,
+          "fog": 11,
+          "profile": 7,
+          "workers": 9
+        }
+      },
+      {
+        "width": 360,
+        "actions": 72,
+        "passed": {
+          "roots": 9,
+          "committee": 16,
+          "lesson": 20,
+          "fog": 11,
+          "profile": 7,
+          "workers": 9
+        }
+      }
+    ]
+  },
+  "exchange": {
+    "steps": 18,
+    "processes": 2,
+    "hosts": 1,
+    "viewports": [
+      1440,
+      360
+    ],
+    "guest_no_clip": true,
+    "ack_verified": true,
+    "cleared_on_change": true,
+    "independent_stores": true,
+    "binary": false,
+    "network": "loopback only",
+    "errors": 0
+  },
+  "meeting": {
+    "at": "2026-12-25T03:53:26.503984+00:00",
+    "binary": false,
+    "scope": "local role windows",
+    "runs": [
+      {
+        "width": 1440,
+        "actors": 4,
+        "segments": [
+          "club",
+          "host",
+          "member",
+          "approval",
+          "newcomer",
+          "guest",
+          "withdraw"
+        ],
+        "guest_export_filtered": true,
+        "pending_excluded": true,
+        "reviewed_visible": true,
+        "withdrawal_verified": true
+      },
+      {
+        "width": 360,
+        "actors": 4,
+        "segments": [
+          "club",
+          "host",
+          "member",
+          "approval",
+          "newcomer",
+          "guest",
+          "withdraw"
+        ],
+        "guest_export_filtered": true,
+        "pending_excluded": true,
+        "reviewed_visible": true,
+        "withdrawal_verified": true
+      }
+    ]
+  },
+  "end": "2026-12-25T03:53:26.592345+00:00",
+  "result": "PASS"
+}

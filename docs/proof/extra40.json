@@ -1,0 +1,53 @@
+{
+  "component": "3c10f3ea20dd5d49e51e534960ff46c0deb8a6b334b9315b3b3e241254c9e601",
+  "sources": [
+    "5cfe4414c28a8ecbb51670f78c0dc7d1049f286c2d5769b52f1f94bcc0752cf1",
+    "d935a2d2c3ea8fef4b6b3d7f1c876f5870b720fc0c9caf4d14989f394a3d4745"
+  ],
+  "task": "passage ranking only; fixed full and rare-clue mask; CMRC 2018",
+  "removed": 0,
+  "extra": {
+    "passages": 2403,
+    "questions": 10142,
+    "full": {
+      "old": {
+        "top1": 9121,
+        "top3": 9659,
+        "miss": 483,
+        "macro": 0.955181,
+        "passages_all_missed": 2,
+        "rank_digest": "76e2b692bb6ac7baedeeaf24bb6c3634ecef2e867b2ad4385be2ebb626026a56"
+      },
+      "new": {
+        "top1": 9281,
+        "top3": 9768,
+        "miss": 374,
+        "macro": 0.964967,
+        "passages_all_missed": 3,
+        "rank_digest": "d5329b240abbd4e6ce90e6765b7bcfb2beab1efb5f88a413116b88ee057f4d78"
+      },
+      "gained": 119,
+      "lost": 10
+    },
+    "lost": {
+      "old": {
+        "top1": 5803,
+        "top3": 6873,
+        "miss": 3269,
+        "macro": 0.681135,
+        "passages_all_missed": 129,
+        "rank_digest": "62051e5781ca82156c8f3af1b243d54c085a1ae9bd1b324a8bb1f8708907afd6"
+      },
+      "new": {
+        "top1": 6216,
+        "top3": 7248,
+        "miss": 2894,
+        "macro": 0.717915,
+        "passages_all_missed": 97,
+        "rank_digest": "0a105299feba94c961e1579fec4a355f40c36d73c0597c3c6439ea1cf80fab62"
+      },
+      "gained": 429,
+      "lost": 54
+    }
+  }
+}

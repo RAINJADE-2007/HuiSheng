@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-25T06:39:21.384855+00:00",
+  "suite": "test_packet40.CostAndDecision",
+  "synthetic_users": true,
+  "ran": 5,
+  "passed": 0,
+  "files": {
+    "relay_worker.py": "418d3647d2018fb8bfe3d2582904007bc543ef4a7983a3de3867b4374aff0c8f",
+    "relay_jobs.py": "e2e2a36329aaf4bd19825d15bba3a048c7e2a2fd3d06c222608c08007eae858d",
+    "showcase.py": "597a7345bb767ef32bed2cfa5eb94d0e8792fd4a54bb008fd6620ee60b8aea89",
+    "demo/views.js": "11a4d7769768fa024da2248f65de9b6032e596a3ec026149bd95d4cbcbb1582c",
+    "test_packet40.py": "9b672c29f883e9bd6b85045e75020294c8f4e9c71d8b745aa29ee2947dc6f2d3"
+  },
+  "errors": [
+    [
+      "test_packet40.CostAndDecision.test_accounting_recomputes_after_mixed_resume",
+      "KeyError: 'traffic'"
+    ],
+    [
+      "test_packet40.CostAndDecision.test_uncompressed_stages_do_not_claim_scaled_saving",
+      "KeyError: 'traffic'"
+    ]
+  ],
+  "failures": [
+    [
+      "test_packet40.CostAndDecision.test_cannot_elevate_negations_as_new_proposal",
+      "AssertionError: 3 != 1"
+    ],
+    [
+      "test_packet40.CostAndDecision.test_estimate_also_checks_unconfirmed_condition",
+      "AssertionError: 3 != 1"
+    ],
+    [
+      "test_packet40.CostAndDecision.test_verdict_with_negated_reason_halts_both_modes",
+      "AssertionError: 3 != 1"
+    ]
+  ]
+}

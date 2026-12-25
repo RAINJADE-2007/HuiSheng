@@ -1,0 +1,89 @@
+{
+  "at": "2026-12-25T02:00:46.389809+00:00",
+  "runs": [
+    {
+      "width": 1440,
+      "actions": 99,
+      "journeys": [
+        "checklist",
+        "voyage",
+        "file_search",
+        "firstday",
+        "privacy",
+        "tutor",
+        "relay",
+        "meeting",
+        "single_new_source_simulated"
+      ],
+      "moment": {
+        "utc": "2026-12-25T02:01:03.463733+00:00",
+        "mode": "simulated transport",
+        "synthetic": true,
+        "calls": {
+          "search": 14,
+          "add": 1,
+          "status": 1
+        },
+        "steps": 13,
+        "width": 1440,
+        "initial": true,
+        "accepted": true,
+        "ready": true,
+        "reopened": true,
+        "no_goal_in_local_db": true,
+        "active_citations": 3,
+        "without_citations": 0,
+        "goal_changed": true,
+        "practice": true,
+        "editable": true,
+        "local_withdrawal": true,
+        "old_goal_returned": false,
+        "exercise_after_withdrawal": false,
+        "cloud_deletion_verified": false
+      }
+    },
+    {
+      "width": 360,
+      "actions": 99,
+      "journeys": [
+        "checklist",
+        "voyage",
+        "file_search",
+        "firstday",
+        "privacy",
+        "tutor",
+        "relay",
+        "meeting",
+        "single_new_source_simulated"
+      ],
+      "moment": {
+        "utc": "2026-12-25T02:01:19.346131+00:00",
+        "mode": "simulated transport",
+        "synthetic": true,
+        "calls": {
+          "search": 14,
+          "add": 1,
+          "status": 1
+        },
+        "steps": 13,
+        "width": 360,
+        "initial": true,
+        "accepted": true,
+        "ready": true,
+        "reopened": true,
+        "no_goal_in_local_db": true,
+        "active_citations": 3,
+        "without_citations": 0,
+        "goal_changed": true,
+        "practice": true,
+        "editable": true,
+        "local_withdrawal": true,
+        "old_goal_returned": false,
+        "exercise_after_withdrawal": false,
+        "cloud_deletion_verified": false
+      }
+    }
+  ],
+  "external_requests": 0,
+  "browser": "159.0.4402.78"
+}

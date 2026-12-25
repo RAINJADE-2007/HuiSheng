@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-25T06:27:37.022021+00:00",
+  "suite": "test_field40.FieldReplay",
+  "synthetic_users": true,
+  "ran": 8,
+  "passed": 0,
+  "files": {
+    "club_inquiry.py": "5de26a121ccc77d261d99539e1b3950ab7cbeb63e22f935bb6bad52d8bb7d4a6",
+    "club_clips.py": "9931cb3de77ac3510f9975d04b67571ad818d67f95bb5fd3bd591e38fec6d62f",
+    "club_tasks.py": "0ae6ca109c433c0adaf70e1157c0b045b07c98fe35495d328da0205fc54bf5a4",
+    "showcase.py": "335ea6b1d8b9a3819f34150d7c934e6c24fbc72b41ba0a98057049196bdc1405",
+    "demo/views.js": "d38e5d47ac1e130aeccb381ab3565650f843ac1f8969fb99043ae3f82ef70abc",
+    "test_field40.py": "260a3339551122a72e6fb6c1b3c66b15c415aeb14affcbf96d2a204d1ae8d880"
+  },
+  "errors": [
+    [
+      "test_field40.FieldReplay.test_action_date_is_not_publication_date",
+      "ValueError: 请输入完整的年、月、日。"
+    ],
+    [
+      "test_field40.FieldReplay.test_archive_has_to_be_imported_and_can_be_revoked",
+      "ValueError: 请输入完整的年、月、日。"
+    ],
+    [
+      "test_field40.FieldReplay.test_same_date_cannot_merge_independent_bodies",
+      "ValueError: 请输入完整的年、月、日。"
+    ],
+    [
+      "test_field40.FieldReplay.test_scope_cannot_be_supplied_as_arbitrary_link",
+      "ValueError: 该场景不支持此操作。"
+    ],
+    [
+      "test_field40.FieldReplay.test_source_verification_on_local_file",
+      "ValueError: 该场景不支持此操作。"
+    ]
+  ],
+  "failures": [
+    [
+      "test_field40.FieldReplay.test_ambiguous_date_does_not_overwrite_decision",
+      "+ [] : 2023-12-25 与去年谁决定的？"
+    ],
+    [
+      "test_field40.FieldReplay.test_self_supplied_scope_and_date_filter",
+      "AssertionError: 2 != 1"
+    ],
+    [
+      "test_field40.FieldReplay.test_task_cannot_hide_an_unapproved_venue_change",
+      "AssertionError: ValueError not raised"
+    ]
+  ]
+}

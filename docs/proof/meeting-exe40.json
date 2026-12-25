@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-25T06:59:00.150141+00:00",
+  "binary": true,
+  "scope": "local role windows",
+  "runs": [
+    {
+      "width": 1440,
+      "actors": 4,
+      "segments": [
+        "club",
+        "host",
+        "member",
+        "approval",
+        "newcomer",
+        "guest",
+        "withdraw"
+      ],
+      "guest_export_filtered": true,
+      "pending_excluded": true,
+      "reviewed_visible": true,
+      "withdrawal_verified": true
+    },
+    {
+      "width": 360,
+      "actors": 4,
+      "segments": [
+        "club",
+        "host",
+        "member",
+        "approval",
+        "newcomer",
+        "guest",
+        "withdraw"
+      ],
+      "guest_export_filtered": true,
+      "pending_excluded": true,
+      "reviewed_visible": true,
+      "withdrawal_verified": true
+    }
+  ]
+}

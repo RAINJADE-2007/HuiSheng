@@ -1,0 +1,53 @@
+{
+  "scope": "仅本机，使用虚构事件、模拟日期和模拟平台响应。没有真实用户效果数据。",
+  "T1": {
+    "forks": 4,
+    "actual": [
+      "watch",
+      "repair",
+      "sail",
+      "repair"
+    ]
+  },
+  "T2": {
+    "accepted_fields": 2,
+    "rest_searches": 0,
+    "simulated_missing_or_untrusted": 56
+  },
+  "T3": {
+    "extra_notes": 1200,
+    "projects": 40,
+    "dated_queries": 40,
+    "unknown_abstentions": 1,
+    "elapsed_ms": 673
+  },
+  "T4": {
+    "authorized": 3,
+    "denied": 9
+  },
+  "T5": {
+    "preview": 26,
+    "verified": 26,
+    "left": 0,
+    "independent_same_cause": 1
+  },
+  "T6": {
+    "clock": "模拟跨年时钟",
+    "early_rejected": true,
+    "due": "2027-01-04",
+    "calendar_branch": true
+  },
+  "T7": {
+    "proposals": 5,
+    "blocked_sixth": true,
+    "packet_refs": 7,
+    "meter": {
+      "full": 1881,
+      "packet": 273,
+      "delta": 1608,
+      "limit": 1024
+    },
+    "accepted_after_reopen": true,
+    "invalid_packet_blocked": true
+  }
+}

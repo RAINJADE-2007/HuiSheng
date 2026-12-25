@@ -1,0 +1,300 @@
+{
+  "utc": "2026-12-25T01:37:40.982225+00:00",
+  "scope": "手工构造的虚构协作笔记，同名只按显示名匹配，不跨项目认定个人身份。查询结果以原始行号标注。空结果也计入。",
+  "manifest": "5848e9dfdd1d080648a0aee7dd7f44af5b5b0a1cb3b5a98d2b864b5481085850",
+  "all": [
+    15,
+    36
+  ],
+  "positive": [
+    0,
+    21
+  ],
+  "negative": [
+    15,
+    15
+  ],
+  "cases": [
+    {
+      "query": "跨项目查方宁负责什么",
+      "expected": [
+        14,
+        17,
+        19
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "所有项目中，方宁的待办",
+      "expected": [
+        14,
+        17,
+        19
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "过去遗漏的名字让人猜不准",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查看方宁安的任务",
+      "expected": [
+        2,
+        11
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目，近7天方宁的任务",
+      "expected": [
+        14,
+        17,
+        19
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目这周方宁负责什么",
+      "expected": [
+        17,
+        19
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目上周方宁负责什么",
+      "expected": [
+        14
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目，12月21日方宁的待办",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查方宁，2026-11-22负责什么",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目2026年11月方宁的分工",
+      "expected": [
+        3
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "所有项目里方宁的纪要待办",
+      "expected": [
+        3,
+        9,
+        14
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目查方宁最近7天的群聊待办",
+      "expected": [
+        17,
+        19
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目，方宁安今天负责什么",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目方宁谁负责什么",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目明天陈蕾的任务",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查陈蕾的分工",
+      "expected": [
+        10,
+        16
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目查姜瑶负责什么",
+      "expected": [
+        7,
+        12,
+        19
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目11月姜瑶负责什么",
+      "expected": [
+        5
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目11月孟帆负责什么",
+      "expected": [
+        5,
+        6
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目孟帆的待办",
+      "expected": [
+        12,
+        15,
+        18
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目近14天孟帆负责什么",
+      "expected": [
+        12,
+        15,
+        18
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目群聊里孟帆的待办",
+      "expected": [
+        6,
+        12,
+        18
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目上周四姜瑶的分工",
+      "expected": [
+        12
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目昨天孟帆的待办",
+      "expected": [
+        18
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目查孟帆前天的任务",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查陈蕾的日记待办",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查方明的待办",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查方宁和姜瑶的待办",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查方宁说过什么",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查姜瑶说过什么",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目方宁11月5日负责什么",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查方宁在2026-12-01至2026-12-12的任务",
+      "expected": [
+        9
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目查2026-10-20方宁的待办",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查上个月方宁安的分工",
+      "expected": [],
+      "found": [],
+      "correct": true
+    },
+    {
+      "query": "跨项目查方宁2026年第四季度的任务",
+      "expected": [
+        14,
+        17,
+        19
+      ],
+      "found": [],
+      "correct": false
+    },
+    {
+      "query": "跨项目今天姜瑶的任务",
+      "expected": [
+        19
+      ],
+      "found": [],
+      "correct": false
+    }
+  ]
+}

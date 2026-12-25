@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-25T06:57:40.531990+00:00",
+  "browser": "159.0.4402.78",
+  "binary": true,
+  "runs": [
+    {
+      "width": 1440,
+      "actions": 99,
+      "passed": {
+        "notes": 9,
+        "committee": 17,
+        "school": 12,
+        "tower": 13,
+        "private": 9,
+        "relay": 6,
+        "public_cases": 18,
+        "groups": 15
+      },
+      "errors": 0
+    },
+    {
+      "width": 360,
+      "actions": 99,
+      "passed": {
+        "notes": 9,
+        "committee": 17,
+        "school": 12,
+        "tower": 13,
+        "private": 9,
+        "relay": 6,
+        "public_cases": 18,
+        "groups": 15
+      },
+      "errors": 0
+    },
+    {
+      "width": 320,
+      "actions": 99,
+      "passed": {
+        "notes": 9,
+        "committee": 17,
+        "school": 12,
+        "tower": 13,
+        "private": 9,
+        "relay": 6,
+        "public_cases": 18,
+        "groups": 15
+      },
+      "errors": 0
+    },
+    {
+      "width": 768,
+      "actions": 99,
+      "passed": {
+        "notes": 9,
+        "committee": 17,
+        "school": 12,
+        "tower": 13,
+        "private": 9,
+        "relay": 6,
+        "public_cases": 18,
+        "groups": 15
+      },
+      "errors": 0
+    }
+  ],
+  "exe_sha256": "a189891f88976d31cec0fb7e4e0d9e1607da5833f23d66e1912c74762eaed124"
+}

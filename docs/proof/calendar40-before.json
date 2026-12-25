@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-25T06:32:39.413700+00:00",
+  "suite": "test_delay40.DelayedTimeline",
+  "synthetic_users": true,
+  "ran": 4,
+  "passed": 0,
+  "files": {
+    "study_month.py": "8f3e4d765a7f6f3b5275fff0099418fa0175830b02522afd3ad155b7e8ed70ae",
+    "effects.py": "b1e34489cb6e42c3ab3df4a0ce3bf08e4c6e7a76482f6ed11042fd45aab45f22",
+    "combination.py": "6b077c0aaffce5d1390d2c4f9a6ab4d63a7af928ac0b516375fbdadb2a6397db",
+    "fraction_lab.py": "f3ff4dd192cf0569c5461ee22995f7a9209e5818beb788f778595aa198b987fe",
+    "fraction_return.py": "54dc1441eb118c35733a22fedfbee716347c909b548f9de11bfff1d594508ad0",
+    "demo/study.js": "bc48f1c7fd74906e20c2f757590a34bbf709ea38ed0ba257ffa5dd4bebdad0e7",
+    "test_delay40.py": "3bac47f3ffec3dd602b4c8f2ddf24ebdec1e224439bbaecfa5cf6a999f0bb314"
+  },
+  "errors": [
+    [
+      "test_delay40.DelayedTimeline.test_blocking_takes_entries_out_of_month",
+      "KeyError: 'returns'"
+    ],
+    [
+      "test_delay40.DelayedTimeline.test_delayed_date_and_first_answer_are_local",
+      "KeyError: 'returns'"
+    ],
+    [
+      "test_delay40.DelayedTimeline.test_last_answer_and_booking_can_be_retraced_or_removed",
+      "KeyError: 'returns'"
+    ],
+    [
+      "test_delay40.DelayedTimeline.test_window_is_30_days_and_overdue_remains_a_single_answer",
+      "KeyError: 'returns'"
+    ]
+  ],
+  "failures": []
+}

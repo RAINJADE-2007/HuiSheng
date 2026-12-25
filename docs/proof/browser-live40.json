@@ -1,0 +1,662 @@
+{
+  "at": "2026-12-25T06:55:27.524985+00:00",
+  "source": "tools/record_forty.py",
+  "chapters": [
+    {
+      "at": 0.0,
+      "title": "洄声",
+      "provider": "演示说明",
+      "text": "以下为脚本操作。预置历史为虚构数据，联网、本机和日期模拟分别标注。"
+    },
+    {
+      "at": 6.5,
+      "title": "T6 · 新增",
+      "provider": "MemoraX 实测",
+      "text": "现在最常见的卡点是积分端点。再记一次系数错误，下一题会换吗？"
+    },
+    {
+      "at": 13.7,
+      "title": "仅用虚构",
+      "provider": "MemoraX 实测",
+      "text": "只发预览中的一条合成记录。自由输入和其他本机资料不会随它上传。"
+    },
+    {
+      "at": 20.17,
+      "title": "核对状态",
+      "provider": "MemoraX 实测",
+      "text": "受理后还要等处理完成，再重新取回原文。这里只发一次。"
+    },
+    {
+      "at": 30.93,
+      "title": "读回原文",
+      "provider": "MemoraX 实测",
+      "text": "两种卡点次数相同，最近一次落在微分系数。练习从端点改到系数。"
+    },
+    {
+      "at": 35.21,
+      "title": "跨会话",
+      "provider": "MemoraX 实测",
+      "text": "重新打开本机数据库。原文仍要向平台取回，未在本机数据库保存新原文。"
+    },
+    {
+      "at": 40.15,
+      "title": "同题空检索",
+      "provider": "MemoraX 实测",
+      "text": "用同一问题和同一身份，只让检索返回空。对照页不应带出刚才的内容。"
+    },
+    {
+      "at": 47.91,
+      "title": "撤回使用权",
+      "provider": "MemoraX 实测",
+      "text": "现在撤销这条记录在本机的使用权。云端可能仍有副本。"
+    },
+    {
+      "at": 54.52,
+      "title": "复查",
+      "provider": "MemoraX 实测",
+      "text": "回到原有的两次端点错误。只说明选题会改变，不能据此宣称学习效果。"
+    },
+    {
+      "at": 58.12,
+      "title": "T6 · 月历",
+      "provider": "日期模拟",
+      "text": "换成独立本机档案。以下用脚本作答并模拟日期，未邀请真人试用。"
+    },
+    {
+      "at": 62.64,
+      "title": "思路不同",
+      "provider": "日期模拟",
+      "text": "差值写对了，但右边的分子没有改对。观察第一处偏差。"
+    },
+    {
+      "at": 69.86,
+      "title": "本人确认",
+      "provider": "日期模拟",
+      "text": "可以改判原因。只保留题号和步骤标签，作答数值留在这次核对中。"
+    },
+    {
+      "at": 73.76,
+      "title": "选题依据",
+      "provider": "日期模拟",
+      "text": "比较模拟群体的难度和个人作答。只作建议，学习者仍可保留原题。"
+    },
+    {
+      "at": 80.77,
+      "title": "约定回看",
+      "provider": "日期模拟",
+      "text": "模拟 2 月 26 日。选择「只变了分母」，约好隔三天再看。"
+    },
+    {
+      "at": 89.03,
+      "title": "日期模拟",
+      "provider": "日期模拟",
+      "text": "快进到 3 月 2 日。已过五天。把换分母的卡点变为反向填空。"
+    },
+    {
+      "at": 95.96,
+      "title": "保留首答",
+      "provider": "日期模拟",
+      "text": "先确认，再看解释。一次吻合只描述这一题。"
+    },
+    {
+      "at": 101.15,
+      "title": "接着练习",
+      "provider": "日期模拟",
+      "text": "月历把约定和实际间隔分开。私密回看不会计入对外分享的复盘次数。"
+    },
+    {
+      "at": 107.91,
+      "title": "T3 · 寻找",
+      "provider": "本机演示",
+      "text": "本机资料。忘记项目名了，只记得「信」和「图」。系统会找到什么？"
+    },
+    {
+      "at": 114.32,
+      "title": "先核原话",
+      "provider": "本机演示",
+      "text": "散字匹配只列候选。看时间、来源和完整原文，再判断是否找对了。"
+    },
+    {
+      "at": 119.9,
+      "title": "区分同名",
+      "provider": "本机演示",
+      "text": "两人都署名乔安。导入前，用文件里的作者代号区分身份。"
+    },
+    {
+      "at": 128.5,
+      "title": "两种说法",
+      "provider": "本机演示",
+      "text": "勾选两组署名并看原行。只有本次查询用这组选择，档案没有合并。"
+    },
+    {
+      "at": 136.54,
+      "title": "逐行追溯",
+      "provider": "本机演示",
+      "text": "打开署名和时刻。两份近似记录不能直接当作同一个人的决定。"
+    },
+    {
+      "at": 141.83,
+      "title": "核对出处",
+      "provider": "本机演示",
+      "text": "再导入三所学校公开资料的人工转述。逐条匹配成功后才显示原文链接。"
+    },
+    {
+      "at": 153.7,
+      "title": "T4 · 交接",
+      "provider": "本机演示",
+      "text": "另开独立本机场次。先解决广场与报告厅的分歧，再处理群里传来的变化。"
+    },
+    {
+      "at": 160.87,
+      "title": "换到阿岚",
+      "provider": "本机演示",
+      "text": "群里有一条换场地的消息，写在「待办」里。只把这条虚构消息送审。"
+    },
+    {
+      "at": 169.52,
+      "title": "冲突拦截",
+      "provider": "本机演示",
+      "text": "负责人也不能把这条当作附注收录。必须回到提案里重新裁决。"
+    },
+    {
+      "at": 176.13,
+      "title": "同日异地",
+      "provider": "本机演示",
+      "text": "负责人按份确认公开材料。两校同日发通知，不能混成一条报到安排。"
+    },
+    {
+      "at": 186.1,
+      "title": "交给新人",
+      "provider": "本机演示",
+      "text": "以新成员身份问 2023 年 8 月 31 日的安排。两校通知并列，分开引用。"
+    },
+    {
+      "at": 196.63,
+      "title": "缩小范围",
+      "provider": "本机演示",
+      "text": "限定东莞理工学院，只保留对应的一份。转述可回到校方原网页。"
+    },
+    {
+      "at": 205.94,
+      "title": "访客范围",
+      "provider": "本机演示",
+      "text": "访客只看当前公开通知。刚才的往届交接资料和成员讨论不会随单导出。"
+    },
+    {
+      "at": 212.24,
+      "title": "T3 · 新增",
+      "provider": "改版前实测",
+      "text": "切回改版前的联网实测。原有三条资料之外，试着新增一条复测结果。"
+    },
+    {
+      "at": 221.08,
+      "title": "仅用虚构",
+      "provider": "改版前实测",
+      "text": "只发送预览中的虚构记录。任务只发一次。"
+    },
+    {
+      "at": 228.65,
+      "title": "核对状态",
+      "provider": "改版前实测",
+      "text": "旧提示只说明任务完成。略去重复等待，直接看重开后的检索结果。"
+    },
+    {
+      "at": 233.24,
+      "title": "T3 · 复核",
+      "provider": "MemoraX 实测",
+      "text": "重开刚才的试验档案。这里只读回执和资料，不再次写入。"
+    },
+    {
+      "at": 237.8,
+      "title": "保留缺口",
+      "provider": "MemoraX 实测",
+      "text": "平台写入任务已经处理完成。这次检索仍没有返回能通过核对的新增原文。"
+    },
+    {
+      "at": 247.08,
+      "title": "核对出处",
+      "provider": "MemoraX 实测",
+      "text": "这里只展示已通过核对的原有出处。没有从本机补造刚才那条新增记录。"
+    },
+    {
+      "at": 254.8,
+      "title": "分开判定",
+      "provider": "MemoraX 实测",
+      "text": "空检索时引用归零。原有资料有用和新增记录成功读回，是两项不同的检验。"
+    },
+    {
+      "at": 259.28,
+      "title": "本机撤权",
+      "provider": "MemoraX 实测",
+      "text": "撤回本次虚构样本的本机使用权。无法据此确认云端已删除。"
+    },
+    {
+      "at": 267.45,
+      "title": "T4 · 新增",
+      "provider": "改版前实测",
+      "text": "T4 调试时试用了原文模式。这里只拍到提交，下一页列出实际报错。"
+    },
+    {
+      "at": 277.29,
+      "title": "仅用虚构",
+      "provider": "改版前实测",
+      "text": "本次提交未通过平台参数校验。只用这一次尝试，不重发。"
+    },
+    {
+      "at": 283.34,
+      "title": "实测汇总",
+      "provider": "试验记录",
+      "text": "每项各试一条虚构记录，没有重发。本机已撤权，云端删除未验证。"
+    },
+    {
+      "at": 292.74,
+      "title": "T1 · 雾夜",
+      "provider": "本机演示",
+      "text": "从同一存档出发。空手返航只好留港修船，送信时船又搁了浅。"
+    },
+    {
+      "at": 300.14,
+      "title": "说了谎",
+      "provider": "本机演示",
+      "text": "告诉她「送到了」。天亮后，回信与我的说法对不上。"
+    },
+    {
+      "at": 305.9,
+      "title": "信任变化",
+      "provider": "本机演示",
+      "text": "道歉后，洄声邀请我守灯。把同一次鸣铃放进两种约定，结局会不同。"
+    },
+    {
+      "at": 316.13,
+      "title": "先不承诺",
+      "provider": "本机演示",
+      "text": "「能换个岗吗」是一句询问。角色先复述，玩家可以纠正或先不答应。"
+    },
+    {
+      "at": 322.09,
+      "title": "并肩值守",
+      "provider": "本机演示",
+      "text": "这次确认换班，再拉响铜铃。回到陪伴页，看看她怎么说。"
+    },
+    {
+      "at": 332.59,
+      "title": "T2 · 陪伴",
+      "provider": "本机演示",
+      "text": "同一句「我回来了」。看虚构的第 1、7、30 天，后来的进展是否改变回应。"
+    },
+    {
+      "at": 338.67,
+      "title": "只限这次",
+      "provider": "本机演示",
+      "text": "这次先别叫名字，也别用偏好。两个选择都只影响当前回答。"
+    },
+    {
+      "at": 348.63,
+      "title": "同题再问",
+      "provider": "本机演示",
+      "text": "下一次提问，称呼和习惯又出现了。现在试试真的撤回一项本机记忆。"
+    },
+    {
+      "at": 354.44,
+      "title": "T5 · 撤回",
+      "provider": "本机演示",
+      "text": "先拿掉学习目标，用两个自己的问题预演。一个问目标，一个问名字。"
+    },
+    {
+      "at": 361.44,
+      "title": "哪些会变",
+      "provider": "本机演示",
+      "text": "第一问失去了选题依据，第二问还能答出称呼。确认后再重开档案复查。"
+    },
+    {
+      "at": 367.64,
+      "title": "本机复查",
+      "provider": "本机演示",
+      "text": "两问都与预演一致。外发统计不含原问题和旧值。这里只验证本机。"
+    },
+    {
+      "at": 372.5,
+      "title": "T7 · 接力",
+      "provider": "本机演示",
+      "text": "展厅不方便外放。共享裁决选大字，交给调研、产品、写作三个规则进程。"
+    },
+    {
+      "at": 377.94,
+      "title": "少一字节",
+      "provider": "本机演示",
+      "text": "精简版只传岗位需要的内容。预算比三站输入总量少一个字节会怎样？"
+    },
+    {
+      "at": 384.65,
+      "title": "断点续交",
+      "provider": "本机演示",
+      "text": "调研和产品已完成。进度留在本机，现在只补给最后一站。"
+    },
+    {
+      "at": 393.95,
+      "title": "逐句核对",
+      "provider": "本机演示",
+      "text": "接手时说明继承的方案、理由和待办。可以按草稿里的每项结论复查来源。"
+    },
+    {
+      "at": 399.2,
+      "title": "传了多少",
+      "provider": "本机演示",
+      "text": "实际收发统计包含已完成各站的输入和输出。未计外部网络或模型费用。"
+    },
+    {
+      "at": 403.86,
+      "title": "T6 · 组合",
+      "provider": "本机演示",
+      "text": "本机虚构样本。把当前引用逐条、成组拿掉，观察下一题为什么改变。"
+    },
+    {
+      "at": 409.26,
+      "title": "可替代吗",
+      "provider": "本机演示",
+      "text": "有的记录被拿掉，仍有同类依据支持原判断。每次试验都用同一份读取结果。"
+    },
+    {
+      "at": 415.32,
+      "title": "不改原件",
+      "provider": "本机演示",
+      "text": "对照只改变本次看到的依据。导出仅有统计，不含原文和编号。"
+    },
+    {
+      "at": 422.32,
+      "title": "七项复核",
+      "provider": "MemoraX 实测",
+      "text": "再开一份联网档案，逐题对照 MemoraX 预置样本与空检索。"
+    },
+    {
+      "at": 428.83,
+      "title": "整体检查",
+      "provider": "MemoraX 实测",
+      "text": "每项重新检索一次。再用同一次读取到的来源，逐条测试每条记忆的作用。"
+    },
+    {
+      "at": 436.67,
+      "title": "单条检查",
+      "provider": "MemoraX 实测",
+      "text": "只改称呼不算改变任务。缺少来源、检索中断和没有变化都会如实显示。"
+    },
+    {
+      "at": 446.85,
+      "title": "核验结果",
+      "provider": "MemoraX 实测",
+      "text": "20 处引用中，移除 18 处会改变任务，1 处只改回答，1 处两者都没变。"
+    },
+    {
+      "at": 453.25,
+      "title": "洄声",
+      "provider": "MemoraX 实测",
+      "text": "这是虚构场景的依赖测试。你可以自己换个问题，展开原文，再决定要留下什么。"
+    },
+    {
+      "at": 458.48,
+      "title": "谢谢观看",
+      "provider": "演示说明",
+      "text": "空检索只验证依赖。长期学习效果、开放对话和云端删除仍需另证。"
+    }
+  ],
+  "segments": [
+    {
+      "chapter": "intro",
+      "provider": "演示说明",
+      "at": 0.0,
+      "duration": 6.5,
+      "source_duration": 6.5,
+      "record": {
+        "kind": "explanatory panel"
+      }
+    },
+    {
+      "chapter": "live6",
+      "provider": "MemoraX 实测",
+      "at": 6.5,
+      "duration": 51.62,
+      "source_duration": 51.62,
+      "record": {
+        "kind": "live recording",
+        "see": "fresh6-40"
+      }
+    },
+    {
+      "chapter": "lesson",
+      "provider": "日期模拟",
+      "at": 58.12,
+      "duration": 49.79,
+      "source_duration": 49.79,
+      "record": {
+        "at": "2026-12-25T06:44:14.238733+00:00",
+        "browser": "159.0.4402.78",
+        "name": "lesson",
+        "live": false,
+        "test": {
+          "requests": 9,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "chapter": "roots",
+      "provider": "本机演示",
+      "at": 107.91,
+      "duration": 45.79,
+      "source_duration": 45.79,
+      "record": {
+        "at": "2026-12-25T06:44:14.238733+00:00",
+        "browser": "159.0.4402.78",
+        "name": "roots",
+        "live": false,
+        "test": {
+          "requests": 10,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "chapter": "club",
+      "provider": "本机演示",
+      "at": 153.7,
+      "duration": 58.54,
+      "source_duration": 58.54,
+      "record": {
+        "at": "2026-12-25T06:44:14.238733+00:00",
+        "browser": "159.0.4402.78",
+        "name": "club",
+        "live": false,
+        "test": {
+          "requests": 16,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "chapter": "live3",
+      "provider": "改版前实测",
+      "at": 212.24,
+      "duration": 21.0,
+      "source_duration": 66.38,
+      "record": {
+        "kind": "live recording",
+        "see": "live-return3-40"
+      }
+    },
+    {
+      "chapter": "return3",
+      "provider": "MemoraX 实测",
+      "at": 233.24,
+      "duration": 34.22,
+      "source_duration": 34.22,
+      "record": {
+        "kind": "live recording",
+        "see": "live-return3-40"
+      }
+    },
+    {
+      "chapter": "live4",
+      "provider": "改版前实测",
+      "at": 267.45,
+      "duration": 15.89,
+      "source_duration": 15.89,
+      "record": {
+        "kind": "live recording",
+        "see": "fresh4-failure40"
+      }
+    },
+    {
+      "chapter": "boundary",
+      "provider": "试验记录",
+      "at": 283.34,
+      "duration": 9.4,
+      "source_duration": 9.4,
+      "record": {
+        "kind": "explanatory panel"
+      }
+    },
+    {
+      "chapter": "tower",
+      "provider": "本机演示",
+      "at": 292.74,
+      "duration": 39.85,
+      "source_duration": 39.85,
+      "record": {
+        "at": "2026-12-25T06:44:14.238733+00:00",
+        "browser": "159.0.4402.78",
+        "name": "tower",
+        "live": false,
+        "test": {
+          "requests": 12,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "chapter": "profile",
+      "provider": "本机演示",
+      "at": 332.59,
+      "duration": 39.91,
+      "source_duration": 39.91,
+      "record": {
+        "at": "2026-12-25T06:44:14.238733+00:00",
+        "browser": "159.0.4402.78",
+        "name": "profile",
+        "live": false,
+        "test": {
+          "requests": 8,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "chapter": "workers",
+      "provider": "本机演示",
+      "at": 372.5,
+      "duration": 31.37,
+      "source_duration": 31.37,
+      "record": {
+        "at": "2026-12-25T06:44:14.238733+00:00",
+        "browser": "159.0.4402.78",
+        "name": "workers",
+        "live": false,
+        "test": {
+          "requests": 6,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "chapter": "combined",
+      "provider": "本机演示",
+      "at": 403.86,
+      "duration": 18.46,
+      "source_duration": 18.46,
+      "record": {
+        "at": "2026-12-25T06:44:14.238733+00:00",
+        "browser": "159.0.4402.78",
+        "name": "combined",
+        "live": false,
+        "test": {
+          "requests": 2,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "chapter": "audit",
+      "provider": "MemoraX 实测",
+      "at": 422.32,
+      "duration": 36.15,
+      "source_duration": 36.15,
+      "record": {
+        "at": "2026-12-25T06:44:14.238733+00:00",
+        "browser": "159.0.4402.78",
+        "name": "audit",
+        "live": true,
+        "test": {
+          "requests": 1,
+          "errors": 0
+        },
+        "calls": {
+          "add": 0,
+          "status": 0,
+          "search": 8
+        },
+        "observed": {
+          "tested": 20,
+          "inspected": 7,
+          "totals": {
+            "task": 18,
+            "wording": 1,
+            "unchanged": 1
+          }
+        }
+      }
+    },
+    {
+      "chapter": "endcap",
+      "provider": "演示说明",
+      "at": 458.48,
+      "duration": 6.0,
+      "source_duration": 6.0,
+      "record": {
+        "kind": "explanatory panel"
+      }
+    }
+  ],
+  "platform_tests": {
+    "T3": "processed without original",
+    "T4": "HTTP 422",
+    "T6": "retrieved and used"
+  },
+  "mode": "MemoraX 与本机分段标注",
+  "scripted": true,
+  "synthetic_history": true,
+  "external_public_restatements": true,
+  "simulated_calendar": true,
+  "real_users": 0,
+  "browser": "159.0.4402.78",
+  "checks": {
+    "tested": 20,
+    "inspected": 7,
+    "totals": {
+      "task": 18,
+      "wording": 1,
+      "unchanged": 1
+    }
+  },
+  "audit": {
+    "add": 0,
+    "status": 0,
+    "search": 8
+  },
+  "duration": 464.48,
+  "frames": 9397,
+  "output_start": 0.0,
+  "output_frames": 11612,
+  "frame_rate": 25,
+  "video_sha256": "936b7c8ca1164ab7c00fd9e221d2f8dd5a7de3f30f73514518dc08bb752c4498",
+  "srt_sha256": "4862f737b39f3977145bae7f10fa2e327f8caddb9a010a17f394235c08af7f5d",
+  "checked_full_decode": true
+}

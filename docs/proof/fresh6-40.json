@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-25T06:24:10.472430+00:00",
+  "mode": "MemoraX",
+  "synthetic": true,
+  "cloud_delete_verified": false,
+  "write_mode": "default",
+  "checks": [
+    {
+      "track": 6,
+      "choice": "遗漏常数因子",
+      "initial": 2,
+      "accepted": true,
+      "ready": true,
+      "exact_original": true,
+      "reopened": true,
+      "new_citation": 2,
+      "empty_hits": 0,
+      "same_version": true,
+      "local_original_absent": true,
+      "local_detach": true,
+      "original_sources_back": true,
+      "changed_exercise": true,
+      "guest_excluded": null,
+      "cloud_delete_verified": false,
+      "steps": 11
+    }
+  ],
+  "files": {
+    "cloud_moments.py": "15af986a1dfc6b20320a3f7b49d6b25930320f41e13f0a17872d30d20a4f979a",
+    "retrieval.py": "bc2a9bd43b3597b2a8469af4df534d793ef5235dfb2f04182017aed76c10e9e0",
+    "t2_memory.py": "e03da8281fa0edb329abcdeeb31e31bcb80948976ec4b10f0f1d6e8c7fdc3a70",
+    "showcase.py": "335ea6b1d8b9a3819f34150d7c934e6c24fbc72b41ba0a98057049196bdc1405",
+    "tools/fresh40.py": "5873ba6a494ea96a1190a858333a656ed3403c70f07f8b9720008c77a257d4f7"
+  },
+  "calls": {
+    "add": 1,
+    "status": 2,
+    "search": 9
+  }
+}

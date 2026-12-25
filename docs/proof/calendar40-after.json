@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-25T06:33:08.179544+00:00",
+  "suite": "test_delay40.DelayedTimeline",
+  "synthetic_users": true,
+  "ran": 4,
+  "passed": 4,
+  "files": {
+    "study_month.py": "818c98697ee59ca9067b84c4c616fa49529495680d20013dbd5b4b16bd5d1957",
+    "effects.py": "9ddcbc7816c218ad8e86fb493a33d8e3b1cefc058c14fc4d06720080ff1c1f27",
+    "combination.py": "70a260ab94efd67d409c7b85736aa1006724dbfeb9181a733820e23034a11138",
+    "fraction_lab.py": "f3ff4dd192cf0569c5461ee22995f7a9209e5818beb788f778595aa198b987fe",
+    "fraction_return.py": "54dc1441eb118c35733a22fedfbee716347c909b548f9de11bfff1d594508ad0",
+    "demo/study.js": "d09b7deef3f3ccccf5a462739fff2a581e7617bb2b803f092bf598607977d673",
+    "test_delay40.py": "3bac47f3ffec3dd602b4c8f2ddf24ebdec1e224439bbaecfa5cf6a999f0bb314"
+  },
+  "errors": [],
+  "failures": []
+}

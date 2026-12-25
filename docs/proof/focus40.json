@@ -1,0 +1,139 @@
+{
+  "at": "2026-12-25T06:25:24.462547+00:00",
+  "mode": "MemoraX",
+  "source": "synthetic",
+  "calls": {
+    "add": 0,
+    "status": 0,
+    "search": 10
+  },
+  "checks": [
+    {
+      "track": 3,
+      "case": "按原文找回项目",
+      "hits": 3,
+      "groups": [
+        "notes"
+      ],
+      "origins": [
+        "MemoraX"
+      ],
+      "same_version": true,
+      "without_hits": 0,
+      "actions_changed": [
+        "项目",
+        "检索结论"
+      ],
+      "duration_ms": 2437
+    },
+    {
+      "track": 3,
+      "case": "跨来源时序",
+      "hits": 3,
+      "groups": [
+        "notes"
+      ],
+      "origins": [
+        "MemoraX"
+      ],
+      "same_version": true,
+      "without_hits": 0,
+      "actions_changed": [
+        "项目",
+        "检索结论"
+      ],
+      "duration_ms": 1859
+    },
+    {
+      "track": 4,
+      "case": "新成员读取职责范围内的裁决",
+      "hits": 5,
+      "groups": [
+        "club"
+      ],
+      "origins": [
+        "MemoraX",
+        "本机操作"
+      ],
+      "same_version": true,
+      "without_hits": 0,
+      "actions_changed": [
+        "裁决",
+        "状态",
+        "分工",
+        "交接手册"
+      ],
+      "duration_ms": 1854
+    },
+    {
+      "track": 6,
+      "case": "自选分数练习所需的学习记录",
+      "hits": 1,
+      "groups": [
+        "practice"
+      ],
+      "origins": [
+        "MemoraX"
+      ],
+      "same_version": true,
+      "without_hits": 0,
+      "actions_changed": [
+        "分数阶梯"
+      ],
+      "duration_ms": 1810
+    },
+    {
+      "track": 6,
+      "case": "分步练习的起点",
+      "hits": 2,
+      "groups": [
+        "practice"
+      ],
+      "origins": [
+        "MemoraX"
+      ],
+      "same_version": true,
+      "without_hits": 0,
+      "actions_changed": [
+        "分步复盘"
+      ],
+      "duration_ms": 1797
+    },
+    {
+      "track": 6,
+      "case": "由确认过的卡点反推端点",
+      "hits": 1,
+      "groups": [
+        "practice"
+      ],
+      "origins": [
+        "本机操作"
+      ],
+      "same_version": true,
+      "without_hits": 0,
+      "actions_changed": [
+        "变式自测"
+      ],
+      "duration_ms": 1897
+    },
+    {
+      "track": 6,
+      "case": "本机派生复盘仍依赖远端起点",
+      "hits": 4,
+      "groups": [
+        "practice"
+      ],
+      "origins": [
+        "MemoraX",
+        "本机操作"
+      ],
+      "same_version": true,
+      "without_hits": 0,
+      "actions_changed": [
+        "复测建议"
+      ],
+      "duration_ms": 1887
+    }
+  ],
+  "guest_filtered": true
+}

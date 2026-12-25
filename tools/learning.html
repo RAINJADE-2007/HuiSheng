@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>洄声 · 同一道题的两份月历</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#123b46;background:#f4f7f5;font:16px/1.68 "Microsoft YaHei UI","Microsoft YaHei",sans-serif}a{color:#006e63;text-underline-offset:4px}
+main{max-width:1140px;width:93%;margin:auto;padding:0 0 36px}nav,.between,.links{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{padding:20px 0}.links{justify-content:flex-start}
+section,article,details{background:white;border-radius:16px;border:1px solid #d4e4df;padding:21px 26px;margin-bottom:16px}
+header{background:#103e49;color:white;border-radius:18px;padding:26px 32px;margin-bottom:18px;position:relative;overflow:hidden}header img{position:absolute;bottom:0;right:0;width:30%}header p{max-width:68%;color:#e2f2ef}header b{color:#a9e1c9;letter-spacing:1px}
+h1,h2,p{margin:0}p+p{margin-top:8px}h1{font-size:clamp(24px,3vw,34px);margin:5px 0 7px}h2{font-size:20px}.note{color:#506a70;font-size:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}article{min-width:0;border-top:4px solid #008276}article+article{border-top-color:#a26023}
+button{padding:6px 13px;color:#006a61;font:inherit;font-size:14px;background:white;border:1px solid #c9dcd6;cursor:pointer;border-radius:10px}
+button:hover,button[aria-pressed=true]{background:#006d62;color:white}button:focus-visible,input:focus-visible{outline:3px solid #e59833}
+output{color:#006e62;font-weight:650}input[type=range]{width:100%;accent-color:#067369;cursor:pointer;margin:14px 0}
+.ticks{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px}
+.ticks button{font-size:13px;padding:4px 0;border:0;border-radius:6px;background:#edf1f0;color:#314f54}
+.ticks .done{background:#caece4;color:#095f58}.ticks .late{background:#fae5bd;color:#723b1c}
+.ticks button:hover,.ticks .selected{outline:2px solid currentColor}.links{gap:8px}.value{font-size:19px;font-weight:600;color:#006e63}.focus{background:#eef7f4;border-radius:10px;padding:13px 16px;margin:13px 0;min-height:115px}
+table{width:100%;border-collapse:collapse;margin:12px 0}td,th{text-align:left;font-size:15px;padding:7px 0;border-bottom:1px solid #e1ebe8}th{width:34%;font-weight:500;color:#4a686d}summary{font-weight:bold;cursor:pointer}details p{margin:10px 0}.stat{font-size:16px;background:#eff6f3;padding:10px 12px;color:#075f56;margin:10px 0 8px;border-radius:8px}
+#tip{margin:8px 0 0}.today{color:#955422}.wrap{overflow-wrap:anywhere}
+@media(max-width:790px){.pair{grid-template-columns:1fr;gap:0}section,article,details,header{padding:16px}header img{display:none}header p{max-width:100%}.ticks{grid-template-columns:repeat(10,minmax(0,1fr))}.ticks button{font-size:13px;padding:7px 0}header b{font-size:13px;letter-spacing:0}.between{gap:6px}.links{gap:7px}button{padding:7px 9px}body{font-size:15px}}
+@media(min-width:791px) and (max-width:1090px){.ticks{grid-template-columns:repeat(10,minmax(0,1fr))}.ticks button{padding:6px 0}}
+@media(max-width:350px){#jumps{gap:5px}#jumps button{font-size:13px;padding:8px 7px}.ticks{grid-template-columns:repeat(6,minmax(0,1fr))}header p,#tip{text-wrap:pretty}}
+</style></head>
+<body><main>
+<nav><strong>洄声　/　T6 记忆向善</strong><div class="links"><a href="先看这里.html#T6">观看操作</a><a href="七赛道复评.html#T6">核对扣分</a></div></nav>
+<header><b>两份空白档案 · 日期模拟 · 无真人试用</b><h1>都答了 6，明天练什么？</h1>
+<p>积分总值相同，一份把原区间直接抄过来，另一份写反了微分系数。沿着 30 天的记录，观察下一题、辅助练习和到期复测。</p><img src="源码/demo/whale.svg" alt=""></header>
+<section><div class="between"><h2>第 <output id="day">1</output> 天　<span class="note" id="date"></span></h2><div class="links" id="jumps"></div></div>
+<input id="slider" aria-label="查看哪一天的模拟记录" type="range" min="1" max="30" value="1" step="1">
+<p id="tip" aria-live="polite"></p></section>
+<div class="pair" id="both"></div>
+<section><h2>第 30 天，导出后能看出区别吗？</h2>
+<p>两份档案在本人确认后，导出的五项总数完全一样。旁人无法从这份统计直接看到当时的想法、哪天漏做了题或下一次的安排。</p>
+<div class="stat" id="shared"></div>
+<p class="note">统计采用第 30 天的数据。上方绿色代表当天由脚本作答，浅黄色表示到期未作答。第 7 天的延迟由脚本另行设置，与错因无因果关系。</p></section>
+<details><summary>怎么做的？哪些结论仍缺证据？</summary>
+<p>每份档案使用单独的临时目录，模拟从 2026 年 11 月 26 日开始。脚本在第一天选择练习起点，此后每天重新打开存档，再通过同一套应用逻辑核对状态。两份档案共重开 58 次。</p>
+<p>独立完成后，复测间隔依次为 1、3、7、14 天。日期按实际模拟作答日重新计算。这里把这次运行生成的数据嵌入页面，切换日期不会改动你的存档。</p>
+<p>这次实验检查复测安排、反向题和最小分享范围。脚本作答不能证明真人愿意持续使用，也不能证明提分。</p>
+<div class="links"><a href="源码/docs/proof/study30.json">两份逐日记录</a><a href="源码/tools/month_replay.py">复演方法</a><a href="源码/docs/独立验证.html">公开数据检验与反例</a></div>
+</details></main>
+<script type="application/json" id="fixture">__STUDY__</script>
+<script>
+const $=id=>document.getElementById(id),data=JSON.parse($('fixture').textContent);
+function el(tag,klass,...nodes){const obj=document.createElement(tag);obj.className=klass;obj.append(...nodes);return obj}
+function jump(n,label){const b=el('button','',label);b.onclick=()=>render(n);b.dataset.n=n;return b}
+for(const [n,text] of [[1,'首题'],[2,'变式练习'],[7,'到期'],[8,'补做'],[30,'月末']])$('jumps').append(jump(n,text));
+const tips={1:'同一道题，总值都对。卡点由本人确认，比较两道反向题，再点第 2 天看练习变化。',2:'上一步的错误影响了下一题的重点和参数。两边都看过提示，今天都不计独立完成。',3:'这才是第一次独立完成。复测从次日开始，辅助练习没有提前触发复测。',4:'第二次独立完成，两份档案均约在第 7 天复测。',7:'甲按时完成复测。乙到期未作答，独立完成次数保持不变。',8:'乙今天补做，下一次复测也随之顺延一天。',30:'两份对外统计相同，个人计划仍相差一天。查看每份档案的思路和下一次复测日期。'};
+function column(series,i,n){
+ const v=series[n-1],row=(k,text)=>el('tr','',el('th','',k),el('td','',text));
+ const ticks=el('div','ticks');
+ for(const day of series){
+   const b=jump(day.n,String(day.n));
+   const visible=day.n<=n;
+   b.className=(!visible?'':day.task?'done':day.due_now?'late':'')+(day.n===n?' selected':'');
+   b.title='第 '+day.n+' 天'+(visible?' · '+day.event:'');b.setAttribute('aria-label',b.title);
+   if(day.n===n)b.setAttribute('aria-current','date');
+   ticks.append(b);
+ }
+ const info=v.task?v.task:v.due_now?'本日未答，仍保留可继续的题目。':'今天无需提前重复练习。按已确认的记录安排复测。';
+ const panel=el('article','',el('div','between',el('h2','',(i?'乙':'甲')+' · '+v.focus),el('b','value',v.event)),
+ el('div','focus',el('p','wrap',info),el('p','note','第 1 天自选思路　'+v.strategy)),ticks,
+ el('table','',el('tbody','',row('确认复盘',v.confirmed+' 次'),row('独立完成',v.independent+' 次'),row('提示后完成',v.assisted+' 次'),row('复测安排',v.due_now?'已到期，待补做':v.due||'先完成一次独立练习'))),
+ el('p','note','第 1 天保存卡点后，生成的反向题'),el('p','wrap',series[0].quiz));
+ return panel;
+}
+function render(n){
+ $('slider').value=n;$('day').textContent=n;$('date').textContent=data.first[n-1].date;
+ $('slider').setAttribute('aria-valuetext','第 '+n+' 天');
+ $('tip').textContent=tips[n]||'查看当天的练习记录和复测安排。等待期间不会自动增加作答次数。';
+ for(const b of $('jumps').children)b.setAttribute('aria-pressed',String(+b.dataset.n===n));
+ const prior=document.activeElement,which=[...$('both').children].findIndex(c=>c.contains(prior));
+ $('both').replaceChildren(column(data.first,0,n),column(data.second,1,n));
+ if(which>=0)$('both').children[which].querySelector('[aria-current]').focus({preventScroll:true});
+}
+$('slider').oninput=e=>render(+e.target.value);
+const s=data.shared;
+$('shared').textContent='确认 '+s.confirmed+' 次　·　独立 '+s.independent+'　·　提示后 '+s.assisted+'　·　核对后 '+s.revised+'　·　再练一步 '+s.retry;
+render(1);
+</script></body></html>

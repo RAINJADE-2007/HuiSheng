@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "scope": "preview only",
+  "corpus": "d7430321ea7a672e18507c004e8ad336ee6773b504111e7816a543ccfae9ba94",
+  "files": {
+    "showcase.py": "092b1cf3ac0cda85b011c3980c52c7b3cbf369cf9f0b8c29c30f4d1bcde3fcf7",
+    "study_return.py": "e9ea48c8b2e8a91daea4e5aa01894ee67c74c0b2ef5b2ae10ff579b9d8ab1ca0"
+  },
+  "expected_positive": 46,
+  "exact": 46,
+  "wrong_value": 0,
+  "expected_negative": 64,
+  "rejected": 64,
+  "misclassified": []
+}

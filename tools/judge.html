@@ -1,0 +1,208 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>洄声 · 七赛道复评</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f3f6f4;color:#163d45;font:16px/1.7 'Microsoft YaHei UI',sans-serif}
+:root{--muted:#516b70;--light:#dbe7e4;--accent:#006c61;--ink:#113d46}
+header{background:#fff;border-bottom:1px solid var(--light)}main,nav{width:min(1100px,93%);margin:auto}
+nav,.row,.actions,.meta,.lines,footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+nav{padding:16px 0}nav strong{font-size:22px;letter-spacing:.04em}nav em{font-size:15px;color:var(--muted);font-style:normal;margin-left:.8em}
+a,button{color:var(--accent);text-underline-offset:4px;font:inherit;cursor:pointer}a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e8a253;outline-offset:3px}
+button{background:none;border:0;text-align:left;font-weight:600;padding:8px 2px;line-height:1.4}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,4vw,45px);margin:4px 0 7px}h2{font-size:22px}h3{font-size:18px}
+.hero{background:linear-gradient(110deg,#103b45,#125b5c);color:white;border-radius:20px;padding:30px 36px;margin:23px 0;position:relative;overflow:hidden}
+.hero p{max-width:70%;color:#e4f5f5}.hero img{width:32%;position:absolute;bottom:0;right:0}.hero b{letter-spacing:.12em;color:#aee5d5;font-size:14px}
+section{scroll-margin-top:15px;margin:21px 0 30px}.small,small{color:var(--muted);font-size:14px}p+p{margin-top:.6em}
+.card,details{background:white;border:1px solid var(--light);border-radius:17px;padding:23px 25px}.card .row{margin-bottom:11px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:15px auto 10px;line-height:1.55}
+th,td{text-align:right;padding:11px 10px;border-bottom:1px solid #e0e9e6}th{background:#eff5f4;color:#4c676e;font-size:14px;font-weight:500}
+th:first-child,td:first-child{text-align:left}td:first-child{width:22%}tr:last-child td{border-bottom:0}
+tr.active,tbody tr:hover{background:#e3f5ee}tr.active td:first-child{box-shadow:inset 4px 0 #078379}
+tbody tr{cursor:pointer}td .index{display:inline-block;margin-right:10px;font:600 14px/1.5 Consolas,monospace}
+td .was{font-size:13px;color:#688186}td .score{font-size:20px;font-weight:700}td b{color:var(--accent)}
+#focus{border-top:5px solid var(--accent)}.badge{padding:5px 12px;border-radius:20px;font-size:14px;background:#e1f4eb;color:#08695e}
+.subcard{padding:14px 18px;margin:16px 0;background:#f0f6f4;border-radius:12px}
+.reason{display:grid;grid-template-columns:126px 108px 1fr;gap:15px;align-items:center;padding:14px 0;border-bottom:1px solid var(--light)}
+.reason .points{font-weight:700;font-size:19px;color:var(--accent)}.reason p{font-size:15px}
+meter{display:block;appearance:none;width:112px;height:7px;border:0;border-radius:4px;background:#dbe7e5;margin-top:4px}
+meter::-webkit-meter-bar{background:#ddece9;border:0;border-radius:4px}meter::-webkit-meter-optimum-value{background:#0c8774;border-radius:4px}
+.note{padding:15px 20px;border-left:4px solid #edb85d;background:#fff3db;margin:18px 0;color:#684713}
+summary{cursor:pointer}summary strong{margin:0 10px;color:var(--accent)}summary span{font-size:14px;color:var(--muted)}details{margin:10px 0;padding:15px 22px}
+details p,details .actions{margin:10px 0 4px;font-size:15px}details p b{color:#0c6e60;margin-right:10px}
+footer{font-size:14px;color:var(--muted);border-top:1px solid var(--light);padding:20px 0 40px}
+#refs{display:flex;gap:15px;flex-wrap:wrap;line-height:1.7;font-size:14px}
+@media(max-width:830px){.card{padding:18px}th,td{padding:8px 5px}td .index{display:block}td .was{display:none}.hero{padding:22px}.hero p{max-width:67%;text-wrap:pretty}}
+@media(max-width:670px){body{font-size:15px}nav{gap:6px}nav strong{font-size:20px}nav .actions a{font-size:14px}
+.hero{margin-top:14px;padding:20px 18px 25%}.hero img{width:55%}.hero p{max-width:100%;font-size:14px}.card{padding:16px 13px}
+table{font-size:14px}th,td{padding:6px 5px}th:nth-child(n+2):nth-child(-n+6),td:nth-child(n+2):nth-child(-n+6){display:none}td:first-child{width:46%}td .index{display:inline-block;margin-right:5px}td .score{font-size:18px}
+.reason{grid-template-columns:1fr auto;gap:7px}.reason p{grid-column:1/-1}.note{padding:10px 13px}details{padding:13px}summary span{display:block;padding-left:16px}
+.small,small{font-size:13px}h2{font-size:20px}footer{align-items:flex-start}.row{gap:7px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,.hero img,footer{display:none}body{font-size:10pt;background:white}main{width:100%}.card{break-inside:avoid}.hero{background:white;color:#143746}.hero p,.hero b{color:#143746;max-width:none}details{break-inside:avoid}}
+
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.controls button{font-size:14px;padding:7px 14px;border:1px solid #c6dbd5;border-radius:24px}
+.controls [aria-pressed=true]{background:#0f655e;color:white;border-color:#0f655e}
+td button{max-width:100%}.risk .score{color:#a45923}
+.delta{font-size:14px;color:#61767a}.small.near{color:#935419}
+#refs,.proofLinks{margin-top:14px;display:flex;gap:9px 17px;flex-wrap:wrap}.proofLinks a{font-size:14px}
+.subcard{display:grid;gap:.35em}.summaryRow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px}
+.summaryRow div{padding:11px 13px;background:#f3f7f4;border-radius:10px}.summaryRow strong{display:block;color:#006e61;font-size:19px}
+.badge{white-space:nowrap}tr[hidden]{display:none}
+@media(max-width:670px){table{font-size:13px}th,td{padding:6px 4px}td .score{font-size:17px}td:first-child{width:auto}.summaryRow{grid-template-columns:1fr 1fr}.summaryRow div:last-child{grid-column:1/-1}.summaryRow strong{font-size:17px}td button{font-size:14px}td .index{display:block}nav .actions{gap:5px 13px}}
+@media(max-width:420px){th:nth-child(7),td:nth-child(7){display:none}.hero h1{font-size:24px}.badge{font-size:13px}.card .row{align-items:flex-start}td .index{display:inline-block}.controls button{padding:6px 10px}}
+@media(max-width:420px){.hero b{font-size:12px;letter-spacing:.02em}.hero p{text-wrap:pretty}th{font-size:13px;white-space:nowrap}nav .actions{width:100%;justify-content:space-between;gap:5px}td button{text-wrap:pretty}}
+@media(max-width:350px){nav .actions a{font-size:13px}th,td{padding:7px 3px}td button{font-size:13px}.card .row h2{font-size:19px}}
+.probe{border:1px solid #c9e1da;border-radius:13px;padding:17px 19px;margin:17px 0;background:#f9fcfa}
+.probe .choices{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.probe .choices button{border:1px solid #bad7d0;border-radius:9px;background:white;font-size:14px;padding:8px 13px}
+.probe .choices [aria-pressed=true]{background:#12695f;border-color:#12695f;color:white}
+.probe .value{font-weight:650;font-size:18px;color:#075e56}.probe .explain{font-size:15px}
+.probe .bar{height:9px;width:100%;background:#e0ecea;border-radius:10px;overflow:hidden;margin:8px 0 13px}
+.probe .bar i{display:block;height:100%;background:#14867a;border-radius:10px}
+.probe .bar i.warn{background:#a45c25}.probe .small{margin-top:12px}
+@media(max-width:670px){.probe{padding:12px}.probe .choices button{padding:7px 9px}.probe .value{font-size:17px}.probe h3{font-size:16px}.probe h3,.probe .value,.probe .explain,.probe .small{text-wrap:balance}.probe .choices.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.probe .choices button{min-height:40px}}
+@media(max-width:370px){.probe .value{font-size:16px}}
+</style></head>
+<body><header><nav><strong>洄声<em>评委复核</em></strong><div class="actions"><a href="先看这里.html">演示总览</a><a href="#rounds">第 21–30 轮</a><a href="源码/docs/三十轮复评.html">全部评语</a><a href="洄声_三十轮复评.pdf">打印版 PDF</a></div></nav></header>
+<main>
+<div class="hero"><b>手册第 19 页　/　模拟评分，非官方结果</b><h1>洄声 · 七赛道复评</h1>
+<p id="intro"></p><img src="源码/demo/whale.svg" alt=""></div>
+<section class="card"><div class="row"><h2>从第二十轮到第三十轮</h2><div class="controls" aria-label="按本轮分数筛选"><button id="all" aria-pressed="true">全部赛道</button><button id="below" aria-pressed="false">聚焦 T3、T4、T6</button></div></div>
+<p class="small">按手册原权重独立打分，没有调整权重。若清空记忆后核心体验几乎完整，记忆核心性计零。点选赛道可查看每一项扣分。</p>
+<table aria-label="七个赛道五维分数"><thead><tr><th>赛道</th><th>核心性<br>30</th><th>完成度<br>25</th><th>创新性<br>20</th><th>技术<br>15</th><th>呈现<br>10</th><th>初评</th><th>二十轮</th><th>三十轮</th><th>变化</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="actions small"><span>变化相对第二十轮。90 分是本次自定目标。</span><a href="源码/docs/二十轮复评.html">回看上次复评</a></div></section>
+<section class="card" id="focus" aria-live="polite" tabindex="-1"></section>
+<section id="rounds"><div class="row"><h2>评委发现了什么，开发者如何修正</h2><span id="summary" class="badge"></span></div>
+<p class="small">新增测试既包含缺陷，也包含当时尚未实现的功能。点开每轮可比较同一组测试方法的前后记录。</p>
+<div id="records"></div>
+<p class="small">第 21 轮修改前已有一项通过。第 29 轮<a href="源码/docs/proof/rounds/29-initial-raw.json">首次记录</a>用了错误样本编号，修正测试后在相同应用上重跑，修改前仍为 0/7。分差按改动与最终复验回溯。</p>
+</section>
+<section class="card"><h2>实测范围与提交状态</h2>
+<p>七项均使用事先授权的虚构样本。第 19 轮实际新增过一条学习目标，本轮仅做联网查询。其他新增分组使用模拟接口。视频按步骤实操录制。剧情、回答、练习与角色协作均由规则生成。</p>
+<p>公开数据只检验组件，本轮无真实访谈或学习效果数据。本机撤回不覆盖云端副本和已导出文件。源码和启动说明已备好，公开仓库尚未发布。</p>
+<div class="proofLinks"><a href="源码/docs/proof/live30.json">联网批次</a><a href="源码/docs/proof/focus30.json">重点赛道复验</a><a href="源码/docs/proof/moment-live.json">一次新增实测</a><a href="源码/docs/proof/release30.json">本机验收</a><a href="源码/docs/proof/thirty.json">分项数据</a></div></section>
+<footer><div class="actions"><a href="先看这里.html">演示总览</a><a href="源码/docs/PROJECT_REPORT.html">技术与提交情况</a><a href="源码/docs/ROADMAP.html">复核方法</a></div><span>洄声 · 同一句话，三次相遇</span></footer>
+</main>
+<script type="application/json" id="data">__JURY__</script>
+<script>
+const $=id=>document.getElementById(id);
+const doc=JSON.parse($('data').textContent),j=doc.final;
+$('intro').textContent=doc.above+' 个赛道达到 90 分，T2 最高。T3 缺失稀有线索后，前三找回率降到 73.59%，再扣 1 分。T4 只做同机演练。T3 和 T6 都是 90 分，T6 尚缺真人试用。';
+const proofTitles={'clue-loss30':'减少稀有线索','meeting-race30':'两席同时操作','skill-history30':'不同历史长度','choices-after':'自选题核验','focus30':'重点赛道联网','live30':'七题联网','study30':'逐日记录','cmrc30-final':'公开中文开发集','arithmetic30':'算术核对','skill-replay30':'单题遮蔽','skill-order30':'成对排序','changes20':'更正句初测','changes30-final':'更正句复测','browser-exe30':'独立版操作','meeting-exe30':'锁定四席','pair-exe30':'两进程签收','moment-live':'新目标实测','advanced':'多窗口与窄屏','handoffs':'逐句交付','parallel':'进程记录','solutions':'分步计算','people-after':'按人查任务','premises-after':'口语追问','live20-t3':'联网复验','search160-after':'跨期检索','erasure':'本机撤回'};
+function el(tag,cls='',...nodes){const n=document.createElement(tag);n.className=cls;n.append(...nodes);return n}
+function link(title,target){const a=el('a','',title);a.href=target;return a}
+let active=1;
+function probe(id){
+ const {clues,history,race}=doc.stress;
+ const section=el('div','probe'),buttons=el('div','choices'),out=el('div','experiment');
+ out.setAttribute('aria-live','polite');
+ const bar=(n,all,warn=false)=>{
+   const fill=el('i',warn?'warn':'');
+   fill.style.width=(100*n/all).toFixed(3)+'%';
+   return el('div','bar',fill);
+ };
+ let title,labels,display,note;
+ if(id==='T3'){
+   title='少一条线索，还能找到出处吗？';
+   labels=['完整问题','去掉一条稀有线索'];
+   display=i=>{
+     const hits=i?clues.masked_top3:clues.initial_top3;
+     out.replaceChildren(el('p','value','前三找回率 '+(100*hits/clues.n).toFixed(2)+'%　'+hits.toLocaleString('en-US')+'\u00a0/\u00a0'+clues.n.toLocaleString('en-US')),bar(hits,clues.n,!!i),
+       el('p','explain',i?'有 '+clues.dropped_from_top3+' 问掉出前三，另有 '+clues.entered_top3+' 问进入前三。每问只删第一处，可能影响原意。':'有 '+(clues.n-hits)+' 问没有在前三找到出处。试试减少线索，观察同一批问题。'));
+   };
+   note='仅测 CMRC 开发集的出处排名。补充原话、日期和来源需要用户提供额外信息。';
+ }else if(id==='T4'){
+   title='同时收录和取消，谁先生效？';
+   labels=['整理人先取消','负责人先收录'];
+   display=i=>{
+     const n=i?race.concurrent_approved:race.concurrent_cancelled;
+     out.replaceChildren(el('p','value',i?'新成员可见，整理人需重新读取':'新成员始终看不到这条摘录'),
+       el('p','explain',i?'此时再取消送审会得到版本已更新提示。整理人可重新读取，点击“撤回工作摘录”。已导出的副本仍可能保留。':'负责人拿着旧版本无法收录。重新读取后，待核列表里已没有这条消息。'),
+       el('p','small','本次 '+race.concurrent_pairs+' 组中有 '+n+' 组按这个顺序完成。两种顺序里访客都看不到摘录。'));
+   };
+   note='两个席位的请求在同一进程中并发执行。先后顺序随调度变化，每组只允许一方生效。';
+ }else if(id==='T6'){
+   title='只看几道题，按步骤选题可靠吗？';
+   buttons.classList.add('six');
+   labels=history.results.map(r=>r.visible+' 题');
+   display=i=>{
+     const r=history.results[i],v=r.vs_overall;
+     out.replaceChildren(el('p','value','已知 '+r.visible+' 题 · 均方误差越小越好'),
+       el('p','explain','只看本人整体情况　'+r.own_overall.toFixed(6)),bar(r.own_overall,.25,true),
+       el('p','explain','按本人步骤加权　'+r.own_skill_overlap.toFixed(6)),bar(r.own_skill_overlap,.25),
+       el('p','explain',history.rows+' 份答卷中，误差变小 '+v.better+'\u00a0份，变大 '+v.worse+'\u00a0份，持平 '+v.tied+'\u00a0份。'));
+   };
+   const pairs=doc.stress.pairs;
+   note='用同一批公开答卷回测，题数不代表天数。另测 '+pairs.cross_class_pairs.toLocaleString('en-US')+' 对题目，每对一题答对、一题答错。判断哪题更易错，按个人步骤排序得分 '+(100*pairs.own_skill_overlap.by_pair).toFixed(2)+'%，按其他人的答题难度排序得分 '+(100*pairs.others_by_item.by_pair).toFixed(2)+'%。平手计半分。';
+ }else return null;
+ const show=i=>{[...buttons.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));display(i)};
+ labels.forEach((label,i)=>{const b=el('button','',label);b.onclick=()=>show(i);buttons.append(b)});
+ section.append(el('h3','',title),buttons,out,el('p','small',note));
+ show(1);
+ return section;
+}
+function select(i,move){
+ active=i;
+ const rows=[...$('rows').children];
+ if(rows[i].hidden)filter(false);
+ rows.forEach((tr,k)=>{tr.classList.toggle('active',k===i);tr.querySelector('button').setAttribute('aria-pressed',String(k===i))});
+ const s=j.scores[i],o=doc.initial.scores[i],r=doc.live[s.id],m=r.individual;
+ const panel=$('focus');
+ panel.replaceChildren(el('div','row',el('h2','',s.id+'　'+s.name+' · '+s.total+' 分'),el('span','badge','命题手册第 '+s.pages+' 页')),
+   el('p','small','初评 '+o.total+'　→　二十轮 '+doc.previous.scores[i].total+'　→　三十轮 '+s.total+'　｜　共扣 '+(100-s.total)+' 分'),
+   el('div','subcard',el('strong','','复核证据'),el('p','',s.evidence),el('p','small','现场验证　'+s.demo)));
+ for(const [k,label] of j.dimensions.entries()){
+   const bar=el('meter');bar.min=0;bar.max=j.max[k];bar.value=s.points[k];bar.setAttribute('aria-label',label);
+   panel.append(el('div','reason',el('div','',el('b','',label),bar),el('div','',el('span','small',s.was[k]+' → '),el('span','points',String(s.points[k])),el('small','',' / '+j.max[k])),el('p','',el('b','','扣 '+(j.max[k]-s.points[k])+' 分　'),s.loss[k])));
+ }
+ const experiment=probe(s.id);if(experiment)panel.append(experiment);
+ const stat=(name,value)=>el('div','',el('small','',name),el('strong','',value));
+ panel.append(el('div','summaryRow',stat('整体置空 · 引用',r.hits+' → 0 条'),stat('逐条遮蔽 · 任务改变',m.task+' / '+r.hits+' 处'),stat('仅改措辞 / 没有改变',m.wording+' 处 / '+m.unchanged+' 处')));
+ panel.append(el('div','note',el('b','','尚待验证　'),s.next));
+ const refs=el('div','');refs.id='refs';
+ refs.append(link('看这一段回放','先看这里.html#'+s.id));
+ for(const n of s.rounds){const a=link('第 '+n+' 轮','#round-'+n);a.onclick=()=>{$('round-'+n).open=true};refs.append(a)}
+ if(s.id==='T6')refs.append(link('比较两份模拟月历','学习月历对照.html'));
+ if(['T3','T4','T6'].includes(s.id))refs.append(link('核对补测与局限','源码/docs/独立验证.html'));
+ panel.append(refs);
+ const evidence=el('div','proofLinks',el('span','small','原始记录'));
+ for(const name of s.proof)evidence.append(link(proofTitles[name]||('第 '+name.slice(7,9)+' 轮复查'),'源码/docs/proof/'+name+'.json'));
+ panel.append(evidence);
+ if(move){history.replaceState(null,'','#'+s.id);panel.focus({preventScroll:true});panel.scrollIntoView({block:'start'})}
+}
+j.scores.forEach((s,i)=>{
+ const b=el('button','',el('span','index',s.id),s.name);b.type='button';b.setAttribute('aria-controls','focus');
+ const tr=el('tr',s.total<90?'risk':'',el('td','',b));tr.onclick=()=>select(i,true);
+ for(const [k,n] of s.points.entries())tr.append(el('td','',el('span','was',s.was[k]+' → '),String(n)));
+ tr.append(el('td','',String(doc.initial.scores[i].total)),el('td','',String(doc.previous.scores[i].total)),el('td','',el('b','score',String(s.total))),el('td','delta','+'+s.delta));
+ $('rows').append(tr);
+});
+function filter(only){
+ $('below').setAttribute('aria-pressed',String(only));$('all').setAttribute('aria-pressed',String(!only));
+ const rows=[...$('rows').children];
+ rows.forEach((r,i)=>r.hidden=only&&![2,3,5].includes(i));
+ if(rows[active].hidden)select(rows.findIndex(r=>!r.hidden),false);
+}
+$('all').onclick=()=>filter(false);$('below').onclick=()=>filter(true);
+j.rounds.forEach((r,i)=>{
+ const n=String(r.index),pair=doc.runs[i],d=el('details');d.id='round-'+n;
+ const path='源码/docs/proof/rounds/'+n+'-';
+ d.append(el('summary','',el('strong','',n),el('b','',r.name),el('span','','　'+r.tracks+'　·　'+pair.ran+' 项')),
+  el('p','',el('b','','评委'),r.problem),el('p','',el('b','','开发'),r.change),el('p','',el('b','','复核'),r.verification),
+  el('p','',el('b','','分差'),r.regrade+'。'+r.justification),
+  el('p','small','T1 至 T7　  '+r.after.join('　·　')),
+  el('div','actions',link('修改前 '+pair.before+'/'+pair.ran,path+'before.json'),link('修改后 '+pair.after+'/'+pair.ran,path+'after.json')));
+ $('records').append(d);
+});
+$('summary').textContent=doc.runs.reduce((a,b)=>a+b.ran,0)+' 个新增测试方法复查通过';
+function route(initial){
+ const first=location.hash.match(/^#T([1-7])$/);
+ if(first)select(Number(first[1])-1,true);
+ else if(initial)select(5,false);
+ const jump=location.hash.match(/^#round-(2[1-9]|30)$/);
+ if(jump){const d=$('round-'+jump[1]);d.open=true;d.scrollIntoView()}
+}
+window.addEventListener('hashchange',()=>route(false));
+route(true);
+</script></body></html>

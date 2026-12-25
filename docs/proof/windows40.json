@@ -1,0 +1,171 @@
+{
+  "at": "2026-12-25T06:53:16.119970+00:00",
+  "sha256": "a189891f88976d31cec0fb7e4e0d9e1607da5833f23d66e1912c74762eaed124",
+  "offline": {
+    "provider": "本机 SQLite",
+    "assets": 7,
+    "hits": {
+      "T1": [
+        2,
+        0
+      ],
+      "T2": [
+        3,
+        0
+      ],
+      "T3": [
+        3,
+        0
+      ],
+      "T4": [
+        4,
+        0
+      ],
+      "T5": [
+        3,
+        0
+      ],
+      "T6": [
+        2,
+        0
+      ],
+      "T7": [
+        3,
+        0
+      ]
+    },
+    "temporary_data_cleared": true,
+    "comparisons": 7,
+    "secured": false,
+    "reopened": false,
+    "individual_tests": 20,
+    "relay_processes": 3,
+    "added_checks": [
+      "T3 premise",
+      "T4 parallel minutes, guest and withdrawal",
+      "T6 prior solution"
+    ]
+  },
+  "protected": {
+    "provider": "本机 SQLite",
+    "assets": 7,
+    "hits": {
+      "T1": [
+        2,
+        0
+      ],
+      "T2": [
+        3,
+        0
+      ],
+      "T3": [
+        3,
+        0
+      ],
+      "T4": [
+        4,
+        0
+      ],
+      "T5": [
+        3,
+        0
+      ],
+      "T6": [
+        2,
+        0
+      ],
+      "T7": [
+        3,
+        0
+      ]
+    },
+    "temporary_data_cleared": true,
+    "comparisons": 7,
+    "secured": true,
+    "reopened": false,
+    "individual_tests": 20,
+    "relay_processes": 3,
+    "added_checks": [
+      "T3 premise",
+      "T4 parallel minutes, guest and withdrawal",
+      "T6 prior solution"
+    ]
+  },
+  "reopen": {
+    "provider": "本机 SQLite",
+    "assets": 7,
+    "hits": {
+      "T1": [
+        2,
+        0
+      ],
+      "T2": [
+        3,
+        0
+      ],
+      "T3": [
+        3,
+        0
+      ],
+      "T4": [
+        4,
+        0
+      ],
+      "T5": [
+        3,
+        0
+      ],
+      "T6": [
+        2,
+        0
+      ],
+      "T7": [
+        3,
+        0
+      ]
+    },
+    "temporary_data_cleared": true,
+    "comparisons": 7,
+    "secured": true,
+    "reopened": true,
+    "individual_tests": 20,
+    "relay_processes": 3,
+    "added_checks": [
+      "T3 premise",
+      "T4 parallel minutes, guest and withdrawal",
+      "T6 prior solution"
+    ]
+  },
+  "live": {
+    "provider": "MemoraX",
+    "assets": 7,
+    "hits": {
+      "T2": [
+        3,
+        0
+      ]
+    },
+    "temporary_data_cleared": true,
+    "comparisons": 0,
+    "secured": false,
+    "reopened": false,
+    "individual_tests": 0,
+    "relay_processes": 0,
+    "added_checks": [],
+    "focus": {
+      "t3_filtered": [
+        1,
+        0
+      ],
+      "t6_selection": [
+        2,
+        0
+      ],
+      "t6_graded": 0,
+      "selection_in_temporary_store": true,
+      "search_batches_including_t2": 5,
+      "source": "existing synthetic fixtures",
+      "platform_writes": 0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "offline": true,
+  "synthetic": true,
+  "problems": 24,
+  "valid_equivalences": 144,
+  "wrong_step_detected": 720,
+  "invalid_not_scored": 720,
+  "variants_checked": 180,
+  "variants_distinct": 79,
+  "incorrect_variants_rejected": 180,
+  "selection_steps": 400,
+  "pool_seen": 24,
+  "focus_retained": 101
+}

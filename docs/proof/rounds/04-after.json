@@ -1,0 +1,42 @@
+{
+  "id": "test_iterations.Round04",
+  "phase": "after",
+  "at": "2026-12-24T17:47:06.719000+00:00",
+  "scope": "offline",
+  "cases": [
+    "test_iterations.Round04.test_fixed_search_28",
+    "test_iterations.Round04.test_no_guess_for_new_or_mixed_topics",
+    "test_iterations.Round04.test_two_month_archive_repeat_and_origin"
+  ],
+  "failed": {},
+  "ran": 3,
+  "passed": 3,
+  "runtime_files": {
+    "archive_notes.py": "fabad0c75c8abaf91e789b7081596377d0b876d0da8f94c8db14fb55f218e8b6",
+    "check_memorax.py": "6ba4ebb9d4b7953cf351536102f636d9af8694217c5eebecc9a4e5d8880022b7",
+    "cloud_samples.py": "482f8fb508f86c7aa1dddc31f32b2849e6a22952ecf6e05922c16fe2ab299faf",
+    "companion_state.py": "5cce4f75704e0df8dacfd09ece718bcffeef0e92f226c88f9919a281366880ce",
+    "contact_preferences.py": "f73f43fcb03ef3b106837439ce831c993111996f494889d9cfbc1fd0958a0840",
+    "demo/app.js": "1cef8b4f67ab27c552fc144093dc2fdc7476d05bb023a0b9973809d40f61bbd7",
+    "demo/index.html": "70a8d4a12de2a523722ec59945d825dfda3d79a0ecac0cb2798f734d81558d8a",
+    "demo/scenes.js": "94f5b5fa6450ac3f43569967c05795d7b1063103f61cd4485444e41721df9dda",
+    "demo/style.css": "52b70deef42857b872b3ad37a0f07fc7940bc55cf88c3e93440135abdddcbe92",
+    "demo/views.js": "2bc87658ec37b396885ed2341d9152fe904174c1ef76ee3326012b8dd88ebb8e",
+    "demo/whale.svg": "25466cca834cffba003be6f8e270ad57bb8d55f990651ed7ab4d22babfc31d05",
+    "demo_server.py": "c07d2d8e1e28e143c2542d9ae0428838551df2bfaebf180ef235766bf12dd690",
+    "demo_t2.py": "28e565df053a10a2ab5057033f3cfd5191a5a1f6e0850e0cf312491a0ee189c2",
+    "expression_intent.py": "0616726fd944ae62b71cf5ffa0c878fbd1148a160aab49b624b5395250c54aa7",
+    "fixtures.py": "f20c422492382d6adc080f29da81cc469a124e619a562259918a39b7722ee4ae",
+    "live_lesson.py": "fba157d408b8f1e6c741ab1dce8b0754bfc12fcd0f6c45d6452ddbe914818abe",
+    "privacy.py": "cfd4e8586890a74b068d4029156fe5861cc0e5081bb3630cd86dacf7184689d5",
+    "retrieval.py": "50028edd5a8b62d5fc87c301c6ca17d8b7bb1e500e0afe5bd326b1cfaee0c61b",
+    "service_access.py": "0b3f687626f7e26f9125666c03fbc46ffd777d0216dae4222491169c9a58c8df",
+    "showcase.py": "6ff4ccf789a11967bc5786aac88a1f1f6ff058a85596128b7ec536f2523fd16a",
+    "t2_memory.py": "1ae3081f8bcfd0a9078a31ce23dcd45570faf2d90273060d4a3a91ffbb34af28",
+    "test_iterations.py": "de6e63a606f40f4d42e25525d6ae04817d9ff9d64c61971183ddf74f74628f60",
+    "test_review.py": "c98ae37b71771dc52b7bc9568fe9c75037f77bd7f08435fb3830b79c8369e409",
+    "test_server.py": "3c8a324d8252e41af52d8c39cb23d2991a4d2b3060f6c4533d03afc588130a6e",
+    "test_tracks.py": "7513345a100df28e72b6e64cc1905785d874e93a58309e1dc20cfd578d26f7f9",
+    "track_memory.py": "0ce3da2c3a5dc39a897163fda2f624d2c4774e555fcd4f6038f96a1b697cddd8"
+  }
+}
