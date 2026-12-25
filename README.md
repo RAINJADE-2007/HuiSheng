@@ -10,7 +10,9 @@
 
 | 选择 | 打开后做什么 |
 | --- | --- |
-| [Windows 离线随身包](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Windows.zip) | 完整解压，双击 `00-双击开始路演.cmd`。不需要安装 Python，不需要密钥 |
+| [**完整路演包 · 35 个文件**](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Full.zip) | 一次下载离线 Demo、两部视频、PPT、PDF、讲稿、字幕和练习样例 |
+| [单独取用路演资料](docs/路演材料/README.md) | [答辩 PPT](docs/路演材料/22-你说的都队-洄声.pptx) · [投屏 PDF](docs/路演材料/洄声-投屏备用.pdf) · [两页口播手卡](docs/路演材料/03-路演规则与口播手卡.pdf) · [讲稿与字幕](docs/路演材料/字幕与讲稿/) |
+| [Windows 基础随身包](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Windows.zip) | 完整解压，双击 `00-双击开始路演.cmd`。不需要安装 Python，不需要密钥 |
 | [路演版 · 04:38](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Roadshow.mp4) | 看七个场景怎样使用同一套记忆机制。第 4 分钟进入核验 |
 | [全功能跟练 · 09:56](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Tutorial.mp4) | 跟着输入、点击，对照实际结果。按 11 个章节定位 |
 | [七赛道图文指南](docs/七赛道跟练.md) | 查找样例输入、按钮顺序、预期结果、失败边界和可选联网步骤 |
