@@ -14,6 +14,7 @@
 | [路演版 · 04:38](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Roadshow.mp4) | 看七个场景怎样使用同一套记忆机制。第 4 分钟进入核验 |
 | [全功能跟练 · 09:56](https://github.com/RAINJADE-2007/HuiSheng/releases/download/v40.0.0/HuiSheng-v40-Tutorial.mp4) | 跟着输入、点击，对照实际结果。按 11 个章节定位 |
 | [七赛道图文指南](docs/七赛道跟练.md) | 查找样例输入、按钮顺序、预期结果、失败边界和可选联网步骤 |
+| [打印一页跟练卡](docs/观众跟练卡.pdf) | 观众扫码打开仓库，按时间、输入和预期结果复现七个场景 |
 | [全部下载与文件校验](https://github.com/RAINJADE-2007/HuiSheng/releases/tag/v40.0.0) | 含两份独立字幕和 SHA-256 校验清单 |
 
 两段视频都是 1920 × 1080，中文字幕已嵌入画面，没有音轨。随身包内双击 `01-路演助手.html` 可按章播放和查找字幕。按 F 进入全屏，空格播放或暂停，左右键调节进度，路演版按 Y 跳到 04:00。只想看文字可读 `02-七赛道跟练.html`。
